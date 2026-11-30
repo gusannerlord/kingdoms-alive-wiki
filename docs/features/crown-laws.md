@@ -31,7 +31,7 @@ What each house pays its lord, of what its towns and castles yield. There is one
 
 The policy itself, in the Policies tab, gives the share in the game's own words.
 
-- **Who pays, who gets paid.** The chain of [dukes, counts and castellans](titles.md): a count pays his duke, a duke the crown, and so on. The ruler's own house, sellswords and [landed knights](landed-knights.md) neither pay this share nor count in the regard.
+- **Who pays, who gets paid.** The chain of [dukes, counts and barons](titles.md): a count pays his duke, a duke the crown, and so on. The ruler's own house, sellswords and [landed knights](landed-knights.md) neither pay this share nor count in the regard.
 - **Each house votes by its own purse:** what it would collect from its vassals, less what it would pay its lord. A count who pays and collects nothing usually votes against raising it; a duke with many counts beneath him votes for it; the crown gains.
 - **Where it binds.** Every realm whose houses hold their land of a lord (dukes and counts, the [themes](titles.md#themes-of-the-empires) of the Empires, the [ulus](titles.md#the-ulus-of-the-khuzaits) of the Khuzaits) begins with the **Low Tax Obligation**, and so does a realm born later (a rebel realm, or your own). Where no house holds its land of a lord, nothing is owed: No Tax Obligation stands there, bringing no goodwill, and the others are greyed, with that reason.
 

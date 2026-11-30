@@ -1,6 +1,6 @@
 # Rights to fiefs
 
-Every house holds its towns and castles by right, and remembers the ones it lost. Other houses may claim a fief too: by blood, by marriage, by having led the siege that took it, by the [title](titles.md#rights-of-a-duchy-and-of-a-county) of the duchy or county it lies in, or with a claim forged at the holder's own court. A house may also claim a [duke's title](titles.md#claims-to-a-title) itself. A right weighs when the council shares out a fief and when the ruler judges a [reckoning](factions.md#the-reckoning-of-a-house) at the assembly, and it is what a reckoning needs before it can be raised.
+Every house holds its towns and castles by right, and remembers the ones it lost. Other houses may claim a fief too: by blood, by marriage, by having led the siege that took it, by the [title](titles.md#rights-of-a-duchy-and-of-a-county) of the duchy or county it lies in, or with a claim forged at the holder's own court. A house may also claim a [duke's or a count's title](titles.md#claims-to-a-title) itself. A right weighs when the council shares out a fief and when the ruler judges a [reckoning](factions.md#the-reckoning-of-a-house) at the assembly, and it is what a reckoning needs before it can be raised.
 
 ## Firm and weak rights
 
@@ -23,7 +23,7 @@ A right is either **firm** or **weak**.
 | **By marriage**: the head of a house, its heir or you marry; the house that takes in the spouse claims the two towns and castles of their house of birth nearest its own lands on the wedding day, for as long as the spouse lives (see below) | Weak |
 | **A forged claim**: found, or made, at the holder's own court (see below) | Weak |
 | **Of our duchy**: a duke or noyan, to a county (by its town) or castle of his duchy held by a house of his realm that does not answer to him (see [Rights of a duchy and of a county](titles.md#rights-of-a-duchy-and-of-a-county)) | Weak, for as long as that lasts |
-| **Of our county**: a count, to a castle of his county held by a house of his realm that does not answer to him | Weak, for as long as that lasts |
+| **Of our county**: a count, to the town or a castle of his county held by a house of his realm that does not answer to him | Weak, for as long as that lasts |
 
 A house that gives a fief away, leaves its realm, or dies out keeps no right to it. Nor does a house whose fief is taken by the judgment of a beaten rising or by a sentence of the assembly.
 
@@ -47,13 +47,18 @@ Leave a companion or a member of your family in a town or castle of another hous
 
 - **An honourable guest refuses**, in their own words, and goes on making friends.
 - **Forging.** It cannot be hurried. Every day there is a small chance that they find (or make) the grant, and the chance depends on their **Charm**: a charming courtier may manage it in a season or two, one with little Charm may take years, or never. There is no time limit, and asking them how it goes gives you an idea in their own words. While they work on the parchment they make no new friends among the notables there; tell them to leave it be and they go back to it.
+- **Being found out.** Every 10 days of work there is a chance that the holder's people catch them at it, set by their **Roguery**: 12% with none, 8% at 50, 5% at 150, 3% at 250. A governor in that fief, with a good hand at stewardship, raises it by up to half again. Caught, the work is lost, they are put out of every town and castle of that house, none of yours may be left in one for 30 days, and the holder's head thinks 15 worse of yours (20 for a title). They say how careful they mean to be when you ask them, and write to you if they are caught. AI houses run the same risk, and one caught may not forge against that house again for as long.
 - **When it can be done**, a letter tells you what it will cost: clerks, witnesses and seals are not cheap. The price follows what the fief itself is worth in a trade between kingdoms: a great deal of silver for a castle and a small fortune for a rich town. Pay, and your house has a weak claim to the fief. Do not pay (or cannot), and they keep looking: the chance comes again some other day, as in Crusader Kings. They stay where they are until you call them back through the clan screen.
 - **It stops** if they leave the fief, are taken or die, if the house loses the fief, if your house comes to hold it or a claim to it by other means, or if your kingdom and theirs go to war. You hear of it in their words when it matters to you.
 - **The journal** keeps an entry for each of them while they forge, **"{name} seeks a claim to {fief}"**, with the fief marked on the map.
 
+### From the Realm tab
+
+You need not ride there yourself. In the kingdom screen's **Realm** tab, under **Fealty**, choose **Claims** and pick a house: its panel has **Forge a claim...**, a window with each of its towns and castles, and each title it holds at its seat, greyed with the reason where no claim can be sought. Choose one, then choose **who should go**: the adults of your house and your companions who are free, best odds first, each with their Charm and Roguery, their chance of success, their chance a day, their chance of being found out and the days on the road. The honourable, and the holder's close kin, are greyed: they would refuse. The one you choose rides there alone and starts work on arrival, just as if you had asked them in the fief. The same panel lists the work of your house already under way against that house.
+
 ## A claim to a title forged at its seat {#a-claim-to-a-title-forged-at-its-seat}
 
-The same can be done for a **duke's title**: leave your companion or kinsman at the seat of a duke (or a noyan) of your own realm, and ask them there for an old grant of his title to your house (*"Their lord holds {title}. Find me an old grant of it to our house, one the realm will have to hear."*). Never a title of your own house or of the ruler's, nor one you already claim, and your house must hold a town or castle somewhere (not necessarily in that duchy). It works like a claim to a fief, but takes far longer, and its price is that of the duchy's chief town. The claim is weak, and pressed only by the sword, in a [feud for the title](titles.md#a-feud-for-a-title). Houses of the AI forge such claims now and then too, to a duchy near their own lands.
+The same can be done for a **duke's or a count's title**: leave your companion or kinsman at the seat of a duke, a noyan or a count of your own realm, and ask them there for an old grant of his title to your house (*"Their lord holds {title}. Find me an old grant of it to our house, one the realm will have to hear."*). Never a title of your own house or of the ruler's, nor one you already claim, and your house must hold a town or castle somewhere (not necessarily in that title). It works like a claim to a fief, but takes far longer, and its price is that of the duchy's chief town (for a county, of its town). The claim is weak, and pressed only by the sword, in a [feud for the title](titles.md#a-feud-for-a-title). Houses of the AI forge such claims now and then too, to a title near their own lands.
 
 ## When others forge claims to your fiefs
 
@@ -83,6 +88,7 @@ In the [settings file](../settings.md), set to `false`:
 - `FiefRightsEnabled`: all of it (rights are still kept, but count for nothing, and a reckoning needs none);
 - `FiefRightsVotesEnabled`: rights in the council's share-outs;
 - `FiefRightsForgeEnabled`: forging claims at a foreign court;
+- `FiefRightsForgeRiskEnabled`: the risk of being found out while forging;
 - `FiefRightsMarriageEnabled`: claims by marriage;
 - `FiefRightsReckoningNeedsRight`: a reckoning needs a right;
 - `FiefRightsAiForgeEnabled`: AI houses forging claims too;

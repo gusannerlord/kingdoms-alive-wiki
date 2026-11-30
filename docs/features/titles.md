@@ -1,31 +1,49 @@
-# Dukes, counts and castellans
+# Dukes, counts and barons
 
-In **Vlandia, Sturgia, Battania, the Aserai and Nordvyg**, the land is held in a chain of titles: a castellan holds his castle of a count, a count his town of a duke, and a duke answers to the crown. The empires and the Khuzaits keep to their own ways: in a new campaign, the empires have their [themes](#themes-of-the-empires), commands the emperor gives and takes back, and the Khuzaits their [ulus](#the-ulus-of-the-khuzaits), lands the khan gives to a house to pass down. Both are built on the same pairs of towns as the duchies, and work like a duchy except where said below.
+In **Vlandia, Sturgia, Battania, the Aserai and Nordvyg**, the land is held in a chain of titles: a baron holds his castle of a count, a count his county of a duke, and a duke answers to the crown. The empires and the Khuzaits keep to their own ways: in a new campaign, the empires have their [themes](#themes-of-the-empires), commands the emperor gives and takes back, and the Khuzaits their [ulus](#the-ulus-of-the-khuzaits), lands the khan gives to a house to pass down. Both are built on the same pairs of towns as the duchies, and work like a duchy except where said below.
 
 ## Counties and duchies
 
 - **County:** each town, with the castles nearest to it on the map. The counties never change, whoever holds the land.
-- **Count:** whoever holds the town. **Castellan:** whoever holds a castle.
+- **Count:** the house that holds the county as a title of its own. When a campaign begins, it is the house that holds the town; from then on the title and the town may part (see [The count and his county](#the-count-and-his-county)). **Baron:** whoever holds a castle, or a county's town held of a count of another house.
 - **Duchy:** two neighbouring counties, named after its chief town. When a campaign begins (or the first time you load a game with these titles), every town of each of these kingdoms is placed in a duchy, by the map:
     - The towns are paired two by two, so that the two towns of each duchy lie as close together as the whole kingdom allows.
     - **A town that stands alone**, with no other town anywhere near it (an isle, like Hvalvik), is a duchy of its own. With an odd number of towns, the one left over is a duchy of one county.
-    - **The duke** is the house that holds the duchy's most prosperous town, the ruling house like any other: the ruler is duke only where he holds that town, never just for being ruler.
+    - **The duke** is the house of the highest tier among the houses that hold its towns, the one with the most prosperous town between equals (never a landed knight). The ruling house is duke only where its own town is the most prosperous of the duchy, never just for being the ruler.
     - Campaigns whose duchies were set by an earlier version keep them.
-- One house can be castellan, count and duke at once.
+- One house can be baron, count and duke at once.
 
 Each culture names them its own way:
 
-| Kingdom | Duke | Count | Castellan |
+| Kingdom | Duke | Count | Baron |
 |---|---|---|---|
-| Vlandia | Duke / Duchess | Count / Countess | Castellan / Chatelaine |
-| Sturgia | Knyaz / Knyaginya | Posadnik / Posadnitsa | Voivode |
+| Vlandia | Duke / Duchess | Count / Countess | Baron / Baroness |
+| Sturgia | Knyaz / Knyaginya | Posadnik / Posadnitsa | Boyar / Boyarynya |
 | Battania | Rí / Rígan | Mormaer / Banmormaer | Toísech / Bantoísech |
-| Aserai | Malik / Malika | Emir / Emira | Qa'id / Qa'ida |
+| Aserai | Malik / Malika | Emir / Emira | Sheikh / Sheikha |
 | Nordvyg | Jarl / Jarlinna | Lendmann | Hersir |
 
-A lord of these kingdoms with no town or castle has a title of no rank: Baron or Baroness in Vlandia, Boyar or Boyarynya in Sturgia, Flaith or Banflaith in Battania, Sheikh or Sheikha among the Aserai, Hauld in Nordvyg.
+The holder of a castle bears the title of his people's hereditary nobility, not that of an appointed office: the keeper of a castle's muster, a notable named to the post, keeps the name of his office (see [The castle's muster](recruitment.md#the-castles-muster)).
 
-**The law of a province follows its land.** A duchy, a theme or an ulus is what the realm that holds its land knows: a duchy taken by an Empire becomes a theme, a theme taken by Vlandia a duchy. Land conquered in a war changes its law only at the peace; a duke who goes over to another realm with his land changes it at once. The title then falls vacant, and the new realm's ruler grants it by its own law. A duke or noyan who lost it that way keeps a firm claim to it, which sleeps while it is a theme and wakes if the land becomes a duchy or an ulus again (a strategos keeps nothing: his was a command).
+A lord of these kingdoms with no town or castle has a title of no rank: Lord or Lady in Vlandia, Druzhinnik in Sturgia (for men and women alike), Flaith or Banflaith in Battania, Faris or Farisa among the Aserai, Hauld in Nordvyg.
+
+**The law of a province follows its land.** A duchy, a theme or an ulus is what the realm that holds its land knows: a duchy taken by an Empire becomes a theme, a theme taken by Vlandia a duchy. Land conquered in a war changes its law only at the peace; a duke who goes over to another realm with his land changes it at once. The title then falls vacant, and the new realm's ruler grants it by its own law. A duke or noyan who lost it that way keeps a firm claim to it, which sleeps while it is a theme and wakes if the land becomes a duchy or an ulus again (a strategos keeps nothing: his was a command). A county that comes under the law of the themes falls vacant the same way, and its count keeps a firm claim to it.
+
+**Conquered land, the same law.** When another realm of the same custom takes all the land of a duchy or a county (no house of the holder's realm holds any of it) and keeps it at the peace, the title passes with the land, to a house of the realm that now holds it: one with a claim to it first, a firm claim before a weak one; else, for a county, the house that holds its town, and for a duchy, the house that holds most of its land (a town counting twice a castle; between equals, the one with its seat). The house that held it keeps a firm claim, so should the land come back at another peace, the title comes back to it first. The ulus keep to their own rules (see [The ulus of the Khuzaits](#the-ulus-of-the-khuzaits)).
+
+## The count and his county {#the-count-and-his-county}
+
+As in Crusader Kings, a county is a **title of its own**, held apart from its town, just like a duchy:
+
+- **At the start**, the count is the house that holds the town.
+- **Losing the town does not lose the county.** The count keeps it, and its new holder, if it is another house of the realm, becomes a baron of the county, holding the town of him when it is that house's seat.
+- **His vassals:** the houses whose seat lies in the county: its barons, and the town's holder when that is another house and the town its seat.
+- **A count never holds of another count.** A house that holds a county holds all its land of the duke of its duchy, or of the crown, wherever its towns and castles lie.
+- **A count with no land at all** holds by his county: of its duke, or of the crown.
+- **A sleeping county.** While none of its town and castles is held by the count's house or a house of his realm, the county sleeps: no dues and no vassals, though it is still his and shown among his titles.
+- **Taken as a duchy is taken:** by the sword with a [claim](#claims-to-a-title), forged at the count's seat or kept from having held it, in a [feud for the title](#a-feud-for-a-title) over the land of the county; or by [usurping it](#usurping-a-title) from a count left with no town nor castle anywhere.
+- **Vacant** only as a duchy falls vacant (see [A title without its land](#a-title-without-its-land)). The ruler does not grant a county: it goes to a house with a claim to it that holds most of its land; failing that, to a house with a claim of the realm that holds its town (a firm claim first); failing that, to the house that holds the town. If the town was taken in a war that still lasts, the county waits for the peace.
+- **In the empires** nothing changes: there are no counts, and the holder of a town is its archon.
 
 ## Lords and vassals
 
@@ -35,8 +53,9 @@ Every house of the realm has **one lord**, as in the great feudal kingdoms of ol
 - **A duke** holds of the crown (in the empires a strategos, among the Khuzaits a noyan).
 - **Any other house** holds of the lord of its **chief seat**. The first time it is chosen, the seat is the house's most prosperous town, or, with no town, its most prosperous castle; from then on it **stays its seat for as long as the house holds it**, as a capital does in Crusader Kings, so a house never changes lords because another of its towns grew richer. A castle seat gives way to a town the day the house comes to hold one. If the house loses its seat, the town or castle it has held the longest becomes its seat (a town before a castle).
     - A castle is held of the count of its county, if he is of the same kingdom and another house; otherwise of the duke of the county's duchy. In the empires there are no counts: of the strategos.
-    - A castle of a county whose town the ruler holds is held of the ruler, as its count, whoever holds the duchy.
-    - A town is held of the duke of its duchy.
+    - A town held by a house that is not its county's count is held of the count, if he is of the same kingdom; otherwise of the duke.
+    - A castle or town of a county the ruler holds as count is held of the ruler, as its count, whoever holds the duchy.
+    - A count holds of the duke of his county's duchy, never of another count, wherever his own towns and castles lie.
     - Where the duke is the ruler's own house, or no duke holds the duchy, the house holds of the crown.
 - **All a house holds** is held of that one lord, wherever it lies.
 - **Nobody holds of a traitor.** For a while after a house loses a [rising](realm-houses.md#houses-marked-as-traitors) against its crown, whatever the crown's judgment of it, no house holds of it: its vassals hold of the lord above it (its duke, if he did not rise too) or of the crown, and of it again once that time is over.
@@ -46,11 +65,11 @@ Each house pays its lord **dues**: the share of what all its towns and castles y
 
 **Land in another's province.** A duke bears it against any house of his kingdom that holds land in his duchy without holding of him, or of one of his own vassals (*"they hold Pravend in the heart of our own duchy, and answer to another for it"*). It is reckoned **by county**: a county whose town such a house holds is one wrong, its castles with it; a castle such a house holds counts on its own, a lesser wrong, only in a county whose town is the duke's own, another kingdom's or a sellsword's, or waits for the council's share-out (in the county of a vassal of his, its castles are that count's to resent: see below). It is a grudge against that house, the kind that moves a [reckoning](factions.md#the-reckoning-of-a-house); it costs no goodwill, stands for as long as it lasts, and is gone the day it ends. The same for a noyan in his ulus; not for a strategos, who commands the emperor's land rather than holding it. Never against the ruler's own house, nor a house freed of the duke, and never for a county whose town the ruler holds (that is the duke's [grievance against the crown](#loyalty-and-protection)).
 
-A **count** bears the same against a house of his kingdom that holds a castle of his county and does not hold of him: never against his own lord or anyone above him, never in a theme or in the ruler's county. Where the count and the duke are the same house, it counts once.
+A **count** bears the same against a house of his kingdom that holds the town or a castle of his county and does not hold of him (*"they hold {town}, the town of our own county, and answer to another for it"*), the town weighing as much as two castles: never against his own lord or anyone above him, never in a theme or in the ruler's county. Where the count and the duke are the same house, it counts once.
 
 ## Rights of a duchy and of a county
 
-Where a duke bears that grudge, he also holds a **weak [right](fief-rights.md)** *"of our duchy"* to the land: to the town of a county held by another house (its castles are not claimed apart), or to a castle that counts on its own. A noyan the same in his ulus. A count holds a weak right *"of our county"* to each castle of his county held by a house that does not answer to him. As in Crusader Kings, the land of a title is the title-holder's by right:
+Where a duke bears that grudge, he also holds a **weak [right](fief-rights.md)** *"of our duchy"* to the land: to the town of a county held by another house (its castles are not claimed apart), or to a castle that counts on its own. A noyan the same in his ulus. A count holds a weak right *"of our county"* to the town and to each castle of his county held by a house that does not answer to him. As in Crusader Kings, the land of a title is the title-holder's by right:
 
 - **They last exactly as long as the case**: born the day such a house comes to hold the land, gone the day it passes to the duke or count, or to a house that answers to him. Where the house already has another right to the place (an old claim, a forged one), that one counts instead.
 - **Pressed like any right**: in a reckoning, or [by the sword](factions.md#three-ways-to-press-a-right), by you and by the AI alike (under [High Crown Authority](crown-laws.md#high-crown-authority), only in a reckoning). On its own, such a right adds nothing to what moves a house to begin a reckoning: the grudge above is that already.
@@ -63,7 +82,7 @@ A title gives the dues, the loyalty of the vassals, who are owed protection in r
 
 - **Plots, charters and reckonings:** a vassal leans hard to follow its lord (among the Khuzaits, not into a cause against the khan: see [the ulus](#the-ulus-of-the-khuzaits)). It joins a cause its lord leads or is in (into a plot against the crown it leans less: a count usually follows his duke, but not blindly: it needs some reason of its own as well), and holds back from a plot or a charter its lord stays out of. A house that holds of the ruler as its count or duke stands by the crown; one that holds of the crown only as the crown (a duke, a strategos, a noyan, a house freed of its lord) is free to weigh a cause against it like any other. A lord shields a vassal from a reckoning aimed at it. A vassal who hates its lord, or bears a grudge against him, follows him less, or not at all. When a lord joins a plot because his own lord is in it, he says so.
 - **A town of the crown in a duke's duchy:** a duke whose duchy holds a town of the ruler's bears it against the crown for as long as it lasts (*"the crown keeps {town} for itself in the heart of our own duchy, and it answers to us in nothing"*), which makes his house readier for a plot or a charter. It is gone the day it ends: the ruler loses or gives up the town, the duchy changes hands, or the duke's house leaves the realm or comes to the throne. The ruler's own kin never hold it. You too, as such a duke.
-- **Civil war:** the houses in a plot rise with it, so a lord's vassals usually ride with him. A duke is also likelier than other lords to start a [plot to break away](civil-war.md#plots-to-break-away) from the realm with the lands around his duchy.
+- **Civil war:** the houses in a plot rise with it, so a lord's vassals usually ride with him. A duke is also likelier than other lords to start a [plot to break away](civil-war.md#plots-to-break-away) from the realm with the lands around his duchy, and a house that holds two or more duchies of its realm (ulus, among the Khuzaits) has a [claim to the throne](civil-war.md#claims-to-the-throne).
 - **Feuds:**
     - **The lord's call:** in every feud each head calls his own vassals, and so does a lord who comes to shield his vassal; each must choose a side, with his lord or against him, and riding against one's lord is [felony](factions.md#felony). See [The lord's call](factions.md#the-lords-call).
     - **The lord of the house attacked:** comes to shield it, with all his own vassals called to his side, so whoever means to take its fief weighs him and them before taking up arms, as they weigh its allies. He stays out only when he is caught up in another feud or in the quarrel itself, is of the ruler's family, or when his vassal has turned against him. When the lord is the ruling house, the ruler deals with the feud as the ruler, not as a lord. His own lord does not come unasked: he may [send a rider for aid](factions.md#aid-from-the-lord-above).
@@ -76,7 +95,7 @@ A title gives the dues, the loyalty of the vassals, who are owed protection in r
 
 ## A lord takes back a vassal's fief
 
-A duke or a count may **demand** a town or castle of a house that holds of him: no council votes on it. As a lord, the button on the Fiefs tab of the kingdom screen reads **Demand** on your vassals' fiefs. Only that house's own lord, only a town or castle in his own duchy (a count: a castle of his own county), and only over a house of lesser title. It costs the lord much of that vassal's regard and a little of each of his other vassals', and never takes a house's last town or castle unless it is a traitor or his felon. An AI lord does it only with a cause (a vassal he cannot stand, a traitor or felon, his own coffers low for a long time) and seldom. In the empires no lord demands a fief (see [The Empire's own ways](empire.md)). The whole of it is on [The royal court](royal-court.md#taking-a-fief-from-a-vassal) page.
+A duke or a count may **demand** a town or castle of a house that holds of him: no council votes on it. As a lord, the button on the Fiefs tab of the kingdom screen reads **Demand** on your vassals' fiefs. Only that house's own lord, only a town or castle in his own duchy (a count: the town or a castle of his own county), and only over a house of lesser title. It costs the lord much of that vassal's regard and a little of each of his other vassals', and never takes a house's last town or castle unless it is a traitor or his felon. An AI lord does it only with a cause (a vassal he cannot stand, a traitor or felon, his own coffers low for a long time) and seldom. In the empires no lord demands a fief (see [The Empire's own ways](empire.md)). The whole of it is on [The royal court](royal-court.md#taking-a-fief-from-a-vassal) page.
 
 - **If the vassal yields,** the fief passes straight to that lord, with no share-out.
 - **The vassal may refuse.** How likely depends on its strength and its head, as when the ruler takes a fief, but weighed against the lord who asks and those who stand with him rather than the crown. Refusing means barring the gates. Then the lord lets it lie (the vassal keeps the fief, and the lord asks nothing more of it for a while) or takes up arms: a [feud](factions.md#when-a-reckoning-takes-up-arms-feuds-between-houses) between the lord and his vassal, the lord's other vassals riding with him. If no feud can be had then (the realm too torn already, a foe at the walls), the vassal keeps the fief. Under [High Crown Authority](crown-laws.md#high-crown-authority) the lord takes his plea to the ruler instead.
@@ -85,19 +104,32 @@ A duke or a count may **demand** a town or castle of a house that holds of him: 
 
 ## A title without its land
 
-As in Crusader Kings, a duke (or a noyan) **keeps his title even when he holds none of its land**, unless he comes home beaten from a [rising](realm-houses.md#houses-marked-as-traitors) with no land at all (below). Losing the towns of a duchy does not lose the duchy; another house of the kingdom can take it from him only in a [feud for the title](#a-feud-for-a-title).
+As in Crusader Kings, a duke (or a noyan, or a count) **keeps his title even when he holds none of its land**, unless he comes home beaten from a [rising](realm-houses.md#houses-marked-as-traitors) with no land at all (below). Losing the towns of a duchy does not lose the duchy, however long it lasts. While his house holds a town or castle anywhere, another house of the kingdom can take the title from him only in a [feud for the title](#a-feud-for-a-title); a house left with no town nor castle anywhere may also have it [usurped](#usurping-a-title).
 
-- **A sleeping title.** While no town of the duchy is held by a house of the duke's kingdom (another kingdom took them, or his house left the kingdom without them), the title sleeps: no dues, no vassals, no rights to its land, and nobody can challenge for it. It is still his, shown among his titles, and wakes when a town of it is back in his kingdom's hands. A house that leaves its kingdom keeps its duchy, sleeping if the towns stay behind (an ulus or a theme is lost instead: see below).
-- **Vacant** only when the house dies out, or when it holds no town or castle anywhere for a long while (a lord with no seat at all has nowhere to hold a title from). The house keeps a firm claim to it. A house that loses a rising against its crown and is left with no town or castle anywhere loses its duchy or ulus at once, and keeps only a weak claim to it; a judgment of the crown that takes its land or banishes it takes its duchy with it, as it takes an ulus, and leaves it no claim.
-- **Granted again.** If a house with a claim to a vacant title holds most of its towns, the title is its at once: there is nobody to fight. Otherwise the ruler of the kingdom that holds most of the duchy's towns grants it to one of the houses holding them: the one he likes best and with the most towns there, a house with a claim to the title weighing much more (a firm claim more than a weak one; the grant says so beside each house). If you rule, you choose. The houses passed over will remember it. You may answer *"Not now"* once at no cost; after that, the houses that could have had it hold it against the crown as if you had passed them over (once for each vacancy).
+- **A sleeping title.** While no town of the duchy is held by a house of the duke's kingdom (another kingdom took them, or his house left the kingdom without them), the title sleeps: no dues, no vassals, no rights to its land, and nobody can challenge for it. It is still his, shown among his titles, and wakes when a town of it is back in his kingdom's hands. A house that leaves its kingdom with land of its own keeps its duchy or county, sleeping if the towns stay behind (an ulus or a theme is lost instead: see below).
+- **Vacant** only when the house dies out, or when it leaves the realm holding no town nor castle anywhere (riding out with a feud's host or a rising of its own realm is not leaving it). The house keeps a firm claim to it. A house that loses a rising against its crown and is left with no town or castle anywhere loses its duchy or ulus at once, and keeps only a weak claim to it; a judgment of the crown that takes its land or banishes it takes its duchy with it, as it takes an ulus, and leaves it no claim.
+- **Granted again** (a duchy or an ulus; a county goes as told in [The count and his county](#the-count-and-his-county)). If a house with a claim to a vacant title holds most of its land (a town counting twice a castle), the title is its at once: there is nobody to fight. Otherwise the ruler of the kingdom that holds most of the duchy's towns grants it. For a duchy he chooses among the **counts** of its counties whose house holds a town or castle in it; if there is none, among the houses of the realm that hold land there (the ruling house only if no other can have it). An AI ruler gives it to the house that weighs most: his regard for its head, its towns, castles and tier, and much more a claim to the title (a firm claim more than a weak one); the grant says beside each house of which counties it is count, what it holds there and its claim. If you rule, you choose. The houses passed over will remember it. You may answer *"Not now"* once at no cost; after that, the houses that could have had it hold it against the crown as if you had passed them over (once for each vacancy).
 - **The grant, face to face.** When a vacant duchy, theme or ulus is yours to grant as ruler, it comes in a panel like the game's marriage offer, with the time stopped: the lands of the title at the top, and **one card for each house that may have it**. Each card shows the head of the house with their portrait, banner, traits and your relation; the towns and castles the house holds in the title; its [claim](#claims-to-a-title) to it (a theme has none: it is the emperor's to give); the house, its ties, and what binds it to you (*"Of your own blood"* for a khan's kin); and, under *"If you choose another"*, whether it will hold being passed over against you. Each card has its own button to grant the title to that house, and **"Not now"** puts the matter off as before. Every name is a link to the encyclopedia.
+
+## Usurping a title {#usurping-a-title}
+
+A lord whose house holds **no town nor castle anywhere** has no hall to hold his title from, and the lords of his land may bow to another instead. While that lasts (and the title is not asleep), a house of his realm may take his duchy, ulus or county **with no war**:
+
+- **Who may usurp it:** the house of the realm that holds more than half of the title's land (a town counting twice a castle); if no house does, the house that holds its seat (for a county, its town). Never a landed knight or a sellsword. Land taken in a feud that still lasts counts as still its old holder's, and no title is usurped while a feud for it is being fought.
+- **The price:** what it costs to forge a claim to that title (the price of its seat town). Paid, the title passes at once.
+- **The house usurped** keeps a firm claim to it and holds it against the usurpers (*"another house waited until ours had no hall of its own, and bought our title from under us with gold and sealed charters"*), and the heads of the two houses think much the worse of each other.
+- **It is no war**, so it may be done under [High Crown Authority](crown-laws.md#high-crown-authority) too.
+- **The AI** looks at it once a week, and usurps when it has the price and some gold to spare besides.
+- **You:** each title that is yours to usurp has its row under **Claims** in the [Realm tab](royal-court.md#the-realm-tab), with an **Usurp** button, greyed with the reason when your purse falls short; you are asked to confirm the price. If your own house is the one left with no town nor castle, a line there warns you who could usurp your titles. The whole realm hears of every usurpation.
+
+In the empires, a strategos who holds no town or castle in his theme for a long while loses the command, as before (see [Themes of the empires](#themes-of-the-empires)).
 
 ## Claims to a title
 
-A house may hold a claim to a duchy or an ulus, as to a fief:
+A house may hold a claim to a duchy, an ulus or a county, as to a fief:
 
 - **The house that loses a title** keeps a firm claim to it, weak under its next head and forgotten after, as with a fief it lost.
-- **A forged claim**: a companion or kinsman of yours left at the duke's seat can forge one, as at any court (see [rights to fiefs](fief-rights.md#a-claim-to-a-title-forged-at-its-seat)). The AI's houses do the same now and then, for a duchy near their own lands.
+- **A forged claim**: a companion or kinsman of yours left at the seat of a duke, or of a count, can forge one, as at any court (see [rights to fiefs](fief-rights.md#a-claim-to-a-title-forged-at-its-seat)); a claim to a county costs the price of its town. The AI's houses do the same now and then, for a title near their own lands.
 
 A claim to a title held by another house of the same kingdom is pressed **only by the sword**, in a feud for the title, in any of the [three ways](factions.md#three-ways-to-press-a-right) a right is pressed. Never against the ruler's own house. A vassal may challenge his own duke, as a count may in Crusader Kings, but if he loses it is [felony](factions.md#felony). Your claims to titles, and those of others to yours, are under **Claims** in the [Realm tab](royal-court.md#the-realm-tab) with your rights to fiefs, each with its **Press by the sword** button.
 
@@ -105,12 +137,45 @@ A claim to a title held by another house of the same kingdom is pressed **only b
 
 It is declared and fought like any [feud between houses](factions.md#when-a-reckoning-takes-up-arms-feuds-between-houses): the same rules for declaring it, the ruler's answer, allies, the [lord's call](factions.md#the-lords-call) and courting. What differs is what is fought over:
 
-- **The land of the duchy:** every town and castle of its counties. A town counts for twice a castle. Only what the two sides hold counts: land of houses outside the quarrel, of another kingdom, of sellswords, or waiting for the council's share-out is left out, and a house that joins a side brings its land into the count. The duke's vassals who answer his call ride with his side.
+- **The land of the title:** every town and castle of the duchy's counties (of a county, its town and its castles). A town counts for twice a castle. Only what the two sides hold counts: land of houses outside the quarrel, of another kingdom, of sellswords, or waiting for the council's share-out is left out, and a house that joins a side brings its land into the count. The duke's vassals who answer his call ride with his side.
 - **Winning:** a feud for a title is fought on the war score, like every [feud](factions.md#when-a-reckoning-takes-up-arms-feuds-between-houses), with no set end. Each side's objective is to hold most of that land, and every day it holds it counts for it. Its peace is set out at the table like any feud's (see [How a feud ends](factions.md#how-a-feud-ends)): in a white peace everything taken in it goes back and the title stays where it was; otherwise the title may pass to the claimants, or their claim be weakened or given up, with pardons and silver beside.
 - **If the peace gives the claimants the title**, or the duke's side is crushed at once, the title is theirs, and the old duke keeps a firm claim to it.
 - **If the duke keeps his title and the peace brings no pardon from him**, or the claimants are crushed at once, the claimant loses what it holds in the duchy, as a fief taken from it (it may [yield or defy](royal-court.md#how-a-house-answers), as any house may; if it is you, you are asked). If the claimant was his vassal, it is also [felony](factions.md#felony). Vassals of the duke who rode against him answer for it the same way. Pardoned by the peace, made up, or ended with no victor: no punishment.
 - **An AI house** declares one only when its side already holds the share, or is at least as strong as the duke's side with his vassals.
 - **The journal** says all this when the feud begins, for the claimant, the duke and their allies alike, and shows how it stands: each side's share of the land against what it needs, a line naming each town and castle, its worth and who holds it whenever that changes, and the whole duchy marked on the map. The war's own score, with its **Objective** line, is on the Diplomacy tab.
+
+## Fealty sworn to another lord {#fealty-sworn-to-another-lord}
+
+A house holds its land of the lord of its seat, but it may come to hold it of another: the holder of a duchy, an ulus or a county where it has a town or castle, either because he **demands its fealty** or because the house **offers it** of its own will. The house then holds all its land of him for as long as he keeps a title over some of it and both stay in the realm and on the same side; when that ends, it goes back to the lord of its seat.
+
+**Who and to whom.** The holder of a duchy, an ulus or a county (awake, never a theme), and a house of his realm with a town or castle in his title that does not already answer to him, nor holds above him, of a lower rank than his. Never the ruler, who takes and gives by decree, nor the ruling house, a landed knight or a sellsword; and never a house that holds its land of the crown itself: a king's vassal is not to be taken from him (against the crown there are plots); never to a lord who bears the traitor's mark after a lost rising; never while the realm is torn by civil war, nor while either house is in a feud.
+
+### Demanding a house's fealty
+
+- **The price:** what it costs to forge a claim to each of that house's towns and castles in the title, paid when the demand is made, whatever the answer.
+- **How the house answers:** it weighs whom it likes better, the demander or its own lord; what it holds against its lord; whether its lord would really ride to defend it (a lord does not ride when both houses are his own vassals), against a demander far stronger, or weaker than the house itself; and its head's honour, the oath already given. Before you pay, the button tells you in words whether they would likely bow, and how the demander's side stands against their lord's; their answer comes in the voice of their head, with the reason that weighed most.
+- **If it refuses:** the demander may take up arms for it, in a **feud for the fealty** of that house, fought like any [feud between houses](factions.md#when-a-reckoning-takes-up-arms-feuds-between-houses) over its seat, its lord riding to stand with it unless both houses are his own vassals. Won clearly (a clear or crushing victory at the peace), the house swears to the demander; nothing taken in the feud is kept, all of it goes back. Otherwise nothing changes, and the demander holds it against the house (*"they would not hold their land of our house, though it lies in our title, and we could not make them"*). If no feud can be had then, or the demander lets it lie, the house simply stays as it was.
+- **The AI** weighs a demand once a week, when the house is on bad terms with its lord or the demander's side is far stronger than its lord's, and only with the price and some gold to spare, and not when it can see the house would refuse with no feud to be had; at most one demand a realm a week, and not the same house again for a year.
+- **You** demand it from **Claims** in the [Realm tab](royal-court.md#the-realm-tab), with the **Demand fealty** button on the row of each house you may ask. When an AI lord demands yours, a window, **"A demand of fealty"**, brings his letter: **Swear to** him, or **Refuse**.
+
+### Offering one's fealty
+
+- **For nothing:** the house swears itself to the holder of the duchy, ulus or county where it has land.
+- **The AI** may offer it each week, when it is on bad terms with its lord or holds enough against him, to the lord it likes best of those who could take it. The new lord takes it if he thinks well enough of its head and his side is as strong as the old lord's.
+- **You** may say to such a lord, face to face, *"I would hold my lands of you"* (under *"I would speak of fealty and land"*; the line shows only where you may), send an envoy to **"Offer your fealty"**, or choose his house under **Fealty** in the [Realm tab](royal-court.md#the-realm-tab) and use **Offer your fealty** there: greyed with the reason when the rules forbid it, or when he would surely turn you away (his regard for you too low, or his side too weak to keep you against your lord). He answers in his own voice; if he takes you, he tells you what it means before you swear. When an AI house offers itself to you, a window, **"An offer of fealty"**, lets you **Take their oath** or **Turn them away**. A house turned away does not offer itself to the same lord again for a year.
+
+### What the old lord loses
+
+Either way, demanded or offered, it costs the old lord dearly:
+
+- the dues of that house;
+- a grievance against the house that left him (*"held their land of our house, and went over to another lord"*), and another against the lord who took it (*"took a house sworn to ours as their own vassal"*);
+- much of his regard with the head of the house that left him, and some with the new lord;
+- a little of the regard of each of his other vassals, who saw him fail to keep one of theirs.
+
+What the house holds in the old lord's own duchy or county gives him the usual grudge and right of his title over it (see [Rights of a duchy and of a county](#rights-of-a-duchy-and-of-a-county)).
+
+**A house that went of its own will** has broken its oath, and is the old lord's felon: he may take up arms to **bring it back** to his fealty, in a feud over the oath of that house, its new lord riding to stand with it. He may only while he still holds a title over its land and outranks it. Won clearly, it holds its land of him again, and nothing taken in the feud is kept; once fought, however it ends, the broken oath is answered and the matter closed. The AI weighs it once a week; you use the **Bring them back** button under **Claims** in the Realm tab.
 
 ## Where to see it
 
@@ -118,9 +183,9 @@ It is declared and fought like any [feud between houses](factions.md#when-a-reck
 - **Clan screen, Fiefs tab:** every town and castle shows whom it is held of; its county, its duchy and the knights on its villages are in the tooltip.
 - **Kingdom screen, Clans tab:** choose a house to see its first title, its lord and how many houses hold land of it, under its tier. The full lists are on its encyclopedia page.
 - **Kingdom screen, Fiefs tab:** choose a town or castle to see its duchy and whom it is held of; its county and its knights are in the tooltip.
-- **Kingdom screen, Crown tab, "Titles":** every duchy of the kingdom with its duke and counts (or every theme with its strategos, every ulus with its noyan), and the kingdom's landed knights. An emperor or a khan has its buttons here (see below).
-- **Kingdom screen, Realm tab, Claims:** your house's claims to titles beside its rights to fiefs, and the claims of others to your titles, each of yours with its **Press by the sword** button. The House tab of the clan screen lists them too.
-- **Encyclopedia:** a house's page lists its titles, the houses it holds its land of, and its vassals; a head of house's page their titles, their liege and their vassals; a town's or castle's page its county and duchy, and whom it is held of.
+- **Kingdom screen, Crown tab, "Titles":** how many titles the realm has, then the faces of their holders, one row for each rank: the ruler alone at the top, then the dukes (strategoi, noyans), the counts, the barons, each face with the titles of that rank it holds (one asleep says so). A house that is duke and count stands in both rows. After the faces, only what no face shows: a duchy with no duke, and the counties held of the crown alone. The landed knights are under **Knights** in the Realm tab. An emperor or a khan has its buttons here (see below).
+- **Kingdom screen, Realm tab, Claims:** your house's claims to titles beside its rights to fiefs, and the claims of others to your titles, each of yours with its **Press by the sword** button; the titles you may [usurp](#usurping-a-title), with **Usurp**; the houses whose [fealty](#fealty-sworn-to-another-lord) you may demand, with **Demand fealty**, and those that left you of their own will, with **Bring them back**. The House tab of the clan screen lists them too.
+- **Encyclopedia:** a house's page lists its titles, the houses it holds its land of, and its vassals, and shows its **Rank** first among its figures; a head of house's page their titles, their liege and their vassals; a town's or castle's page its county and duchy, and whom it is held of. The list of houses can be sorted by **Rank** (the ruling house first, then dukes, counts, barons, the other houses of a realm, the landed knights and the landless), and filtered to show the **Knights** alone.
 
 ## Liege and Vassals {#liege-and-vassals}
 
@@ -128,10 +193,10 @@ Every house of a realm answers to one lord, and he to his own, up to the crown, 
 
 You see the tree in two places, each name a link to the person:
 
-- **Kingdom screen, Realm tab, Fealty:** the ruler at the root, the houses that answer to the crown, and under each the houses that answer to it, down to the last, with the buttons that colour the tree by loyalty, plots, feuds and claims (see [The Realm tab](royal-court.md#the-realm-tab)). A lord's landed knights are counted on his card and named in his panel. Your own house's panel holds your titles; **Your lord**, by name and house, with why you hold your land of him (*"{Seat}, your first seat, lies in the county of {County}, which the {Lord} hold: you hold your land of them."*); **Your vassals**; your landed knights and the button to grant land to a new one (see [Landed knights](landed-knights.md)); and today's dues (see [Your house at a glance](house-tab.md#your-house-in-the-realm-tab)).
+- **Kingdom screen, Realm tab, Fealty:** the ruler at the root, the houses that answer to the crown, and under each the houses that answer to it, down to the last (see [The Realm tab](royal-court.md#the-realm-tab)). Two buttons over the tree choose what each card shows: **Liege**, your relation with the head of each house, and **Claims**, the claims to titles and fiefs that touch it. A lord's landed knights are counted on his card and named in his panel. Your own house's panel holds your titles; **Liege**, your lord by name and house, with why you hold your land of him (*"{Seat}, your first seat, lies in the county of {County}, whose title the {Lord} keep: you hold your land of them."*); **Your vassals**, the houses and knights that hold land of you; and today's dues (see [Your house at a glance](house-tab.md#your-house-in-the-realm-tab)). New landed knights are made under **Knights** (see [Landed knights](landed-knights.md)).
 - **Encyclopedia:** the page of a lord who heads a house, or of a landed knight, shows his liege and his vassals.
 
-**Drawn as a tree.** Under Fealty the tree is drawn as one: a card for each house, with lines from each lord down to his vassals. What is yours bears the gold frame of the game.
+**Drawn as a tree.** Under Fealty the tree is drawn as one: a card for each house, under its lord. What is yours bears the gold frame of the game. Click a house to open its panel on the right.
 
 **The mightiest houses** of the realm, by their men and their land, stand first among the houses of their rank and are marked with a blade; the tree says what it means.
 
@@ -144,12 +209,28 @@ Each house bears the mark of its rank over the corner of its banner or portrait 
 | A crown | the ruler's house |
 | Gold walls | the lord of a province (a duke, a strategos, a noyan...) |
 | Silver walls | the lord of a town (a count) |
-| Bronze walls | a house of castles alone (a castellan) |
+| Bronze walls | a house of castles alone, or of a town held of its count (a baron) |
 | A village | a landed knight |
 
 In a realm without titles, the walls follow the land a house holds. A legend over the tree under Fealty in the Realm tab names each mark in the realm's own words.
 
-**Grouped by rank.** Under each lord in the tree under Fealty, the houses that hold of him stand in groups by rank, each under its name in the realm's own words: dukes, counts, castellans and landed knights, or strategoi, noyans and the rest by the realm. The Clans tab of the kingdom screen opens sorted by rank, the ruler's house first and sellswords last, with the first house picked, and its Type column sorts by rank.
+**Grouped by rank.** Under each lord in the tree under Fealty, the houses that hold of him stand in groups by rank, each under its name in the realm's own words: dukes, counts, barons and landed knights, or strategoi, noyans and the rest by the realm. The Clans tab of the kingdom screen opens sorted by rank, the ruler's house first and sellswords last, with the first house picked, and its Type column sorts by rank.
+
+## Names by rank {#names-by-rank}
+
+The head of each house of a realm is called by the title of their rank wherever the game names them: on the map, over their party, in the encyclopedia, in conversations and in the news. The ruler as their people call their kings (*King Derthert*, *Monchug Khan*); the lord of a province, of a town or of castles by the titles of their realm (*Duke Aldric*, *Knyaz Raganvad*); a lord with no land by the realm's word for one (*Lord*, *Druzhinnik*, *Faris*); a landed knight by their people's word for a knight:
+
+| Kingdom | Landed knight |
+|---|---|
+| Vlandia | Sir / Dame |
+| Sturgia | Vityaz / Polyanitsa |
+| Battania | Laoch / Banlaoch |
+| Aserai | Faris / Farisa |
+| Nordvyg | Huskarl |
+| The empires | Kyr / Kyra |
+| Khuzaits | Nöker |
+
+The Khuzaits put the title after the name, the others before it. A house that gains or loses its rank is named anew, and the title goes when the rank goes. The rest of the family, sellswords and houses of no realm keep their own names. Your own house is named the same way.
 
 ## The political map {#the-political-map}
 
@@ -207,4 +288,4 @@ A town of a duchy held by a house of your kingdom, or a castle of a county whose
 
 ## Turn it off
 
-In the [settings file](../settings.md), set `TitlesEnabled` to `false`, or in the in-game options under *The houses of a realm*. `TitleDuchyRightsEnabled` and `TitleCountyRightsEnabled` turn off the rights of a duchy and of a county; `FelonyJusticeEnabled`, a lord's sentence of death for felony (the felon then only loses his land). `UlusTreasonWeighEnabled`: an AI khan claims a plotter's ulus as soon as the plot is known, without weighing it first. `ImperialThemesEnabled` and `KhuzaitUlusEnabled` turn off the themes and the ulus; they count only when a campaign begins, and switched off later the titles stand frozen (no dues, no changes) until switched on again.
+In the [settings file](../settings.md), set `TitlesEnabled` to `false`, or in the in-game options under *The houses of a realm*. `TitleDuchyRightsEnabled` and `TitleCountyRightsEnabled` turn off the rights of a duchy and of a county; `FelonyJusticeEnabled`, a lord's sentence of death for felony (the felon then only loses his land). `UlusTreasonWeighEnabled`: an AI khan claims a plotter's ulus as soon as the plot is known, without weighing it first. `TitleUsurpEnabled` turns off [usurping](#usurping-a-title) (a title of a house with no land then stays with it until won by the sword); `CountyTitlesEnabled`, [the county as a title of its own](#the-count-and-his-county) (the count is then whoever holds the town); `TitlePassAtPeaceEnabled`, a title [passing with conquered land](#counties-and-duchies) at the peace (it then sleeps with its old house); `FealtyDemandEnabled` and `FealtyOfferEnabled`, [demanding and offering fealty](#fealty-sworn-to-another-lord); `ThroneByDuchiesEnabled`, the [claim to the throne](civil-war.md#claims-to-the-throne) of a house with two duchies; `TitleSeedByTierEnabled`, the duke chosen by the tier of his house when a campaign begins (off: the house of the most prosperous town); `RankNamesEnabled`, the [names by rank](#names-by-rank). `ImperialThemesEnabled` and `KhuzaitUlusEnabled` turn off the themes and the ulus; they count only when a campaign begins, and switched off later the titles stand frozen (no dues, no changes) until switched on again.

@@ -35,7 +35,7 @@ In your quest log as well: almost everything the mod asks of you (a feast or hun
 Also in your quest log. A rivalry has its own entry, *"The feud with {rival}"* (see [Your rival](features/rival.md)). As a mercenary, your service shows as *"In the service of the crown of ..."*, and each task the ruler sends you has an entry of its own (see [Mercenary contracts](features/mercenary-contracts.md)).
 
 **Where are the mod's new tabs?**
-In the kingdom screen (**K**), after Diplomacy: **Crown** ([The royal court](features/royal-court.md); your vassal realms and overlord are under its **Tributaries**, see [Vassal realms](features/vassal-realms.md)) and **Realm** (every house of the realm under **Fealty**, its plots, feuds and claims, what waits on your word under **Pending**, and your **Envoys**; see [Factions and grievances](features/factions.md) and [Civil war](features/civil-war.md)). In the clan screen (**L**), the **House** tab gathers your own house's faith, claims and grievances: see [Your house at a glance](features/house-tab.md).
+In the kingdom screen (**K**), after Diplomacy: **Crown** (the court, the Marshal and the titles of the realm; see [The royal court](features/royal-court.md)) and **Realm** (every house of the realm under **Fealty**, your **Knights**, the **Tributaries** of the realm, its **Mercenaries**, the wars within, the causes, the claims, the assembly and your **Envoys**; see [The Realm tab](features/royal-court.md#the-realm-tab)). In the clan screen (**L**), the **House** tab gathers your own house's faith, claims and grievances: see [Your house at a glance](features/house-tab.md). Under **Fiefs**, **Gatherings...** and the **Lordship** list: see [Your fiefs and the encyclopedia](features/royal-court.md#your-fiefs-and-the-encyclopedia).
 
 **Where do I make peace?**
 Only on the **Terms of Peace** screen: press **Negotiate terms** on a war in the Diplomacy tab, or tell the enemy ruler in person that your realms should make peace. A white peace is there too, and a civil war or a feud of your realm ends there as well. Both councils vote on it. See [Terms of peace](features/war-and-peace.md#terms-of-peace).
@@ -52,8 +52,11 @@ Yes. Only the extra AI marriages and children on the [fast mode families](featur
 **Does it work with War Sails?**
 Yes.
 
+**Does it work on Bannerlord 1.4.8?**
+No. Kingdoms Alive is made for 1.5.7 only.
+
 **Is it in English only?**
-No. Optional translations into Español (LA), Português (BR), Русский, Türkçe and 简体中文 are separate downloads on the mod's Nexus page: see [Translations](getting-started.md#translations). They were made by AI and reviewed by AI, and have not yet been read through by native speakers. With a translation, the mod's settings in Mod Configuration Menu are in your language too. The same files serve on 1.5.7 and on 1.4.8.
+No. Optional translations into Español (LA), Português (BR), Русский, Türkçe and 简体中文 are separate downloads on the mod's Nexus page: see [Translations](getting-started.md#translations). They were made by AI and reviewed by AI, and have not yet been read through by native speakers. With a translation, the mod's settings in Mod Configuration Menu are in your language too.
 
 ## Roadmap
 - Fix any bugs that turn up.

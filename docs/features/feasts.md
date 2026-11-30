@@ -69,7 +69,7 @@ Speak to any lord of another house in the hall and choose *"A word, over the win
 
 ## Holding your own feast
 
-In a town or castle that belongs to your clan, the menu shows **Hold a feast here**. You need:
+In a town or castle that belongs to your clan, **See to your lordship** in its menu offers **Hold a feast here** (from anywhere, **Gatherings...** in the clan screen's Fiefs tab marks the way there). You need:
 
 - to be in a kingdom (as a vassal or as ruler, not as a mercenary);
 - your kingdom at peace with every other kingdom;

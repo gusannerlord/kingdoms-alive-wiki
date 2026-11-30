@@ -276,6 +276,14 @@ He serves you for **five years**, counted only while he is free (a prisoner's ti
 
 When his time is served, talk to him: **"Kneel, {name}."** Knight him with a charge of your own choosing (honour, valour, mercy or cunning). He goes home a knight, shaped by you: **+25 relation** with the head of his house, **+15** with him, **+5 renown**, and both he and the lord who gave him remember it for good. **"Not yet."** keeps him a while longer.
 
+### A squire from a village
+
+A village can give you a squire too. When you enter a village one of whose notables thinks well of you (**+30** or better), now and then (**1 in 10** each time) that notable asks for a word, from the village's menu or in any talk with them, and offers you their son as your squire, in their own voice. After any such offer, taken or not, no notable offers again for **120 days** (36 in fast mode). Never while you are yourself a lord's squire, nor in a village of a realm at war with yours, and only one at a time, besides a squire from a house.
+
+The son is a young man of the village's culture, built like a soldier of his people. He serves as a squire of a house does: the same **five years**, the same place among your companions, the journal following how he comes along, the governorship he leaves to come back to you, his family's grief if he dies in your service (**−40 relation** with his father or mother) or **−10** if you send him away early. The fireside questions, the practice bouts and the outline in battle are for a squire of a house only.
+
+When his time is served, the journal says so and he is marked on your map. Speak with him and choose: **keep him** in your household for good, as a companion of your house, or **send him home** to his family with your thanks (**+25 relation** with his father or mother, **+15** with him).
+
 ## They remember
 
 A lord you served remembers it for good (see [Lords who remember you](memories.md)). What they say depends on what you have become (still their squire, a modest knight, a great lord, a ruler, a sellsword) and on how you get on now: proud, cool, or bitter. One you walked out on, or who sent you away, remembers that instead.
@@ -313,4 +321,5 @@ In the settings file, set the switch to `false`. See [Settings](../settings.md).
 - `SquireJudgeEnabled`: your lord does not judge how you fought, nor call when they fall (the simple reward of standing over them applies instead).
 - `SquireBannerEnabled`: your lord never hands you their colours.
 - `SquirePupil`: no squire of your own is offered. `SquirePupilKeepsGear`: you can take his gear in the inventory. `SquirePupilFire`: he does not come to your fire. `SquirePupilBattle`: no outline, and he starts where the game puts him. `SquirePupilYard`: no bouts with him. `SquirePupilYardPeaceOnly`: bouts with him also in wartime.
+- `VillageSquire` (*A notable's son as your squire*): no village notable offers you their son. Numbers you can change: `VillageSquireMinRelation` (30), `VillageSquireChance` (0.1), `VillageSquireAgainDays` (120; `VillageSquireAgainDaysFast` 36).
 - `SquireYardEnabled`: no practice bouts with your lord. `SquireYardInTowns`: bouts only in castles, not in town arenas. `SquireYardPeaceOnly`: bouts by chance also in wartime (invitations stay peace-only). `SquireYardArrivalNotice`: the word on arriving is only a line in the log. `SquireYardInvites`: your lord never invites you to a bout.

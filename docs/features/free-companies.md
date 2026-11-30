@@ -30,6 +30,12 @@ Ask any tavern keeper in a town: **"I need swords. Many of them, and soon. Who i
 
 When you take your leave with **"That is all I needed to know. My thanks."**, a journal entry opens, **"Swords for hire"**, which marks on your map the towns where a company would sign with you today: one that is free, will take your coin, and whose earnest for the shortest term you have in your purse. If none would, no entry opens and the tavern keeper tells you why. The news goes stale after some days. Ask again for fresh news.
 
+## Who can hire them
+
+Any lord, you included, may hold several companies at once, but not a house that sells its own swords: while your house serves a crown as mercenaries, rides as a captain of a free company or leads a company of its own (see [Mercenary contracts](mercenary-contracts.md#riding-as-a-captain-of-a-free-company)), no captain sells you his. A landed knight, with a village or without, rides to war with a party of their own and hires none either. A lord's [squire](squire.md) still may. Nobody hires a company while shut up in a besieged town or castle: its column could only wait outside the siege lines.
+
+Wherever you are refused, the captain, the tavern keeper or the Realm tab says why. A company already in your pay when you take up a sellsword's contract or a knight's land serves out its term (you may still release it), but is not offered a renewal.
+
 ## Hiring in person
 
 Go to the company's town. Find the captain in the tavern, or use the town menu option **"Seek out the captain of the Thornwall Company"** (or whichever company is there). Ask **"What are your terms, captain?"** The captain names the daily pay and the earnest for each of three terms, a short one, a middle one and the long term, and you pick one.
@@ -43,6 +49,15 @@ If you are in another town, the tavern keeper can send a rider instead: **"Send 
 - The rider takes real time to get there, and the keeper tells you roughly how long. A journal entry, **"A rider to the Thornwall Company"**, follows him.
 - If the company has gone when he arrives, or you have been taken prisoner, he rides back and **returns your earnest**. He keeps his fee.
 - If you reach the company's town before your rider, you can seal the deal with the captain yourself: **"The terms are the ones my rider carries, silver and all. Take my hand on them now."**
+
+## From the Realm tab
+
+In the kingdom screen (**K**), the Realm tab's **Mercenaries** section has two buttons:
+
+- **Clan**: the free companies your house hires for itself, paid from your purse. Those in your pay (where each stands, its pay a day, **"Release..."** once it stands with you), those you could hire now with what they ask (**"Hire..."**: with the captain in person if you are in the company's town, otherwise by a rider from where your party stands, within a rider's reach), and those that will not sign, with the true reason.
+- **Realm**: the game's own mercenary houses, as your realm may take them into its pay. Those in your realm's pay (their rate per influence point, what they are paid at the day's end, their days of service), those its ruler could hire now and at what rate (**"Hire..."**), and those that will not come, with the reason. **"Dismiss..."** ends a contract by the game's own rules: what is owed for their deeds is paid from your purse, or refused at a cost in their leader's regard, and either way -2 with their leader. Only the ruler acts here; a vassal sees it all, with the buttons greyed.
+
+Without a realm, hire and release through the talk and the menus as above.
 
 ## What it costs
 
@@ -101,9 +116,9 @@ Prisoners are not dead. If a company's men are captured anywhere, the company bu
 
 ## AI lords hire them too
 
-Now and then a free company is hired by a lord in need. Only clan leaders whose realm is at war and who are within a rider's reach can hire them, the most hard-pressed first (a besieged fief, a fief just lost, a realm much weaker than its enemy).
+Now and then a free company is hired by a lord in need. Only clan leaders whose realm is at war and who are within a rider's reach can hire them, the most hard-pressed first (a besieged fief, a fief just lost, a realm much weaker than its enemy). A lord may hold more than one, but each he already holds weighs against his need: a second only for a fief lost lately or one of his realm or house under siege, a third only for one of his own house under siege. Nobody who sells his own swords, no landed knight and no lord shut up in a besieged place hires one.
 
-A lord only signs if, after the earnest, the whole term's pay and the blood money, they would still have a great deal of gold left. In practice this means rulers and well-off houses. The AI never holds more than a few companies at once. The claimants of a [feud](factions.md#when-a-reckoning-takes-up-arms-feuds-between-houses) may hire them too once they have declared it, by the same reckoning, but they always leave a few companies free for you. If the lord is of your realm or near you, you hear of it: *"Word on the road: ... has hired the Thornwall Company..."*. You may meet their column on the road or at sea, and if it is your enemy's, you can attack it.
+A lord only signs if, after the earnest, the whole term's pay and the blood money, for this company and those already in his pay, they would still have a great deal of gold left. In practice this means rulers and well-off houses. The AI never holds more than 4 companies at once. The lords of both sides of a [feud](factions.md#when-a-reckoning-takes-up-arms-feuds-between-houses) may hire them too once it is declared, taking turns, by the same reckoning (one who holds a company already may hire a second for the feud, not a third), but they always leave a few companies free for you. If the lord is of your realm or near you, you hear of it: *"Word on the road: ... has hired the Thornwall Company..."*. You may meet their column on the road or at sea, and if it is your enemy's, you can attack it.
 
 ## Turn it off
 In the settings file, set the switch to `false`. See [Settings](../settings.md).

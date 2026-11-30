@@ -34,7 +34,7 @@ The men of a land owe their service to its lord.
 
 **On anyone else's lands** you are an outsider, and so is everyone else: a lord of another realm, a sellsword, a house with no land there, and also the ruler and the great lords, outside their own fiefs. A duke's or a count's vassals hold their lands for him, but the men of those lands answer first to the vassal. An outsider:
 
-- takes only the cheapest of each notable's men (a little more in a town than in a village), however much the notable likes him;
+- takes only the two cheapest of each notable's men, however much the notable likes him;
 - never takes the young nobles waiting there: *"The well-born I keep for {lord}, their lord."*;
 - pays a **fee for the right of levy** on top of the price, to the head of the lord's house. It shows on the recruit screen as **"The right of levy"**, and you are told what you paid: *"You paid ... to ...'s steward for the right to raise men in ..."*.
 
@@ -46,11 +46,31 @@ The notables say it in their own words when a man is closed to you: *"These men 
 
 **A notable who dislikes you** gives even the lord of the land only part of his men: *"The custom owes you some of these men, and you shall have them. The rest will not march for you while there is bad blood between us."* Mend the relation and the rest will follow you.
 
-**Battanian clients.** In the Battanian hills a man follows those he is bound to by friendship as well as by land. In a Battanian village, a notable who thinks highly of you opens a few more of his men to you even where you are an outsider.
+**No skill opens more men.** The game's perks that opened more of a notable's men do something else now, for you and the lords of the AI alike, and their descriptions in the game say so:
 
-**Your skills still count.** The game's perks that open more of a notable's men (**Artisan Community**, **Combat Tips**, **Firebrand**, **Flexible Ethics**, and your engineer's **Engineering Guilds**) open as many more in lands not your own, after what an outsider may take, the young nobles too once the rest are yours. The lords of the AI use their own perks the same way.
+- **Combat Tips**: each man raised from a notable of your culture comes with up to 75 experience of drill, never enough to rise at once.
+- **Firebrand** and **Flexible Ethics**: as governor, more volunteers a day (+30%), in the villages of the town or castle governed for Firebrand, from the merchants, artisans and gang leaders of the town governed for Flexible Ethics.
+- **Engineering Guilds**: as governor, +1 prosperity a day in the town or castle governed.
+- **Artisan Community**: the fee for the right of levy you pay is cut by half.
 
-**Serving for pay.** While your house serves a realm as mercenaries, you may take a little more of each notable's men than other outsiders.
+**Serving for pay.** While your house serves a realm as mercenaries, you may take one more of each notable's men than other outsiders, in the lands of the realm that pays you.
+
+## Conquered lands { #conquered-lands }
+
+A people does not take up arms for its conquerors overnight. When a town or castle passes to another realm, by siege or at the peace table, and its people differ from that realm in culture or in faith (the realm's culture, and its ruling house's faith), it and its villages give that realm no men at all for a while:
+
+| Its people differ in | No men for | Back up to the most it will give by |
+|---|---|---|
+| Culture or faith | 24 days | day 50 |
+| Both | 48 days | day 100 |
+
+After that the men come back one by one, a notable's first place opening first, up to a ceiling for as long as they still differ: four fifths of the men while one differs, three fifths while both do. Only once the place has taken up its rulers' [ways](faith-and-ways.md) does it give them all again (if fiefs are set never to change their ways, it gives all of them once its days of recovery are over). When what differs changes, the ceiling moves over 30 days.
+
+- It binds whoever serves the realm that holds the place: its lords, its garrisons and you alike, the castle's muster too. The priests of the faiths and the sheriffs of the writ keep their own men.
+- A realm retaking land of its own culture and faith pays nothing. A fief granted within a realm, or changing hands between the two sides of a civil war or a feud, starts nothing; a town that rises and takes itself back is its own people's again.
+- The recruit screen says why, in the folk's words: *"The folk of Pravend still call your realm foreigners and conquerors, and not one of their sons will take its coin yet."* When you take such a place, and when the people of one of yours come round to your rule, you are told.
+
+This works even with the rest of recruitment by the land switched off.
 
 ## The castle's muster
 
@@ -78,6 +98,7 @@ A young noble waits for the lord of the land: an outsider cannot take him (excep
 - A garrison raises its own men on its lord's lands with his right, and takes the young nobles waiting there before the common men.
 - A garrison that raises men on another lord's lands pays him the fee. When yours do, you hear of it: *"Your garrisons paid ... to ... for the right to raise men on his lands."*
 - A lord taking men from his garrison takes its nobles first.
+- A garrison's men who can rise one way or another go either way, so a town or castle ends up with a mix of troops, not all of one kind. Lords keep the base game's choice.
 - A lord of the AI who comes to a town or castle of his own takes the knights of its garrison and leaves as many of his common soldiers in their place, so his host carries the best men and the walls keep their numbers. Your own garrisons are left to you: swap them yourself at the garrison screen.
 
 ## Wages and rising in rank
@@ -114,5 +135,7 @@ The lords of the AI live by the same rules: the same right of levy, the same fee
 ## Turn it off
 
 Recruitment by the land is on by default. Set `RecruitmentEnabled` to `false`, in the game's options or in the settings file, to go back to the base game in all of it: who may raise men where, how fast they come back, what they cost the land and what they are paid. Each part can also be turned off on its own. See [Settings](../settings.md).
+
+[Conquered lands](#conquered-lands) has its own switch, `ConquestRecruitEnabled`.
 
 Turned off in a campaign under way, the castles' keepers stay but raise no men and are no longer offered in the castle's menu, and the notables' men go back to the base game's as they are taken.

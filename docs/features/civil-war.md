@@ -48,7 +48,8 @@ Only a house with a **claim to the throne** can be a pretender. The claim belong
 - **it married into the royal house**: its head's husband or wife is close kin of the ruler;
 - **it once ruled the realm**: a house that wore this crown before, for example one deposed in an earlier civil war or one that lost the throne in a vote;
 - **the law of the realm counts it among the worthy**. Under a law that has the lords choose among the heads of houses (Senate, Acclamation, Tanistry, Shura, Thing, Feudal Elective, Veche, Rule of the Strongest; by custom, the Northern and Western Empire, Battania, the Aserai and the Nords), the three houses with the best [claim to rule](succession.md#what-makes-a-claim), besides the ruler's own, have a claim too;
-- **it is among the mightiest of the realm**. Under a law of blood and under the Kurultai (by custom, Vlandia, Sturgia, the Southern Empire and the Khuzaits), the two houses with the best claim to rule, besides the ruler's own, have a claim too.
+- **it is among the mightiest of the realm**. Under a law of blood and under the Kurultai (by custom, Vlandia, Sturgia, the Southern Empire and the Khuzaits), the two houses with the best claim to rule, besides the ruler's own, have a claim too;
+- **it holds a claim of blood** that came down to it from a [pretender](#pretenders-of-the-kings-blood) who died without the crown.
 
 The ruling house itself never plots. Every civil war the rebels win adds the deposed house to those that once ruled, so claims grow with the realm's history.
 
@@ -71,7 +72,7 @@ A calculating leader is likelier to start one, an honourable one far less.
 
 ### Who it would crown {#who-it-would-crown}
 
-A pretender needs a claim to the throne, a house of real strength (judged by the Clan Strength shown on the clan's page in the Encyclopedia), and no warm regard for the ruler: a lord who is merely cool toward the ruler will still take the crown if it is offered.
+A pretender needs a claim to the throne, a house of real strength (judged by the Clan Strength shown on the clan's page in the Encyclopedia; not a [pretender of the king's blood](#pretenders-of-the-kings-blood)), and no warm regard for the ruler: a lord who is merely cool toward the ruler will still take the crown if it is offered.
 
 - If the house that starts the plot can be crowned itself, it is its own pretender. The plot then starts only if at least one other clan would join it straight away.
 - If not, the plot is born together with the house with a claim that leans to it most, weighed like any lord deciding whether to join (see below), with the plot's leader as the man asking and the crown it would wear in the balance. That house joins at once as the plot's first member.
@@ -79,6 +80,16 @@ A pretender needs a claim to the throne, a house of real strength (judged by the
 - **A crown offered in secret.** Your house is weighed like any other. If it fits the lord best, he writes to you in secret (**"A crown offered in secret"**), in his own voice, with the reasons that truly moved him: your house's right to the throne and its strength, and what weighed most (your friendship, your quarrel with the ruler, a weak claim on the throne, kinship, faith, allies already in the plot...). Accept, and the plot is born to crown your house; burn the letter, and he looks elsewhere.
 
 **The pretender is fixed** for the life of the plot: it is never replaced by another. If the pretender's house dies out, leaves the plot, leaves the kingdom or turns mercenary, comes to the throne, or **loses its claim**, the plot ends. A claim can be lost when the ruler dies and the new one is not kin, when the husband or wife who tied a house to the royal one dies, or when a house slips from among the worthy or the mightiest; once a house is a pretender, it keeps such a claim as long as it stays near the top of the realm's claims.
+
+### Pretenders of the king's blood {#pretenders-of-the-kings-blood}
+
+The lords who plot look first to the ruler's own blood. A brother or sister of the ruler, or a son or daughter who is not the heir, at the head of a house of their own and on bad terms with the ruler, is the pretender the discontented lords prefer; among them, the brother or sister first. Such a pretender needs no strength of their own: a house with no town or castle may be crowned for its blood, and so may a [landed knight](landed-knights.md), whose house becomes a full house of the realm if it wins. The worse a house stands with the ruler, the more the pretender's right draws it to the plot.
+
+No plot ever crowns a house headed by the ruler's father or mother, or by the one the crown is coming to anyway (the heir under a law of blood, or the house a peace has promised the crown), nor one the realm's law bars from the throne. Such a house may still lead a plot for another, or join one. If the pretender comes to be one of them while the plot is under way, the plot falls apart; once the war has begun, the rebels crown their strongest house that can be crowned instead.
+
+- **You:** if you are that kinsman, the plot's leader may write to offer you the crown, weighed like any other candidate; refuse, and the plot looks to the next. Being of the blood, you may start a plot of your own without the strength a pretender usually needs (not as a landed knight), and you may urge another kinsman of the ruler, a landed knight too, to press their claim.
+- **In the war:** a pretender with no town or castle, whose plot another house leads, rides in the army of their main backer. They gather no army of their own, and no other lord may call them into one, you included: the army screen greys them with the reason. A pretender who leads the plot, or holds a town or castle, rides like any other lord.
+- **A claim that outlives its holder.** Whoever a plot names for their blood keeps that claim for life. If they die without the crown, their children inherit it, weaker each generation, and weaker still if it was never pressed by being named in a plot, until it fades out after a few generations. It is fulfilled, for the whole line, once one of them sits on the throne, and lost if the realm falls.
 
 ### Several plots at once {#several-plots-at-once}
 
@@ -213,7 +224,7 @@ A civil war is decided by the game's own **war score**, on the Diplomacy tab, as
 
 Nobody is ever made to take a peace, and a peace follows the course of the war:
 
-- **The first weeks.** Blood runs too hot: no talk of peace at all, unless one side is crushed.
+- **The first weeks.** Blood runs hot: peace may be offered, but both sides want it far less, so it takes very rich terms, or one side crushed, to end the war so soon. This fades day by day, and sooner the more one side has the better of it.
 - **Peace can be talked of.** Either side may set out terms, and the other must truly want them. So soon, no peace is made for nothing: the terms must give the side ahead something, if only a sum in silver, and while the two sides stand even there is no peace yet.
 - **The war drags on.** The lords of both sides grow weary of it, and a peace is more welcome than it was, above all to the side behind. A peace that gives the side ahead nothing is possible again.
 - **Both sides are sick of it.** Their lords want it ended more than they want to win it.
@@ -304,7 +315,7 @@ It is not impossible: a kingdom with a strong grievance may still attack. In the
 
 ## Your part in it
 
-Everything below needs you to lead your clan as a vassal (not a mercenary) of the kingdom, and neither you nor the lord you talk to can be a prisoner. You talk to clan leaders of your own kingdom: choose *"There is something I'd like to discuss."* and the plot options appear among the others.
+Everything below needs you to lead your clan as a vassal (not a mercenary) of the kingdom, and neither you nor the lord you talk to can be a prisoner. You talk to clan leaders of your own kingdom: choose *"There is something I'd like to discuss."*, then *"There are matters of the realm I would speak of, away from other ears."*, and the plot options appear among the others. Almost all of it can also be done with buttons in the [Realm tab](#the-realm-tab), without a lord in front of you.
 
 ### What you can say to a clan leader {#what-you-can-say-to-a-clan-leader}
 
@@ -354,6 +365,8 @@ Open the kingdom screen (**K**) and pick the **Realm** tab, from anywhere. Its s
 If you are in the plot, the top line and a bar show how much of the realm it holds and how close it is to rising. If you are not, you only learn who leads it, and only once you have found out. Once you know who leads it, the text also says whom it would crown and by what right, for example *"... gathers the lords who would crown {pretender} of the {Clan}, brother to {ruler}."* Your journal entry for the plot says the same. Under the entry, **"How it stands"** tells you what a lord in your place would weigh before acting, in words, without the odds.
 
 On the left, **Your standing** shows your house's bonds in the realm: its claim to the throne (and, without one, how a house comes by one), the oath, the plot or cause it is in, its mark of treason and its grievances. Under **Claims**, **Your house's rights** shows your [rights to fiefs](fief-rights.md). Under **Fealty**, choose any house to see what you can do with it: an envoy to win it to your plot, or, as ruler, to keep it loyal.
+
+**Buttons for every step.** At the top of **Causes**, **"Start a plot"** begins your own plot with no lord in front of you (in a realm of the Empire, **"Start a coup"** too), and **"Urge a claimant..."** asks the head of a house with a claim to press it, as in person: each house in the list shows the lord's answer or the odds, and the throw is made when you click. On a plot's entry: **"Join the plot"** (its leader's answer, greyed when he would say no), **"Leave the plot"**, **"Win a lord over..."** for your own plot, **"Keep a lord loyal..."** for a ruler (both send an envoy), and **"Demand abdication"** for your own plot, with its odds. A button that cannot be used now is greyed, with the reason in its tooltip.
 
 ### Leading your own plot
 
@@ -436,6 +449,8 @@ In the settings file (see [Settings](../settings.md)):
 - `RealmSizeAmbitionEnabled` to `false`: the size of a kingdom no longer makes its lords more rancorous or ambitious.
 - `PlotsOnlyInLargeRealms` to `true` (off by default): the old way, where the AI plots only in a kingdom that is too large or under a ruler with a weak claim, and an AI plot ends once its kingdom has been back below "too large" for a while.
 - `ThroneClaimsEnabled` to `false`: plots work as before the claims to the throne: the house that starts a plot is always its pretender, and the ruler's close kin never plot.
+- `PretenderFactionEnabled` to `false`: plots choose their pretender as before, with no preference for the ruler's own blood.
+- `PretenderInheritEnabled` to `false`: a pretender's claim dies with them.
 - `InternalWarScoreEnabled` to `false`: civil wars and feuds keep the base game's war score, with no Objective line and the peace open from early on with the other side's consent.
 - `WarPrisonersLineEnabled` to `false`: no Prisoners line in the war score.
 - `NoWhitePeaceBeforeWearyEnabled` to `false`: a white peace may be made as soon as peace can be talked of.

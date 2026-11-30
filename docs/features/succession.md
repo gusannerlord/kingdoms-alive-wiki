@@ -122,6 +122,10 @@ A ruler with a strong claim is the opposite, more gently: lords lean away from p
 
 A good claim to rule is not the same as a **claim to the throne**: only some houses could ever be put on the throne by a [plot](civil-war.md#claims-to-the-throne). A house has a claim to the throne when its head is close kin of the ruler at the head of a house of their own (father or mother, son or daughter, brother or sister, husband or wife), when it married into the royal house, when it once ruled the realm, or, under a law that has the lords choose (Senate, Acclamation, Tanistry, Shura, Thing, Feudal Elective, Veche, Rule of the Strongest), when it is among the three houses with the best claim to rule besides the ruler's; under the laws of blood and the Kurultai, the two houses with the best claim to rule besides the ruler's, among the mightiest of the realm, have a claim too.
 
+### A claim that outlives its holder {#a-claim-that-outlives-its-holder}
+
+A lord a [plot](civil-war.md) put forward for their blood keeps that claim for life. If they die without the crown, their children inherit it, weaker with each generation; a claim never pressed loses half again when its holder dies, and once it is too thin it is lost. The Crown tab lists such a house among the claimants, *"as heir to the claim of {ancestor}, who died without the crown"* or *"by an old claim come down from {ancestor}, worn thin by the generations"*. If the claim comes down to you, you are told, and urged to press it before it fades. The same for you and for the AI.
+
 ### How a house wins a claim {#how-a-house-wins-a-claim}
 
 If your house is a vassal of the realm with no claim to the throne, the tooltip of **Claim to the throne** under **Your standing** in the Realm tab of the kingdom screen, and a line at the end of the claimants in the Crown tab (*"Your own house has no claim. ..."*), tell you how to come by one under your realm's law: a marriage into the ruling house, your head close kin of the ruler, a house that once ruled, or, where the law names them, a place among the first houses by their right to rule. For that last way they also tell you what the law weighs most, where your house stands (for example *"Your house stands fifth of the houses of the realm by that right"*, and how many of the first have a claim), and where it falls furthest short of the house with the most of it, or that it already has as much as any. Landed knights and a house serving for pay are not reckoned among them.
@@ -141,4 +145,4 @@ In the realms of the Empire, the throne can also change hands by a strategos's c
 
 ## Settings
 
-All on by default: `SuccessionLawsEnabled`, `SuccessionLawChangeEnabled`, `RightToRuleEnabled`, `RightToRulePlotsEnabled`, `RightToRuleOathEnabled`, `RightToRuleWarEnabled`, `RightToRuleCouncilEnabled`, `RightToRuleNotifyPlayer`. See [Settings](../settings.md#kingdoms-and-court).
+All on by default: `SuccessionLawsEnabled`, `SuccessionLawChangeEnabled`, `RightToRuleEnabled`, `RightToRulePlotsEnabled`, `RightToRuleOathEnabled`, `RightToRuleWarEnabled`, `RightToRuleCouncilEnabled`, `RightToRuleNotifyPlayer`, `PretenderInheritEnabled` (a claim that outlives its holder). See [Settings](../settings.md#kingdoms-and-court).

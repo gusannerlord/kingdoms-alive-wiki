@@ -233,7 +233,7 @@ The ruler offers you a castle of their house, their hand as your liege and the t
 - *"I kneel, and I swear. My sword and my roads are yours."*: you become their vassal (as with the game's own oath), lord of the castle, and you keep the writ. No sheriff counts your men any more.
 - *"You honour me. But a hunter rides best with no lord but the law."*: you stay free with the writ, and the offer comes again in **60 days**.
 
-If there is no castle to spare when you arrive, the ruler says so and sends for you again when there is.
+If there is no castle to spare when you arrive, the ruler says so and sends for you again when there is. While you lead a [free company of your own](mercenary-contracts.md#a-company-of-your-own), the summons waits: a crown takes no vassal who sells swords. Hand the company over first.
 
 ### The hunters' castle
 

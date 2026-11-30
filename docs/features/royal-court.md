@@ -9,53 +9,63 @@ The kingdom screen (**K**) has two new tabs after Diplomacy: **Crown**, for what
 The **Crown** tab lists:
 
 - **The Crown**, picked first: the ruler's portrait, the realm's law of succession, the ruler's [right to rule](succession.md) as a bar with the words the lords use for it, the portraits of the heir and of the strongest pretender, the houses with a [claim to the throne](succession.md#claims-to-the-throne) and why, and the [laws of the crown](crown-laws.md#the-crown-screen) in force, with what each does to the houses' regard and the buttons to change them;
-- the five **offices**, with each holder's portrait and name, or *Vacant*. Pick one to see who holds it, a bar with how much of the office's full effect their skill brings (their skill under it, with words such as *"a sure hand"*) and what it gives right now. As ruler, **Dismiss** relieves a holder; you name someone by speaking with them or sending an envoy (see [Naming your court](#naming-your-court-as-ruler));
-- **Marshals of the Fronts**, in war: who leads the realm's lords against each enemy realm, and, as ruler, **Take a command away** (see [Command your armies](command-your-armies.md));
+- the five **offices**, with each holder's portrait and name, or *Vacant*. Pick one to see who holds it, a bar with how much of the office's full effect their skill brings (their skill under it, with words such as *"a sure hand"*) and what it gives right now. As ruler, **Appoint...** (or **Replace...**) and **Dismiss** (see [Naming your court](#naming-your-court-as-ruler)). As a vassal, **Lay down the office** for one you hold, **Ask to serve again** for one you laid down, and, for the Marshal, **Ask for the seat** (see [Laying down an office](#laying-down-an-office)). While an AI ruler is a captive, each office says who acts as [regent](#a-regent-for-a-captive-ruler). Under the Marshal, your ruler's plan for the war and, for the ruler, **Send the realm's word** (see [Command your armies](command-your-armies.md));
+- **Marshals of the Fronts**, in war: who leads the realm's lords against each enemy realm. As ruler, **Give a command** and **Take a command away**; as a vassal, **Ask for a command...** and **Lay down my command** (see [Command your armies](command-your-armies.md));
 - **Petitions**: how many people are waiting for you to [hold court](#holding-court), and whether your fiefs have begun to suffer for the wait;
 - **Oaths of fealty**: while the houses are swearing to a new ruler, where each one stands;
-- **Titles**: the duchies and counties of the realm, its themes or its ulus, and its landed knights (see [Dukes, counts and castellans](titles.md)); in a realm without titles, **Landed knights**;
-- under **Tributaries**, the realms tied to yours: your vassal realms, your overlord, and an enemy that demands your fealty (see [Vassal realms and annexation](vassal-realms.md#tributaries-in-the-crown-tab)).
+- **Titles**: every title of the realm, counted on the entry (*"{N} titles"*): the crown, its duchies, themes or ulus, its counties and its castles, row by row from the highest rank down, with the faces of the houses that hold them (see [Dukes, counts and barons](titles.md)). In a realm without titles, **Landed knights** instead.
 
-The **Realm** tab is described below.
+The **Realm** tab is described below. The realms tied to yours (your vassal realms, your overlord, an enemy that demands your fealty) are under its **Tributaries** (see [Vassal realms and annexation](vassal-realms.md)).
+
+Every action of these tabs follows the same rules as the same deed in person, with the same answer, and is greyed with the reason when it cannot be done now. A lord who would turn you down is greyed too, with why, before you click.
 
 Kingdoms Alive adds to the game's screens instead of replacing them (it needs [UIExtenderEx](../getting-started.md#requirements)), so other mods that add to the same screens keep working beside it.
 
 ### The Realm tab {#the-realm-tab}
 
-Everything that sets the houses of a realm against one another, in one place: who answers to whom, who is loyal and who is not, the feuds, the plots and causes, the rights to fiefs, the assembly, what waits for your word and the envoys you have on the road. It is the last tab of the kingdom screen, after Crown. It looks the same whether you rule the realm, serve it as a vassal or fight for it for pay; only what is open to you changes. Each section opens with a line from your household on what it holds and what you can do there in your place. An empty list always says why it is empty, and every greyed action says why it cannot be done.
+Everything that sets the houses of a realm against one another, in one place: who answers to whom, your knights, the realm's tributaries and sellswords, the feuds, the plots and causes, the rights to land, the assembly and your envoys on the road. It is the last tab of the kingdom screen, after Crown, and is laid out like the game's Policies tab. It looks the same whether you rule the realm, serve it as a vassal or fight for it for pay; only what is open to you changes. Each section opens with a line from your household on what it holds and what you can do there in your place. An empty list always says why it is empty, and every greyed action says why it cannot be done.
 
 The tab adds no rules. Every button in it does what the same deed does in person or by envoy, with the same answer, and every conversation in person is still open to you.
 
-**On the left**, the realm you are looking at (the arrows by its name go through the other realms of Calradia), the sections, with how many entries each holds, and **Your standing**: your relation with your ruler, your claim to the throne, the traitor's mark, your offices, your oath, your bonds and allies, your lands and the grievances (see [Your house at a glance](house-tab.md#your-house-in-the-realm-tab)). Wars within, Causes, Claims and Assembly list their entries under the section's name; pick one and it fills the middle of the screen.
+**On the left**, the realm you are looking at (the arrows by its name go through the other realms of Calradia), the sections, which fold open and shut, with how many entries each holds, and **Your standing**: your relation with your ruler, your claim to the throne, the traitor's mark, your offices, your oath, your bonds and allies, your lands and the grievances (see [Your house at a glance](house-tab.md#your-house-in-the-realm-tab)). Wars within, Causes, Claims and Assembly list their entries under the section's name; pick one and it fills the middle of the screen.
+
+**On the right**, the house you picked, in a panel you can fold away: its head in 3D, traits, relation, liege, friends and foes, its people in the realm's service, and under them **What you can do with the {house}**, what can be done now first and what cannot after it.
 
 #### Fealty
 
-The realm as a tree: the ruler at the root, each house under the lord it answers to (see [Liege and Vassals](titles.md#liege-and-vassals)). Each card shows the house's banner with its [mark of rank](titles.md#marks-of-rank), its head and title, the landed knights it has, and, in gold under the title, the first office of the court or command one of its people holds. A legend over the tree names each mark of rank in the realm's own words. Click a card to pick a house; drag to move the tree.
+The realm as a tree: the ruler at the root, each house under the lord it answers to (see [Liege and Vassals](titles.md#liege-and-vassals)). Each card shows the house's banner with its [mark of rank](titles.md#marks-of-rank), its head and title, the landed knights it has, and, in gold under the title, the first office of the court or command one of its people holds. A legend over the tree names each mark of rank in the realm's own words. Click a card to pick a house (its panel opens on the right); drag to move the tree.
 
-What is yours bears the gold frame of the game, here and in every section, and comes first: your own house, its vassals and knights, and whatever aims at your house. Your own house's panel holds your lord, your titles, your knights, your dues and the grant of land to a knight (see [Your house at a glance](house-tab.md#your-house-in-the-realm-tab)).
+What is yours bears the gold frame of the game, here and in every section, and comes first: your own house, its vassals and knights, and whatever aims at your house.
 
-Five buttons over the tree colour the cards, each with its legend:
+Two buttons over the tree:
 
-- **Liege**: the tree as it is, who answers to whom up to the crown.
-- **Loyalty**: each house as a friend of the crown, neither friend nor foe, or an enemy of the crown, as the ruler's page in the encyclopedia lists them, and the traitors marked. In your own realm, pick a house to read its mood and grievance.
-- **Plots**: your own realm only. Each house's stance on the plots you know of, and *unknown* where you have not found out.
-- **Feuds**: the houses at feud, the claimants in one colour and the holders in another, with a line from the head of the claimants to the head of the holders; a feud being fought and one only threatened or laid aside are told apart.
-- **Claims**: a line from each house to the land of another it has a right to, close-set for a firm right and sparse for a weak one.
+- **Liege**: the tree as it is, who answers to whom up to the crown, with your relation with the head of each house on its card.
+- **Claims**: which houses claim the lands and titles of others and whose are claimed, each card marked as claiming, claimed or both, with your own claims and the claims you are forging told apart. Pick a house to see the claims you can forge or press on its lands (see [Rights to fiefs](fief-rights.md)).
 
-Under the tree, a box reads out what the button says of the house you picked. None of this shows anything you could not already learn in another screen: a plot you have not found out stays hidden here too, and looking at another realm, you see only what is known beyond its borders.
+Looking at another realm, you see only what is known beyond its borders.
 
-**On the right**, the house you picked: its head in 3D, traits, relation, liege, friends and foes, its people in the realm's service, and under them **What you can do with the {house}**, what can be done now first and what cannot after it:
+Under **Liege**, the actions for the house you picked:
 
 - **Send an envoy...**: the envoy windows of the encyclopedia, exactly as from the lord's page (see [Envoys](envoys.md#sending-an-envoy)).
-- **One line for each errand** that has a bearing on the realm's quarrels: win the house over to your plot, keep it loyal to the crown (only if you rule), win it to your cause, ask it to ride with you in your feud, press a right against it by the sword, petition the throne, ask for a pact between your houses, call an ally to war, swear fealty to a new ruler, offer an office at court or a command, demand fealty, or release a landed knight. Each sends an envoy to that house with the errand in mind: you choose who goes, and it is the first matter offered when the envoy is heard.
+- **One line for each errand** that has a bearing on the realm's quarrels: win the house over to your plot, keep it loyal to the crown (only if you rule), win it to your cause, ask it to ride with you in your feud, petition the throne, ask for a pact between your houses, call an ally to war, swear fealty to a new ruler, demand fealty, or release a landed knight. Each sends an envoy to that house with the errand in mind: you choose who goes, and it is the first matter offered when the envoy is heard.
+- What used to be said only to the lord's face, done from here at once, with the same rules and the same answer: **Pass judgment...** on a house of your realm that rose against you and lost; **Their oath...** (a new ruler, to a house that has not sworn) and **Your oath...** (your own oath to a new ruler); **Offer your fealty** to the lord whose title your land lies in; **Sway their vote...** in the council on a war or a peace; **Stand together**, a pact between your houses, with the chance that the lord agrees in brackets.
+- As ruler, **Name to your court...** and **Give a command...**: pick a lord of that house and the office, or the war, at once (see [Naming your court](#naming-your-court-as-ruler)).
 - **Seek him out** (or **Seek her out**), or **Stop seeking**.
 
+Under **Claims**, the actions are those of your rights against that house: forging a claim and pressing one by the sword.
+
 Only what the lords of Calradia also do has a line of its own. What only you do (asking for a meeting, sounding a lord out, a gift, offering your own sword in a feud, and the like) is still there in conversation, and for your envoys to raise once they stand before the lord.
+
+#### Knights, Tributaries and Mercenaries
+
+- **Knights**: the [landed knights](landed-knights.md) sworn to your house, each with their land, their men and their regard for you, the villages still free for a new knight, what raising one costs, and the buttons to raise one from a soldier of your party or a companion. A knight with no land can be given one with **Grant a village...**.
+- **Tributaries**: the crowns bound to your realm by tribute or fealty: the realms that pay it tribute, the realm it owes fealty to, and any enemy that demands its fealty, each with what can be done (see [Vassal realms and annexation](vassal-realms.md)).
+- **Mercenaries**: two buttons, **Clan** and **Realm**. Under **Clan**, the [free companies](free-companies.md) your house hires for itself from your own purse; under **Realm**, the minor houses the crown hires from the realm's purse, which only the ruler can hire or dismiss (see [Mercenary contracts](mercenary-contracts.md)).
 
 #### Wars within, Causes, Claims and Assembly
 
 - **Wars within**: the feuds between the houses of the realm and the [warnings before arms](factions.md#warning-before-arms), with **Yield** and **Withdraw** where they are yours to use.
-- **Causes**: the houses' mood, the plots against the crown you know of, a plot to [break away](civil-war.md#breaking-away-yourself) and the charters, with **Raise the banner**, **Seek independence** and **Strike for the throne** when they are yours.
+- **Causes**: the houses' mood, the plots against the crown you know of, a plot to [break away](civil-war.md#breaking-away-yourself) and the charters, with the buttons to begin, join or leave a plot or charter, win lords to it, and **Raise the banner**, **Seek independence** and **Strike for the throne** when they are yours.
 - **Claims**: your house's [rights to fiefs](fief-rights.md) and titles and the rights of others to yours, with **Press by the sword** and **Petition the throne**.
 - **Assembly**: the reckonings of your realm and how the [assembly](assembly.md) is like to judge them once it gathers.
 
@@ -63,13 +73,9 @@ They tell of your own realm; with another realm picked, a line says so. While yo
 
 #### How it stands
 
-Beside each action that weighs on the realm's quarrels, a line **How it stands: ...** opens a block with what a lord in your place would weigh before doing the same: your side against theirs, whether your host could reach the walls, the men you could still raise, a war abroad that holds lords back, a right the crown has judged, a lord's regard for you and for the ruler, their grievances, their character. Each one in words, with a bar where a bar says it better, and in the voice of your household. It never decides for you. In the other sections the blocks stand under the entry you picked, headed **How things stand**. Only one is open at a time.
+Beside each action that weighs on the realm's quarrels, a line **How it stands** opens a block with what a lord in your place would weigh before doing the same: your side against theirs, whether your host could reach the walls, a war abroad that holds lords back, a right the crown has judged, a lord's regard for you and for the ruler, their grievances, their character. Each one in words, with a bar where a bar says it better, and in the voice of your household. It never decides for you. In the other sections the blocks stand under the entry you picked, headed **How things stand**. Only one is open at a time.
 
 A lord whose stance you have not sounded keeps their reasons to themselves, and the block never names who is in a plot.
-
-#### Pending
-
-Everything that waits for your word, in one list: a letter of a feud, a charter laid before you, a case of the assembly, an oath, a lord's plea, a sentence, an envoy's letter with a price, terms of peace, a vote of your realm's council, an envoy who waits before a lord to speak for you, and the rest of what the realm asks of you. Each line says what it is and who asks it, and when something holds it back right now, it says so. Pending only lists: the windows come as before, and nothing is answered by looking at the list.
 
 #### Envoys
 
@@ -86,9 +92,22 @@ Most windows that ask your word on the realm's quarrels have one more choice: **
 
 Escape still does what it did before. While you look, **Create army** is greyed, and only one matter can be looked into at a time. The choice is not offered in a battle, a scene or a hall, on the events that come up on the map (an incident between realms, a challenge, a hunt, a happening in your house), nor on a notice that only says **OK**.
 
+#### Offers that wait for you {#offers-that-wait-for-you}
+
+An offer made to you is kept in your save: if you save and quit with its window open, or before it could be shown, it is asked again after you load, once its conditions are checked again (an invitation to a coup, a crown offered in secret, a rising, leading a cause, a landed knight's land, the King's Writ, fealty, a feud, the assembly's hall). If it no longer stands, it is not asked.
+
+A matter that waits for your answer by a set time (an office or a command offered to you, your vote on a crown or on terms of peace, the price of a house's oath, the judgment of traitors, a case of the assembly) does not run out while it cannot be put to you (in a battle, or away from the map), for up to **3 days** in all; after that its time runs on as before. Held captive, most of these wait too, but an office or a command offered to you yourself still runs out, since no captive is named. The AI learns your answer that much later too.
+
 #### Seek him out
 
 Some things are said face to face. **Seek him out** opens an entry in your journal, *"Seek out {lord}"*, with where they were last seen, and marks the lord on your map. What you say when you find them is the conversation of always. One lord at a time; the entry closes when you speak with them, if they die or are taken, or with **Stop seeking**.
+
+### Your fiefs and the encyclopedia {#your-fiefs-and-the-encyclopedia}
+
+- **Clan > Fiefs.** Under the governor of each of your towns and castles, **Gatherings...** lists a feast, a hunt, court or an assembly in its hall, each greyed with the reason when it cannot be held. Held there and then if you are in the place; from elsewhere, *"ride there"* marks the way on your map with an entry in your journal (*"Ride to {fief}"*). Under it, a **Lordship** list beside the game's own figures: whom the fief is held of or the knights on its land, its corruption and the loyalty its unrest costs, its faith and culture and how they are changing, and the old laws.
+- **See to your lordship.** In the menu of your own town or castle, one option, **See to your lordship (...)**, holds what you do there as its lord, with what is inside named in the brackets: hold a feast, a hunt or court, summon an assembly, bring preachers, give alms, and the old laws. What lasts only a while (a feast or hunt under way, errands, a festival, a duel) stays in the town's own menu.
+- **In conversation**, the mod's lines to a lord come in groups under *"There is something I'd like to discuss."*, each with what is inside in brackets, such as *"I would speak of the court. (Offices, laying one down, judgment of traitors)"*. An envoy's audience shows the same groups.
+- **The encyclopedia.** The clans list has a **Knights** filter beside the game's Minor, and a **Rank** order, highest first: the ruler's house, the dukes, the counts, the lords of castles, the other houses of a realm, the landed knights and the landless ones. A house's page shows its **Rank** first among its figures.
 
 ## The offices
 
@@ -107,27 +126,32 @@ Some things are said face to face. **Seek him out** opens an entry in your journ
 - **A place at court is an honour.** The clan of each holder gets a little influence every day (once per clan, however many offices it holds). The ruler's own clan does not get this.
 - **The Marshal leads the armies.** Whatever their skill, the Marshal is the one who takes the ruler's war aims and carries them to the lords; as ruler you give your orders through them, and as Marshal you take up your liege's aims for the war. See [Command your armies](command-your-armies.md).
 - **No landed knight sits at court.** A [landed knight](landed-knights.md) serves the lord who granted his land and sits on no council of the crown: he holds none of the five offices, yourself included. One who becomes a landed knight while holding an office leaves it, and the realm is told.
-- One office per person. A holder who is a prisoner, in hiding or away on another task keeps the office, but it gives nothing until they are back. A Marshal whose house rides in a [feud](factions.md#when-a-reckoning-takes-up-arms-feuds-between-houses)'s host counts as away: while the realm is at war with another, an AI ruler names another, and you cannot name a lord riding in a host. Someone [sent](#sending-others-on-the-realms-business) on an affair that belongs to their own office keeps working while away.
+- One office per person. A holder who is a prisoner, in hiding or away on another task keeps the office, but it gives nothing until they are back. While the realm is at war with another kingdom, an AI ruler names another Marshal at once in place of one held captive or riding in a [feud](factions.md#when-a-reckoning-takes-up-arms-feuds-between-houses)'s host, and you cannot name a lord riding in a host. Someone [sent](#sending-others-on-the-realms-business) on an affair that belongs to their own office keeps working while away.
 - You see the bonus in the game's usual tooltips, for example *"Marshal (Name)"*.
-- An office falls vacant when its holder dies, leaves the realm, becomes ruler, becomes a landed knight or (a companion) leaves the ruler's household. You are told: *"The office of {office} of {realm} is vacant..."*
+- An office falls vacant when its holder dies, leaves the realm, becomes ruler, becomes a landed knight, (a companion) leaves the ruler's household, or their house is no longer one of the crown's own vassals (see below). You are told: *"The office of {office} of {realm} is vacant..."*
 
 ### Naming your court (as ruler)
 
-Only the ruler names the court. Anyone adult in the realm can serve: nobles of any house of the kingdom (your own included) and, at your court, your family and **companions**. Mercenaries and landed knights cannot. The **Marshal** is the one exception among the rest: only the head of a house can raise the realm's hosts, so only the head of a house can be Marshal, never a kinsman or companion who does not lead one (see [One Marshal](command-your-armies.md#one-marshal)).
+Only the ruler names the court (while an AI ruler is a captive, the [regent](#a-regent-for-a-captive-ruler)).
 
-You offer an office in person or by envoy:
+**Only the crown's own vassals sit on its council.** A king does not seat the vassal of his vassal. Only the ruler's own house (family and **companions**) and the houses that are the crown's own vassals can hold an office or lead one of the crown's fronts: a house that holds a town or a castle and is sworn to no other lord of the realm. Any grown lord of such a house may serve. A house that holds its land of a duke or a count of the realm, or holds no town or castle, has no seat: one of its lords who holds an office loses it when the house becomes a duke's or a count's vassal, or loses its last town or castle, with no grudge, since it is the rule and not the ruler that puts them out. A Marshal at the head of an army keeps the seat until that army is over under an AI ruler; under your crown the army breaks up. Mercenaries and landed knights never serve.
 
-- **In person.** Say *"I would have you serve at my court."* (for a lord of another house it is under *"There is something I'd like to discuss."*), then pick the office: *"As my {office}."*, or *"As my {office}, in place of {holder}."* Hovering shows what they would give. Your family and companions are always asked this way.
-- **By envoy**, to a lord of another house, wherever they are: *"Offer an office"*, from the lord's page in the encyclopedia or from their house under Fealty in the [Realm tab](#the-realm-tab). You choose the office in the conversation once your envoy stands before the lord; the answer is the lord's, as if you asked in person. See [Envoys](envoys.md).
-- **By rider, for the Marshal.** From any town or castle of your realm, or through a companion or family member riding with you, a rider can offer the office of Marshal to a lord of another house, wherever they are. See [Riders](command-your-armies.md#riders).
+**The Marshal and the Marshals of the Fronts** must be the head of their house, since only the head of a house can raise its host (see [One Marshal](command-your-armies.md#one-marshal)), and lead a company of their own, not govern a town. The realm's Marshal and each Marshal of a Front are of different houses: a house holds but one command of the crown.
+
+You name your court from the Crown tab, from the Realm tab, or in person:
+
+- **From the Crown tab.** Pick an office and **Appoint...** (or **Replace...**): the game's list of everyone who could take it, each with what the office would give with them; those who cannot or will not serve are greyed, with why. It is done at once; the answer is theirs, as in person.
+- **From the Realm tab.** Pick a house under Fealty and **Name to your court...**: which lord of that house, then which office.
+- **In person.** Say *"I would have you serve at my court."* (for a lord of another house, under *"There is something I'd like to discuss."*, in the group about the court), then pick the office: *"As my {office}."*, or *"As my {office}, in place of {holder}."* Hovering shows what they would give.
+- **By rider, for the Marshal.** With **Send the realm's word** under the Marshal in the Crown tab, a rider can offer the office of Marshal to a lord of another house, wherever they are. See [Riders](command-your-armies.md#riders).
 - **Dismiss** a holder from the office's entry in the Crown tab.
 
-A command against one enemy realm (a [Marshal of a Front](command-your-armies.md)) is offered the same ways: in person (*"I would have you lead the realm's lords in one of my wars."*) or by envoy (*"Offer a command"*).
+A command against one enemy realm (a [Marshal of a Front](command-your-armies.md)) is given the same ways: **Give a command** under Marshals of the Fronts in the Crown tab (a war, then whom), **Give a command...** on a house in the Realm tab (whom, then which war), or in person (*"I would have you lead the realm's lords in one of my wars."*). Only a war with no Marshal of the Front of its own: take a command away first to give it to another.
 
 Who says no:
 
 - Family and companions always accept.
-- A lord who thinks poorly of you refuses: *"An honour, but I would rather not serve you just now. Ask someone else."*
+- A lord who thinks poorly of you refuses: *"An honour, but I would rather not serve you just now. Ask someone else."* In the tabs, such a lord is greyed with your relation and what it would take.
 - A lord secretly in a plot does not give himself away: he accepts the office.
 
 What it costs or gives:
@@ -138,16 +162,29 @@ What it costs or gives:
 - **One house with more than one office** is resented: while it holds them, every other house of the realm thinks less of the ruler and of that house (if it is the ruler's own, of the ruler). An AI ruler is loath to give a second office to a house that already holds one.
 - An office given as a term of a house's oath is kept while that oath binds it.
 
-When you come to the throne, you inherit the old ruler's court and can keep it, dismiss its holders in the Crown tab, or name others in person or by envoy.
+When you come to the throne, you inherit the old ruler's court and can keep it, dismiss its holders in the Crown tab, or name others.
 
 ### AI rulers and their courts
 
 - Every AI ruler looks over their court once a month, choosing the most skilled nobles of the realm, with a preference for those they like. They pass over houses involved in a plot, houses that refused them the oath, and landed knights.
 - They replace a holder only for someone clearly better, or one who has been unable to serve for about a month.
-- For **Marshal** they name only the head of a house, and prefer one who leads their own party in the field over one who keeps to their hall, whatever the skill; they look elsewhere only if no such lord is to be had. When the Marshal's seat falls empty, or its holder no longer heads his house, the ruler fills it at once, not at the next monthly look.
+- **The heads of the houses first.** They give every office, the Marshal's seat and the commands of the fronts to the heads of the realm's houses before any other lord, their own kin included; another lord serves only while no head is free and fit for it, and the office goes back to a head at the next look once one is.
+- **The Marshal before the other offices.** They fill the Marshal's seat first, and may move a lord from a lesser office into it; the office he leaves is filled again at once.
+- For **Marshal** they name only the head of a house who leads their own party in the field. When the Marshal's seat falls empty, or its holder no longer heads his house, the ruler fills it at once, not at the next monthly look.
+- **Heads of houses ride, they do not govern.** The head of an AI house is not made governor of a town or castle while another grown lord of his house could govern it, so that he is free to lead his house's men.
 - They dismiss a holder who leads a plot once it is talked about in the realm, at no cost. Replacing anyone else costs them the same little regard it costs you.
 - A new AI ruler keeps the old court for a while before changing it.
 - An empty office does not wait for the monthly look: an AI ruler fills it within a few days, once a new ruler has settled in. If the best choice is of your house while an office is already being offered to you, the seat goes to the best of the others instead of staying empty.
+
+### A regent for a captive ruler {#a-regent-for-a-captive-ruler}
+
+While an AI ruler is held captive, a regent of the ruling house governs in their name: the heir, if grown and free; else the ruler's spouse; else another free grown member of the house. The Crown tab says so on each office: *"{ruler} is held captive. Until she/he is free, {regent} rules as regent in her/his stead and acts for the crown in her/his name."*
+
+- The regent names and dismisses the court and gives and takes the crown's commands, by the ruler's own rules, and may offer you an office or a command. They also grant vacant titles, answer a charter, give what a house asks for its oath, and summon and preside over the realm's [assembly](assembly.md).
+- **What waits for the ruler**: no decree takes a fief or gives a title, the crown proposes no law, and a charter that asks a change of law waits for the ruler. The council's own votes go on.
+- With no one of the ruling house free to act, no one is named to the court until the ruler is free; the realm's council still gives each war without one a Marshal of the Front.
+- The regent rides in no other lord's army while they rule.
+- **Your own crown never has a regent.** While you are a captive, you name no one until you are free; your council still gives each war a Marshal of the Front of its own choosing.
 
 ### The Marshal's burden
 
@@ -159,11 +196,11 @@ When a fief of the realm falls to a siege and no army of the realm marched to it
 
 ### Laying down an office { #laying-down-an-office }
 
-An office you hold at the court of an AI ruler need not be yours for good. Speak to the ruler: for each office you hold there is a line, *"My liege, I would lay down the office of {office}."* (hovering over it says what it costs). The ruler asks whether you mean it, in their own voice (*"You wish to lay down the office of {office}? Then I must find another for it. Are you certain?"*): answer *"It is my wish. I lay it down."* or *"No, forget I spoke of it."*
+An office you hold at the court of an AI ruler need not be yours for good. In the Crown tab, pick the office and **Lay down the office** (its tooltip says what it costs); or speak to the ruler: for each office you hold there is a line, *"My liege, I would lay down the office of {office}."* (hovering over it says what it costs). The ruler asks whether you mean it, in their own voice (*"You wish to lay down the office of {office}? Then I must find another for it. Are you certain?"*): answer *"It is my wish. I lay it down."* or *"No, forget I spoke of it."*
 
 - The ruler thinks a little less of you and names someone else to the office at once.
 - From then on, that office is offered to no one of your house, at the ruler's monthly look, at the [assembly](assembly.md) or by letter, until you ask for it again.
-- **Asking for it again.** Speak to the ruler: *"My liege, I would serve you again as {office}."* The ruler weighs you against whoever holds it now, as at their monthly look: *"Very well. You are my {office} again."*, or a refusal that gives the real reason (the holder serves them better, your house has not sworn to them, they know of your plot, or the holder sits there by the terms of their house's oath). For the Marshal, ask as always: *"My liege, let me lead the realm's armies as your Marshal."*
+- **Asking for it again.** **Ask to serve again** on the office in the Crown tab, or speak to the ruler: *"My liege, I would serve you again as {office}."* The ruler weighs you against whoever holds it now, as at their monthly look: *"Very well. You are my {office} again."*, or a refusal that gives the real reason (the holder serves them better, your house has not sworn to them, they know of your plot, or the holder sits there by the terms of their house's oath). For the Marshal, ask as always: *"My liege, let me lead the realm's armies as your Marshal."*
 - The **Warden of the King's Peace** is not laid down this way: that seat comes with the [King's Writ](kings-writ.md#warden-of-the-kings-peace) and goes back with it, at no cost, when you give the writ back.
 - Only you lay an office down: the lords of the AI keep theirs until the ruler relieves them or they can no longer serve.
 
@@ -190,7 +227,7 @@ People come to ask you for things, and you hear them by holding court in one of 
 
 ### "Hold court"
 
-In the menu of one of **your own** towns or castles, choose **"Hold court"**. Hovering over it shows who is there now, which notables have a task for you, who would ride there and in about how many days, who cannot come and why (*"at war with us"*, *"with an army"*, *"hosting guests"*...), and about how long it should take.
+In the menu of one of **your own** towns or castles, choose **See to your lordship**, then **"Hold court"** (from anywhere, **Gatherings...** in the clan screen's Fiefs tab marks the way there). Hovering over it shows who is there now, which notables have a task for you, who would ride there and in about how many days, who cannot come and why (*"at war with us"*, *"with an army"*, *"hosting guests"*...), and about how long it should take.
 
 - Riders go out to every lord who asked to be heard, **however far** they are. A lord with a party rides there; one without travels on their own. When one arrives you are told: *"{Lord} has arrived at {place} and waits to be heard."*
 - You wait in the hall with the game's progress bar. The hall takes a couple of hours to make ready. Then each petitioner comes before you **in turn, as they arrive**: the conversation opens by itself, and the clock stops while you talk. Each request has two to four answers.
@@ -361,6 +398,12 @@ In the settings file (see [Settings](../settings.md)):
 - `CourtAiAppointEnabled` to `false`: AI rulers do not name their courts or offer you offices.
 - `CourtChargeEnabled` to `false`: holding an office for an AI ruler does not bring you its affairs as the ruler's charge.
 - `CourtResignEnabled` to `false`: you cannot lay down an office at an AI ruler's court.
+- `CourtCouncilVassalsEnabled` to `false`: any noble of the realm may hold an office or lead a front, not only the crown's own vassals.
+- `CourtMarshalPartyEnabled` to `false`: a Marshal or Marshal of a Front need not lead a company of their own.
+- `CourtHeadsFirstEnabled` to `false`: AI rulers weigh every lord by skill and trust alone, not the heads of houses first.
+- `CourtMarshalFirstEnabled` to `false`: AI rulers fill the offices in no set order.
+- `HeadsNotGovernorsEnabled` to `false`: the game's own choice of governors.
+- `RegencyEnabled` to `false`: no regent; while an AI ruler is a captive, no one acts for the crown until they are free.
 - `AffairDelegationEnabled` to `false`: affairs of your kingdom cannot be sent to companions, kin or houses.
 - `AudiencesEnabled` to `false`: no petitions and no "Hold court".
 - `OathEnabled` to `false`: no oath of fealty when a ruler changes.
@@ -370,5 +413,6 @@ In the settings file (see [Settings](../settings.md)):
 - `RevokeCrownDecreeAiEnabled` to `false`: AI rulers do not take fiefs by decree of their own accord (your Decree button stays).
 - `FiefDefyEnabled` to `false`: a house of the AI always yields a fief taken from it (you still choose for yours); `BlindEyeRecordEnabled` to `false`: looking the other way costs a ruler nothing of his right to rule.
 - `LookFirstEnabled` to `false`: no **Let me look into it first** on the windows of the realm's affairs.
+- `PlayerAnswerWaitMaxDays` (a number, 3): how many days at most a matter waits for your answer while you cannot be asked; 0, it runs out as before.
 - `VassalTreeEnabled` to `false`: no tree of the realm under Fealty in the Realm tab; Fealty shows your own house alone.
 - `TitleLordDemandEnabled` to `false`: a duke or count cannot demand a vassal's fief; `TitleLordDemandAiEnabled` to `false`: AI lords never do it of their own accord (your Demand button stays).

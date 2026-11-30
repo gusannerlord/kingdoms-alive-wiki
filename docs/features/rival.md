@@ -134,13 +134,15 @@ You only see the option when the duel could be fought now: not at war with their
 
 If blood has been spilled between your houses (an execution on either side, a murder found out, or a blood feud older than the rivalry), words are not enough: those who would take an apology want the blood price instead.
 
+You can also send an [envoy](envoys.md) to ask it for you (**Make amends**): your rival answers by the same rules, and you agree or not when the answer comes back; an apology is then made by your envoy before witnesses, in your name.
+
 Accepted, the rivalry ends there as a success: the hired men are sent away, any challenge is called off, and the blood feud ends with it, as with the ransom broker. Your relation with the head of their house does not change.
 
 ## How a rivalry ends
 
 - **The duel**, won or lost.
 - **The blood feud ends** (see above).
-- **You make amends** face to face (see above).
+- **You make amends**, face to face or by envoy (see above).
 - **Your rival dies** some other way, or becomes **family** (by marriage).
 - **Your rival, or their house, comes to rule a kingdom**, or their house joins **your** kingdom while you rule it.
 - **It goes cold**: **150 days** with nothing coming of it (say, a long war that keeps the duel away).

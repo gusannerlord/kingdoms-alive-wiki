@@ -69,11 +69,11 @@ What a refusal means depends on that weakness:
 
 In the Empire only the throne swears [landed knights](landed-knights.md). It grants them a **pronoia**: the rents of a village, given in return for service.
 
-- The crown may grant the pronoia of a village of **any castle of the realm**, whoever holds the castle, one knight to a castle, as many knights as the realm has castles. No other house of the Empire swears knights.
-- The house that holds the castle loses the village's rents while the pronoia lasts, with no grievance and no loss of regard.
+- The crown may grant the pronoia of a village of **any castle or town of the realm**, whoever holds it: one knight to a castle, and to a town a few, never more than it has villages. No other house of the Empire swears knights.
+- The house that holds the castle or town loses the village's rents while the pronoia lasts, with no grievance and no loss of regard.
 - A pronoia belongs to the throne: when another house takes the crown, every knight passes to the new emperor. If you lose the throne, your knights go to the new emperor.
-- If the castle leaves the realm (conquest, a house breaking away, a civil war, a lord going over to another emperor), the knight stays with the crown but loses the village, and gets it back if the castle returns.
-- As emperor, your house's panel under Fealty in the [Realm tab](royal-court.md#the-realm-tab) has the button **"Grant a pronoia to a worthy knight"**: a new knight of the realm takes the pronoia of a village of a castle with no knight. Not too often, and the button is greyed out with the reason when you cannot.
+- If the castle or town leaves the realm (conquest, a house breaking away, a civil war, a lord going over to another emperor), the knight stays with the crown but loses the village, and gets it back if it returns.
+- As emperor, you raise new knights of the throne under **Knights** in the [Realm tab](royal-court.md#the-realm-tab), as any lord does elsewhere: a seasoned soldier of noble blood from your ranks, or a companion who has served you well, takes the pronoia of a village with a place for a knight (see [Landed knights](landed-knights.md)). A knight of the throne left with no land can be granted the pronoia of another village there.
 - As a knight in the Empire, you ask the emperor: "My sword is the throne's, your majesty, if the throne would grant me a pronoia to keep it."
 
 ## Themes and their strategoi

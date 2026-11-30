@@ -1,6 +1,6 @@
 # War and peace
 
-AI kingdoms now go to war for a reason, stay in it until it is settled, and rest for a while once it is over. You can also see why: lords say what they are fighting for, and when a kingdom declares war on yours, you are told its reason. Every peace between realms, yours and the AI's, is made at one table, the **Terms of Peace** screen, and voted by the councils of both realms.
+AI kingdoms now go to war for a reason, stay in it until it is settled, and rest for a while once it is over. You can also see why: lords say what they are fighting for, and when a kingdom declares war on yours, you are told its reason. Every war between realms is fought for a [goal](#what-a-war-is-for) named when it is declared. Every peace between realms, yours and the AI's, is made at one table, the **Terms of Peace** screen, and voted by the councils of both realms.
 
 ## Why a kingdom goes to war { #why-a-kingdom-goes-to-war }
 
@@ -25,6 +25,37 @@ A war with none of these behind it needs clearly better odds. Causes that are st
 ## Dukes and counts in the vote { #dukes-and-counts-in-the-vote }
 
 When a kingdom of dukes and counts votes on a war, a duke or count whose lands border the enemy, or who has lost one of them to it, is more eager for it; a duke more than a count. One whose lands lie far from the enemy is a little less keen. The same goes for you: your own vote is yours, but the AI lords of your kingdom weigh their lands when you propose a war.
+
+## What a war is for { #what-a-war-is-for }
+
+Every war between two realms is fought for one goal, named when it is declared and kept until the peace. A civil war or a feud has stakes of its own instead (see [Wars inside a realm](#wars-inside-a-realm)).
+
+| Goal | What the attacker wants | Met when |
+|---|---|---|
+| **Reclaim {place}** | A town or castle of one of its duchies or counties, lost to the enemy | it holds the place |
+| **Free {place}** | A town or castle whose people are of its culture or keep its faith | it holds the place |
+| **Win back {place}** | The holy city of its ruler's faith | it holds the place |
+| **Take {place}** | The richest town or castle on the border, when it has no claim to any | it holds the place |
+| **Claim the purple** | Between two realms of the Empire: the throne of the whole Empire | the other emperor swears fealty or yields the purple at the peace |
+| **Exact tribute** | Silver every season | the peace makes the enemy pay tribute |
+| **Plunder their lands** | The herds, grain and silver of the enemy's villages | it raided more than the enemy and ends the war no worse off |
+| **Humble the {enemy}** | To show every realm which is stronger | it ends the war at least somewhat ahead on the war score |
+
+The defender's goal is always to hold: **Hold {place}**, or **Hold the line** when the goal names no place. A realm called in by an ally fights to **Stand with the {ally}**.
+
+- **Always a border place.** A goal of land is always a town or castle on the border between the two realms, never one deep in the enemy's lands.
+- **How the AI picks.** The lord who proposes the war picks the goal that weighs most for his house. A border place his realm has a claim to (lost land, its people, its faith, its holy city) comes first; with none, between two realms of the Empire the purple, else the richest place on the border; with no border at all, the strongest of its own causes, as its culture leans. Tribute and plunder are picked only when no real cause weighs enough. Each culture leans towards some goals more than others, as the peoples it is drawn from made war around the year the game begins: the Empire to reclaim, the purple and its own people; Vlandia to reclaim, its own people and tribute; Sturgia and the Nords to plunder, tribute and reclaim; the Khuzaits to plunder, tribute and humbling; the Aserai to tribute, the holy city and their own people; Battania to reclaim, plunder and tribute. These are leanings only: any goal can be picked.
+- **You pick yours.** When you propose a war from the kingdom screen, a window asks *"What is this war for?"* and lists every goal you could name, each with what your lords would say for it. Every house votes by how much that goal matters to it; its other reasons for the war count for half. Name a goal your lords care little for and fewer will stand with you.
+- **Where you see it.** In your journal (*"The war with the Vlandians: Reclaim Sargot"*), with the place marked on your map; on the war's score in the Diplomacy tab, as its **Objective** line; on the banners at the top right of the map (see [Wars at a glance](#wars-at-a-glance)); in the news (*"The Vlandians march on the Battanians to reclaim Sargot."*); and in the window when war is declared on your kingdom.
+
+### How the goal weighs on the war
+
+- **The Objective line.** When the goal names a place, the war score gets an **Objective** line: each day the attacker holds the place it gains 5 points, each day the defender keeps it 2, up to 375 either way. While a third realm holds it, the line stands still.
+- **Armies go for it.** The attacker's lords lean towards besieging the goal's place, the defender's towards relieving it. In a war for plunder, the attacker's lords lean towards raiding the defender's villages.
+- **Peace comes sooner once it is settled.** An attacker that has met its goal wants peace more: it has what it came for. When the place falls into a third realm's hands, neither side can win it any more, and both want peace sooner.
+- **The side ahead holds out for it.** Before the war has dragged on (60 days), an attacker that is ahead but has not met its goal is slow to take a plain peace, unless it is fighting another realm too. Terms that give it its goal are another matter.
+- **At the table.** The goal's place costs the defender half as much to give up as another town or castle, and can be asked once one side is clearly ahead, not only crushed (see [What the AI gives and asks](#what-the-ai-gives-and-asks)).
+- **The end.** When the peace is made, each realm's lords judge their ruler by it, yours too if you rule: goal met, the attacker's ruler gains 3 relation with the head of every house of the realm; goal failed, they lose 3. The defender's ruler gains 2 with the head of each of their houses if the attacker failed, and loses 2 if it succeeded.
 
 ## Less piling on { #less-piling-on }
 
@@ -69,7 +100,7 @@ How a war stands is the game's war score, on the Diplomacy tab, and it decides h
 - **Town Sieges**, **Castle Sieges** and **Raids**, as in the base game.
 - **Prisoners**: the lords of the enemy your side holds captive, in its parties or in its towns and castles, the enemy's ruler most of all. A lord who escapes or is freed takes his part with him.
 
-A war within a realm (a [civil war](civil-war.md#winning-the-civil-war) or a [feud](factions.md#when-a-reckoning-takes-up-arms-feuds-between-houses) fought in arms) also has an **Objective** line: what that war is fought for. A war between realms has none: it is won in the field and at the walls.
+A war within a realm (a [civil war](civil-war.md#winning-the-civil-war) or a [feud](factions.md#when-a-reckoning-takes-up-arms-feuds-between-houses) fought in arms) also has an **Objective** line: what that war is fought for. So does a war between realms whose [goal](#what-a-war-is-for) names a town or castle: the days each side holds it. Any other war between realms is won in the field and at the walls.
 
 What counts is how far apart the two sides are: a close war, one side somewhat ahead, clearly ahead, or the other side crushed.
 
@@ -77,14 +108,14 @@ What counts is how far apart the two sides are: a close war, one side somewhat a
 
 In the base game the kingdom that wants out just leaves, usually paying tribute. Now a peace between realms follows the course of the war, the same course as a war within a realm, and nobody is ever made to take one: your kingdom too answers every peace offered to it.
 
-- **The first weeks.** No talk of peace at all, unless one side is crushed: *"The war with the Vlandians has barely begun, and blood runs too hot for talk of peace."*
-- **Peace can be talked of.** Either side may offer it, and the other must want it, not merely lose nothing by it. So soon in the war, no peace is made for nothing: the side behind must pay the side ahead a tribute for it. *"So soon, and for nothing? My lords have bled for this war."*
+- **The first weeks.** Peace can always be offered, but blood runs hot: for its first 30 days a war weighs heavily against its peace, on both sides, so that it takes very rich terms, or one side crushed, to end it so soon. The weight fades day by day, slowly at first, and sooner the further one side pulls ahead. A refusal says so: *"The war with the Vlandians has barely begun, and blood runs too hot: they will not end it so soon on such terms."*
+- **Peace can be talked of.** Either side may offer it, and the other must want it, not merely lose nothing by it. Until the war has dragged on, no peace is made for nothing: the side behind must pay the side ahead a tribute for it. *"So soon, and for nothing? My lords have bled for this war."*
 - **The war drags on.** The lords on both sides grow weary of it, and a peace is more welcome than it was, above all to the side that is behind. A white peace, with nothing given either way, is possible again: it is for a long war that has stalled.
 - **Both sides are sick of it.** Their lords want it ended more than they want to win it.
 
 At any time, a side wants peace more the further behind it falls, and badly once it is crushed, while the side that crushes it makes peace only if it suits it. The side ahead does not ask for a peace out of weariness: it only takes one offered to it, so it is the side behind that asks, and that pays.
 
-A house that [breaks with its realm](realm-houses.md#a-house-that-breaks-with-its-realm) raises a [civil war](civil-war.md) in it, and that war makes its peace at the same table, with terms of its own (see [Wars inside a realm](#wars-inside-a-realm)). A house that holds no realm, yours or the AI's, makes its peace at the same table as a realm (see [Terms of peace](#terms-of-peace)).
+A house that [breaks with its realm](realm-houses.md#a-house-that-breaks-with-its-realm) raises a [civil war](civil-war.md) in it, and that war makes its peace at the same table, with terms of its own (see [Wars inside a realm](#wars-inside-a-realm)). A house that holds no realm, yours or the AI's, makes its peace at the same table as a realm (see [Terms of peace](#terms-of-peace)). When a house leaves its realm in arms without raising a banner, the weight of a young war between them counts from the day of the break, whoever is ahead, and half as heavy again; it weighs too on a realm that would take that house in while its oath would make that peace.
 
 ## Truce and tribute { #truce-and-tribute }
 
@@ -119,11 +150,21 @@ An AI ruler gives, and asks, only what the war score has earned:
 
 - **A close war:** a white peace, once the war has dragged on; before that, the side behind pays a light tribute.
 - **One side ahead:** a tribute from the side behind, heavier the further ahead the other is.
-- **One side crushed:** any tribute, and only then **towns and castles**, **fealty** or the purple.
+- **One side clearly ahead:** the place the war was fought for, if the [goal](#what-a-war-is-for) names one and the defender still holds it.
+- **One side crushed:** any tribute, and only then other **towns and castles**, **fealty** or the purple.
 
 Land asks more still. An AI kingdom gives up a castle only once this enemy has taken a good share of what it held when the war began, a town only after it has lost much more, and never more than one town in a peace; fealty only when it is beaten that badly and would accept it under the rules of [vassal realms](#vassal-realms). Tribute always comes first. A kingdom **held between two fronts** (at war with two realms or more that fight no one else, none of which would take its peace for a tribute) gives up a castle or a town a little sooner, to close one front; it still takes a crushing defeat for land to be asked of it.
 
 At your table the AI ruler will not give more than that: what lies beyond is greyed, with his reason (*"{ruler} is not beaten so badly as to..."*). What you give of your own is yours to judge: you may always offer more than the war asks of you.
+
+### What was taken outside the goal { #what-was-taken-outside-the-goal }
+
+A war is fought for its [goal](#what-a-war-is-for), and what else is won along the way is owed back. The towns and castles one side took from the other by siege in this war, other than the goal's place, are listed on the screen under **Taken in this war**, each as **Give back {place}**, already ticked: with the peace, it goes back to the realm it was taken from. Untick it and the holder keeps it, but the other side will want more for the peace. Only the ruler can keep such a place: a lord who puts terms before his council gives it back.
+
+- **Kept without asking:** a place of the holder's culture or faith that is not also the other side's (they freed their own), the goal's place once the attacker holds it, and anything taken between two realms of the Empire, whose wars are a quarrel over one throne.
+- **How dearly a realm keeps it.** The further ahead the holder is, the more it wants to keep what it took, and the less the beaten side asks for it back. Some peoples hand back what they took more readily than others: the Khuzaits most of all, then the Sturgians and the Nords, then the Battanians; the Empire, Vlandia and the Aserai least readily. An honourable ruler gives back more readily, a valorous one less.
+- **To whom.** It goes back to the house that held it when the war began, if that house is still in the realm; else to the house of that realm with the firmest [right](fief-rights.md) to it; else to the realm's share-out.
+- **Under siege.** A place owed back that is under siege when the peace is signed goes back once the siege is lifted, unless it falls first. You are told when a place goes back, and when it will not.
 
 ### The councils vote { #the-councils-vote }
 
@@ -148,7 +189,7 @@ Terms offered to you, plain or full, arrive by courier, as a notice on the map: 
 
 ### Wars inside a realm { #wars-inside-a-realm }
 
-A [civil war](civil-war.md#peace-in-a-civil-war) and a [feud](factions.md#how-a-feud-ends) fought in arms end at the same table, between the crown and the rebels or between the two hosts, with terms of their own instead of tribute and land: a pardon, the crown after this reign or laid down, the charter, a realm of their own, the fief or the title in dispute, a right weakened or given up, a vassal freed, and a sum in silver paid once. No other town or castle changes hands, and no tribute.
+A [civil war](civil-war.md#peace-in-a-civil-war) and a [feud](factions.md#how-a-feud-ends) fought in arms end at the same table, between the crown and the rebels or between the two hosts, with terms of their own instead of tribute and land: a pardon, the crown after this reign or laid down, the charter, a realm of their own, the fief or the title in dispute, a fealty in dispute, a right weakened or given up, a vassal freed, and a sum in silver paid once. No other town or castle changes hands, and no tribute.
 
 - **Who sets terms.** The head of each side (the ruler, the rebels' leader, the head of a host) sets any terms, at no cost. A lord who does not lead his side may only put a pardon (or, in a feud, a white peace) or a modest sum in silver before its council, at the game's cost of proposing a peace.
 - **Both sides vote**, each in its own council, and each leader has the last word over his own.
@@ -174,7 +215,15 @@ When a clan leader dies, the heir inherits part of each of the dead leader's rel
 - **War proposals.** A clan that proposes a war gives its real reason, for example *"Balgard is ours by right, and the Nords hold it. It is time to take it back."*, *"Our allies are already at war with the Aserai. We should stand with them."* or *"The Khuzaits have grown too powerful. They must be checked while it can still be done."* When recent [incidents between the two kingdoms](events-between-kingdoms.md) are not the main reason but still weigh a fair part as much, they are named after it, here and in the window when war is declared on your kingdom: *"... And the cattle raid on the border is not forgotten either."*
 - **The kingdom screen.** When you look at proposing a war, the support shown by the game ("Low support", "Good support"...) is followed by the lords' two main reasons, for or against. For example *"Low support: we have no quarrel with them; the realm is weary of war"* or *"Good support: Sargot is ours by right; we are the stronger side"*. Faith and titles have their own words, for example *"Pravend, the holy city of the Church of Paravenos, is in the hands of the Battanians, who do not even keep the faith. We cannot suffer it a day longer than we must."*, *"Usanc Castle is a castle of our county of Sargot, and the Battanians hold it. The county must be made whole again."* or *"Caladog of the Battanians keeps the Old Ways, not the Church of Paravenos. Between us there can be no lasting trust."*; on the kingdom screen, *"Good support: they hold Pravend, the holy city of the Church of Paravenos; we are the stronger side"*. A lord only names a cause of faith or titles when it is the one that weighs most.
 - **Peace on the kingdom screen.** The tooltip of **Negotiate terms** says how your lords lean towards a peace, and their main reasons, for it and against it.
-- **When war is declared on your kingdom** by a vote of their council or because an ally called them in, a window titled **"War is declared on us"** pauses the game and gives what the attacker's lords say, for example *"What their lords give as the reason: "Our allies, the Sturgians, are at war with you and have called on us. We keep our word.""* If they have no cause, it says *"They give no reason beyond their own advantage."* You can switch the pause off and get a notice on the map instead.
+- **When war is declared on your kingdom** by a vote of their council or because an ally called them in, a window titled **"War is declared on us"** pauses the game and gives what the attacker's lords say, for example *"What their lords give as the reason: "Our allies, the Sturgians, are at war with you and have called on us. We keep our word.""* If they have no cause, it says *"They give no reason beyond their own advantage."* Below, the [goal](#what-a-war-is-for) they march for. You can switch the pause off and get a notice on the map instead.
+
+## Wars at a glance { #wars-at-a-glance }
+
+At the top right of the map, under the buttons of the map's views, stands the banner of every realm, and every house with land, at war with yours, with how the war stands: your side's lead on the war score, or how far behind you are. Rest the mouse on a banner for what the score is made of, line by line, and the [goal](#what-a-war-is-for) of each side: **Our aim** and **Their aim**. It can be switched on or off in the in-game menu at any time ("Wars at a glance").
+
+## Outlaw clans at peace { #outlaw-clans-at-peace }
+
+In the base game the outlaw clans (the Jawwal, the Hidden Hand, the Lake Rats and the like) are always at war with the kingdom of their own people. Now they start at peace with everyone and fight for whoever hires them, that kingdom too. Bandits stay as they are. In a campaign begun before this, their old wars end once, quietly, when it loads, and the lords each side holds of the other are freed.
 
 ## Turn it off
 
@@ -202,6 +251,8 @@ In the [settings file](../settings.md), set any of these to `false`:
 - `WarPrisonersLineEnabled`: the Prisoners line of the war score.
 - `PeaceNeedsOtherSideConsent`: peace between kingdoms following the course of the war, with the other side's consent.
 - `NoWhitePeaceBeforeWearyEnabled`: no peace for nothing in a young war.
+- `PeaceYoungWarEnabled`: a young war no longer weighs against its peace (numbers: `PeaceYoungWarWill`, and `PeaceBreakAwayYoungWarFactor` for a house that leaves its realm in arms).
+- `WarGoalsEnabled`: wars between realms have no goal; `WarGoalReturnsEnabled`: what was taken outside a war's goal is not given back at the peace.
 - `TruceEnabled`: the longer truce.
 - `WarTributeWeightEnabled`: a tribute weighing against a war on the realm that pays it.
 - `WarDuringFeudPenaltyEnabled`: feuds holding a kingdom back from new wars; `WarWaitsForFeudsEnabled`: restlessness and the ruler's search for a war waiting while a feud lasts.
@@ -214,3 +265,5 @@ In the [settings file](../settings.md), set any of these to `false`:
 - `NegotiatedPeaceEnabled`: the Terms of Peace screen; `NegotiatedPeaceAiEnabled`: AI kingdoms offering and demanding fuller terms; `NegotiatedAiCedePinnedEnabled`: a kingdom held between two fronts giving land a little sooner.
 - `WarSupportExplained`: the reasons for a war or a peace on the kingdom screen.
 - `WarDeclaredOnPlayerShowsReason`: the window when war is declared on your kingdom; `WarDeclaredOnPlayerPausesGame` set to `false` shows it as a map notice instead.
+- `MapWarsPanelEnabled`: no banners of the wars at the top right of the map.
+- `OutlawClansPeaceEnabled`: the outlaw clans are at war with the kingdom of their people, as in the base game.

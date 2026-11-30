@@ -1,6 +1,6 @@
 # Other changes
 
-Smaller changes to the campaign: a wide demesne breeds corruption, sieges give relief armies time to arrive, AI armies are forged in war rather than in idle peace, and good weapons and armour cost something a player can actually save up for.
+Smaller changes to the campaign: a wide demesne breeds corruption, a restless fief pays less, sieges give relief armies time to arrive, AI armies are forged in war rather than in idle peace, and good weapons and armour cost something a player can actually save up for.
 
 ## Corruption in a wide demesne
 The base game knows corruption only from low security or loyalty. With the mod, a house that holds **two or more towns and castles** also loses part of their taxes, and of their villages', to the people who run them: a little with two, more with each one beyond, up to a heavy share for the greatest houses. It shows as **"Corruption, too many holdings to watch"** in each fief's tax breakdown.
@@ -10,8 +10,11 @@ A **governor** cuts it in his own fief by his Steward: a good steward cuts it, a
 ### In the Fiefs tab { #in-the-fiefs-tab }
 The **Fiefs** tab of the clan screen shows each town and castle's current corruption as a **Corruption** row, wherever there is some. Hover over it for the reason in words, and whether its governor's stewardship is cutting it.
 
+## Restless fiefs pay less
+In the base game, a town's loyalty touches only its own tax. With the mod, a town or castle that does not love its lord also holds back part of its **market dues and its villages' taxes**, and what it holds back is lost. From **70 loyalty** up it pays in full; below that, less and less: about **60%** at 25 loyalty, and a quarter at none. Every house alike, AI or yours. The clan's **Fiefs** tab shows it as **Unrest loss** for each fief that holds something back, with the share in the tooltip.
+
 ## Longer siege preparations
-**Siege Preparations** (the first thing a siege camp builds, before any siege engine and before it can assault) take **longer**, for you and for the AI, in any campaign. As in the base game, a bigger camp finishes them sooner.
+**Siege Preparations** (the first thing a siege camp builds, before any siege engine and before it can assault) take **half as long again** (1.5 times the base game), for you and for the AI, in any campaign. As in the base game, a bigger camp finishes them sooner.
 
 What this means in play:
 
@@ -37,6 +40,23 @@ With the mod, once a kingdom has gone some days without a war against another ki
 
 Under the [recruitment by the land](recruitment.md#wages-and-rising-in-rank), every soldier also needs more experience, and more gold, to rise in rank, much more for the highest ranks.
 
+## Garrisons rise on every branch
+In the base game, every man of a garrison who can rise to one of two troops always rises to the same one, so a castle fills up with a single kind of soldier. With the mod, each day's rise in a garrison goes either way, so a castle or town ends up with a mix of troops. Lords' parties keep the base game's choice.
+
+## Perks that opened more recruits
+In the base game a few perks let you hire more of a notable's men. Under the [recruitment by the land](recruitment.md) no perk does that any more; instead (for you and the lords of the AI alike):
+
+- **Combat Tips:** each man you raise from a notable of your own culture comes with some drill (up to 75 experience), never enough to rise at once.
+- **Firebrand** and **Flexible Ethics:** as a governor, more volunteers a day (30% more): with Firebrand, in the villages of the town or castle governed; with Flexible Ethics, among the merchants, artisans and gang leaders of the town governed.
+- **Engineering Guilds:** as a governor, +1 prosperity a day in the town or castle governed.
+- **Artisan Community:** halves the fee you pay the lord of the land for raising men in lands not your own.
+
+## Wanderers keep to their own lands
+The wanderers who wait in taverns to be hired move from town to town as in the base game, but mostly between the towns of their own people: each time one moves, he goes to a town of his culture 85% of the time, and to any town otherwise, rather to one with few such wanderers. So you find Battanian wanderers in Battania, Aserai ones in the south.
+
+## Lads who ask to serve
+While you serve a kingdom as a vassal or a mercenary (not as its ruler) and ride through its lands, now and then a young commoner of its people (17 to 21) catches up with you on the road and asks to join you. Each has a story of his own (the smith's son who wants more than the anvil, the shepherd whose village was burned, the third son with no land...), told in his own words. Taking him on costs nothing; he is then paid like any companion. Refused, he goes home, with no ill will. The first comes after about 60 days of riding there, and each one who comes, taken on or not, makes the wait for the next twice as long. Only while your clan has room for another companion.
+
 ## Weapon and armour prices
 In the base game, the best weapons and armour cost a fortune no player could ever save. With the mod they cost far less when **you** buy or sell them.
 
@@ -57,8 +77,13 @@ Weapons are cut a little less than armour, and the dearer the weapon, the more i
 In the settings file, set the switch to `false`. See [Settings](../settings.md).
 
 - `CorruptionEnabled`: no corruption from holding many towns and castles.
-- `SiegePreparationEnabled`: siege preparations take as long as in the base game.
+- `LoyaltyYieldEnabled` (*Restless fiefs pay less*): loyalty touches only the town's own tax, as in the base game. Numbers you can change: `LoyaltyYieldFullAt` (70), `LoyaltyYieldMidAt` (25), `LoyaltyYieldMid` (0.6), `LoyaltyYieldFloor` (0.25).
+- `SiegePreparationEnabled`: siege preparations take as long as in the base game. Number you can change: `SiegePreparationTimeMultiplier` (1.5).
 - `SiegePatienceIgnoresAddedPreparationTime`: the AI's assault patience counts the extra preparation time (only matters while longer preparations are on).
 - `AiPeaceTrainingEnabled`: AI troops gain their full free experience in peace.
+- `GarrisonUpgradeBalancedEnabled` (*Garrisons rise on every branch*): garrisons rise as in the base game.
+- `CombatTipsDrillEnabled` (number: `CombatTipsRecruitXp`, 75), `CharmGovernorVolunteersEnabled` (number: `CharmGovernorVolunteerBonus`, 0.3), `TradeEngineeringRewriteEnabled` (numbers: `EngineeringGuildsProsperity`, 1, and `ArtisanCommunityFeeCut`, 0.5): those perks keep only the rest of what they do (they still open no more recruits).
+- `TavernCultureEnabled` (*Wanderers keep to their own lands*): wanderers move between any towns, as in the base game. Number you can change: `TavernOwnCultureChance` (0.85).
+- `CommonerLadsEnabled` (*Lads who ask to serve*): no lad comes (one you took on stays). Numbers you can change: `CommonerLadFirstDays` (60), `CommonerLadGrowth` (2), `CommonerLadMinAge` (17), `CommonerLadMaxAge` (21).
 - `GearPricesEnabled`: base-game prices for weapons and armour.
 - `ApplyToWeapons`: when `false`, only armour gets cheaper.

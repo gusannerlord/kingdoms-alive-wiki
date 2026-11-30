@@ -47,7 +47,7 @@ When you talk to a lord, they may open the conversation with a memory of you, in
 | As their squire, a talk by their fire they took well (or badly), or a bout in their yard | that lord | about 4 months (2 for a talk taken badly; 8 for a dirty win or yielding in the yard) |
 | You [sparred](sparring.md) with them, whoever won | that lord | 2 months |
 
-Only lords who took part remember a battle, and only lords of a realm at war with you remember being captured. Ransoms remember how they were paid: sold to a ransom broker in a tavern, bought back by their house, an heirloom given in place of coin, or a tip about a caravan. Each has its own words.
+Only lords who took part remember a battle, and only lords of a realm at war with you remember being captured. Ransoms remember how they were paid: sold to a ransom broker in a tavern, bought back by their house, or a marriage struck at the [ransom table](captives.md#the-ransom-table). Each has its own words.
 
 !!! tip
     If you add the mod to a campaign already under way, lords pick up what the game itself has recorded: kinsmen you killed or executed, lords you captured, your own marriage, and recent battles and tournaments.

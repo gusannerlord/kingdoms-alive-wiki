@@ -89,7 +89,7 @@ You count as out with the hunt on any day you are in that town or castle. Ride o
 
 ## Holding your own hunt
 
-In a town or castle of your clan, the menu shows **Hold a hunt here**. You need:
+In a town or castle of your clan, **See to your lordship** in its menu offers **Hold a hunt here** (from anywhere, **Gatherings...** in the clan screen's Fiefs tab marks the way there). You need:
 
 - to be in a kingdom (as a vassal or as ruler, not as a mercenary);
 - your kingdom at peace with every other kingdom;

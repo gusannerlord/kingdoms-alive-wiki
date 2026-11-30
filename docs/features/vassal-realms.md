@@ -54,7 +54,7 @@ If the offer is made to you, a window **"An offer of fealty"** opens: an envoy o
 
 ### When you are the one losing
 
-An AI winner asks it of your kingdom by the same rules: 7 points, and 40% of your towns and castles taken in that war. If it does, a window **"A demand of fealty"** opens, and again 15 days later: a herald of {ruler} of the {winner} rides into your camp: *"Your realm is beaten. Swear fealty to my king, and you keep your lands and your crown; you will pay {N} a day and march in our wars. Refuse, and the war goes on."* Answer **"Swear fealty"** or **"Fight on"** (**"Yield the crown"** if they demand your crown). While the demand stands, no other peace with them is possible (*"The {winner} will only make peace if the {loser} swear fealty to them."*). In the Crown tab, under **Tributaries**, that enemy shows *"Demands your fealty"*, with the button **"Offer fealty"** to accept at any time. After 30 days they give up and an ordinary peace is possible again.
+An AI winner asks it of your kingdom by the same rules: 7 points, and 40% of your towns and castles taken in that war. If it does, a window **"A demand of fealty"** opens, and again 15 days later: a herald of {ruler} of the {winner} rides into your camp: *"Your realm is beaten. Swear fealty to my king, and you keep your lands and your crown; you will pay {N} a day and march in our wars. Refuse, and the war goes on."* Answer **"Swear fealty"** or **"Fight on"** (**"Yield the crown"** if they demand your crown). While the demand stands, no other peace with them is possible (*"The {winner} will only make peace if the {loser} swear fealty to them."*). In the Realm tab, under **Tributaries**, that enemy shows *"Demands your fealty"*, with the button **"Offer fealty"** to accept at any time. After 30 days they give up and an ordinary peace is possible again.
 
 ## What a vassal owes
 
@@ -68,7 +68,7 @@ If you attack someone on the map as a vassal, that war stands, but it is yours a
 ## What the overlord owes
 
 - **Defending the vassal.** When someone attacks a vassal, its overlord is called. An AI overlord comes unless it already fights 2 or more kingdoms, the attacker is 1.5 times as strong, or the attacker is its own ally. If you are the overlord, you get the game's call to war (*"A rider of the {vassal} brings grim word: the {enemy} have fallen upon them, and they call on you as their overlord. Bring your realm to war on the {enemy} within 6 days. A vassal left to stand alone does not forget."*; in a realm with only your house: *"[...] Answer the courier before the day is out, or declare war on the {enemy} yourself within 6 days. [...]"*). Answering costs you nothing and your council backs it. Coming to its defence is a favour (**+10**); not coming is a grievance (**+25**): *"The {overlord} did not come to the defence of the {vassal} against the {enemy}. It will not be forgotten."*
-- **No war on the vassal.** *"The {kingdom} are your vassals. Release them or demand their annexation from the Crown tab of the kingdom."*
+- **No war on the vassal.** The war is greyed: release them or demand their annexation instead, under **Tributaries** in the Realm tab.
 - **Giving back lost fiefs.** A town or castle the vassal lost to a third kingdom (in the last 120 days) and that the overlord retakes goes back to the house that held it: a favour (**+8**). If you are the overlord, a window **"A fief of your vassal"** asks: **"Return it"** or **"Keep it"**, which is a grievance (**+20**). If you took it as a lord of an AI overlord, you lose it: it goes back to the vassal, and you are told so.
 - **Alliance places.** The tie rides on the game's own alliance, so the two show as allies. Each vassal takes one of the overlord's **two** alliance places.
 
@@ -90,7 +90,7 @@ Every vassal has a loyalty from 0 to 100. It starts at **55** if the vassal was 
 
 The **rival** is an AI kingdom on the vassal's border that is at war with the overlord, or whose ruler stands at −20 or worse with the overlord's. The stronger it is next to the overlord, the louder it whispers (nothing below 0.6 times, the full 20 at 1.2 times); half as loud if its ruler dislikes the vassal's, and half again if it is at war with the vassal itself. Other grievances: the overlord breaking with another of its vassals by force (**+15**), and a new ruler taking the overlord's throne while the old one lives, after a civil war (**+10**).
 
-The loyalty reads as **Devoted** (80 or more), **Loyal** (60), **Restless** (40), **Defiant** (25) or **Rebellious** (below 25). Its page under **Tributaries** in the Crown tab shows the same breakdown and a history of what happened (*"Day 412: its overlord came to its defence against the Vlandians"*). If you rule a vassal's overlord, ask its ruler *"How stands your realm toward ours?"*: from *"We stand with you, in this war and the next..."* down to *"I will not lie to you: my realm would be free of you if it could."*, and *"And the {rival} whisper sweet things in my ear."* when a rival is at work.
+The loyalty reads as **Devoted** (80 or more), **Loyal** (60), **Restless** (40), **Defiant** (25) or **Rebellious** (below 25). Its page under **Tributaries** in the Realm tab shows the same breakdown and a history of what happened (*"Day 412: its overlord came to its defence against the Vlandians"*). If you rule a vassal's overlord, ask its ruler *"How stands your realm toward ours?"*: from *"We stand with you, in this war and the next..."* down to *"I will not lie to you: my realm would be free of you if it could."*, and *"And the {rival} whisper sweet things in my ear."* when a rival is at work.
 
 ## Rebellion
 
@@ -98,11 +98,11 @@ An AI vassal whose loyalty stays **below 25 for 6 days** may rise, with a 1 in 1
 
 The rising is a war of independence: *"The {vassal} have renounced their fealty to the {overlord} and taken up arms, with the {rival} at their side."* The two rulers lose **30** relation, the tribute stops, and the vassal makes peace with the enemies it fought only for its overlord. A peace without terms leaves it free. If the overlord wins clearly, it can ask fealty again.
 
-If you rule a vassal realm, you choose when: **"Renounce fealty"** on your overlord's page under **Tributaries** in the Crown tab, or tell the overlord's ruler *"I renounce my fealty."* (*"So. Say it plainly, and know what follows."*). A window tells you how your hosts compare with theirs and whether a rival would ride at your side, then **"Renounce"** or **"Not yet"**.
+If you rule a vassal realm, you choose when: **"Renounce fealty"** on your overlord's page under **Tributaries** in the Realm tab, or tell the overlord's ruler *"I renounce my fealty."* (*"So. Say it plainly, and know what follows."*). A window tells you how your hosts compare with theirs and whether a rival would ride at your side, then **"Renounce"** or **"Not yet"**.
 
 ## Release
 
-If you rule an overlord, **"Release"** on its page under **Tributaries** in the Crown tab frees a vassal: *"They will owe you nothing more, and think the better of you for it."* The rulers gain **10** relation and a normal 45-day truce starts. A vassal whose overlord is destroyed is free too.
+If you rule an overlord, **"Release"** on its page under **Tributaries** in the Realm tab frees a vassal: *"They will owe you nothing more, and think the better of you for it."* The rulers gain **10** relation and a normal 45-day truce starts. A vassal whose overlord is destroyed is free too.
 
 ## Annexation
 
@@ -124,9 +124,9 @@ Each house of the vassal joins if its leader likes the overlord's ruler well eno
 
 If your house belongs to the annexed realm but is not its crown, a window **"A new liege"** asks: **"Swear"** or **"Leave, and hold my fiefs by the sword"** (with fiefs: your house rises against the new realm to win its freedom, and the houses tied to you may ride with you) or, without fiefs, **"Leave the realm"**.
 
-## Tributaries in the Crown tab {#tributaries-in-the-crown-tab}
+## Tributaries in the Realm tab {#tributaries-in-the-crown-tab}
 
-The kingdom screen's **Crown** tab has a list headed **Tributaries**: your vassal realms (*"Tributary: {mood}"*), your overlord, and any enemy that *"Demands your fealty"*. Pick one for the details, the loyalty breakdown and its history; only a ruler gets the buttons. With none, its page tells you what a tributary is, and that whether a realm at war with yours would bend the knee is seen with that war on the Diplomacy tab.
+The kingdom screen's **Realm** tab has a section, **Tributaries**, beside Fealty and Knights: a row for each of your vassal realms (*"Tributary: {mood}"*), your overlord, and any enemy that *"Demands your fealty"*, with what it owes, its loyalty piece by piece and its history, and your buttons: **Release**, **Demand annexation** and **Propose union** for a vassal; **Renounce fealty** for your overlord; **Offer fealty** (or **Yield the crown**) to an enemy that demands it. Only a ruler can use them; a vassal sees them greyed, with the reason. With none, its page tells you what a tributary is, and that whether a realm at war with yours would bend the knee is seen with that war on the Diplomacy tab.
 
 The **Diplomacy** tab tells the ties of every realm: *"A tributary of the {overlord}"* under the name of a realm that is another's vassal, and between a vassal and its overlord the tribute a day, *"Your tributary"* or *"Pays tribute to the {overlord}"*.
 

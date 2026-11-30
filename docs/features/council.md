@@ -6,7 +6,9 @@ Talk the clan leaders of your own kingdom, the ruler included, into backing or o
 
 ## Starting the conversation { #starting-the-conversation }
 
-Talk to the leader of any other clan of your kingdom and choose **"There is something I'd like to discuss."**, then **"There is a matter of war and peace I would raise with you."**
+Talk to the leader of any other clan of your kingdom and choose **"There is something I'd like to discuss."**, then **"I would speak of war and peace."**, then **"There is a matter of war and peace I would raise with you."**
+
+Or, without riding to them, press **Sway their vote...** on their house's card in the **Realm** tab, under **Fealty**: choose **Go to war**, **Keep out of a war**, **Make peace** or **Fight on**, then the realm. The same lords, the same answers and the same odds as face to face, each realm shown with your chance of winning them over; the outcome is decided at once, with the same promise or the same wait. Only talking in person teaches you the skills of the arguments.
 
 It works whether you are a vassal or the ruler. Neither you nor the lord can be a mercenary. A lord whose relation with you is below -30 refuses: *"I do not discuss the affairs of the realm with you."*
 
@@ -107,6 +109,7 @@ When a town or castle is conquered, or taken from a house by a reckoning's vote,
 - **Five candidates instead of three.** Right after a conquest, the fourth is the house that **led** the conquest, if it is not already among the first three. Conquer it yourself and you always stand. The fifth is the **ruler's house**, unless the fief was the ruler's own or the realm's charter gives fiefs to the realm. When either of them is already among the first three, their place goes to the next most deserving house. (The voting cards are narrower to fit five candidates and "abstain".)
 - **On the vote screen** the ruler's house always stands rightmost of the houses (just before *Abstain*), marked *(Ruler)*, and the house that led the siege that took the fief stands just at its left, marked *(Conqueror)*, with a line on its card saying so. A house that did not take this fief by siege gets no mark, wherever it stands.
 - A house promised the fief in a reckoning takes the place of the least deserving candidate, never the conqueror's or the ruler's.
+- **A Glorious Marshal's house** (see [The Marshal's record](command-your-armies.md#the-marshals-record)) counts a quarter more deserving when a fief is shared out, while it is the realm's Marshal and Glorious.
 - **Friendship counts.** Every lord's vote for a house rises a little with how much they like its head, yours and the AI's alike: at 50 relation, about as much as a house's own merit weighs with a lord who does not care either way.
 - **Ask for a lord's voice.** Talk to the head of another house of your realm, as ruler or vassal: *"When the next fief of this realm is shared out, I would have your voice for my house."* Any lord with 0 relation or more listens, then you argue it out. The more towns and castles your house already holds, the harder it is (one step for every 2); your Charm and a shared feast or hunt make it easier; an honorable lord, who votes by merit, is harder.
 
@@ -122,7 +125,7 @@ Your chances with a lord who has no special traits:
 | 80 | 100 | 74% | 48% | 32% | 7% |
 | 80 | 200 | 85% | 63% | 48% | 32% |
 
-- **By an envoy:** *"Ask for their voice on a fief"*, from the lord's page in the encyclopedia (see [Envoys](envoys.md)). The envoy argues it with their own skills and character.
+- **By an envoy:** *"Ask for their fief vote"*, from the lord's page in the encyclopedia (see [Envoys](envoys.md)), or **Seek fief votes...** in the **Realm** tab, under **Claims**: choose whose voice, then whom to send, with the odds of each. The envoy argues it with their own skills and character.
 - **Won over**, they back your house in the next sharing out in which it stands, within **60 days**. The promise is only spent once they have actually voted for you. A lord with less than **500** influence backs you strongly, but never with everything they have.
 - A lord whose own house stands for the fief still votes for their own house.
 - When a fief is being taken from a house, that house will not speak for yours over it, whatever it promised, and its liking for you does not count in that vote either. Its promise is not spent: it waits for the next fief shared out.

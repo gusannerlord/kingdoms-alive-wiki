@@ -1,6 +1,6 @@
 # Mercenary contracts and the Unsworn
 
-Selling your swords is a career, not a single oath. The ruler who pays you sends you work by messenger, calls your company to the realm's armies and signs you for a set number of days. Every crown remembers how you served it, and your company earns a name that raises its price, brings offers from other rulers and tempts the enemy to buy you. The **Unsworn**, a company of sellswords who answer to no crown, can also be hired in the taverns.
+Selling your swords is a career, not a single oath. The ruler who pays you sends you work by messenger, calls your company to the realm's armies and signs you for a set number of days. Every crown remembers how you served it, and your company earns a name that raises its price, brings offers from other rulers and tempts the enemy to buy you. You can also ride as a captain of one of Calradia's free companies, or found a company of your own and lead it. The **Unsworn**, a company of sellswords who answer to no crown, can also be hired in the taverns.
 
 ## The contract
 
@@ -47,7 +47,7 @@ Leaving the service before the end, without a just cause, breaks the contract:
 
 Any early end asks for the unserved advance. **If you cannot pay it all back, the crown counts the contract as broken**, whatever the reason.
 
-Swearing fealty to the crown you serve ends the contract without blame (as served, once half of it is done). Swearing to another crown in the last 7 days also counts as served. Becoming a lord's [squire](squire.md) ends the contract without blame, and the unserved advance goes back.
+Swearing fealty to the crown you serve ends the contract without blame (as served, once half of it is done). Swearing to another crown in the last 7 days also counts as served. Becoming a lord's [squire](squire.md) ends the contract without blame, and the unserved advance goes back. If the crown you serve comes to you, your service ends there: a ruler is never a sellsword.
 
 ### Leave in peacetime
 
@@ -55,30 +55,31 @@ When the realm makes peace with every kingdom, you are told at once. If the peac
 
 ## The name of your company
 
-Every crown keeps a record of the tasks you did for it and the contracts you kept, for good, even if you serve it again years later. Your company also earns a name across Calradia, shown in the journal entry **"The name of your company"** as a bar toward the next rank:
+Every crown keeps a record of the tasks you did for it and the contracts you kept, for good, even if you serve it again years later. Your name as a sellsword grows with your **fame**, and it gives you a **standing**, the same five ranks every free company of Calradia climbs (see [The standing of the free companies](#the-standing-of-the-free-companies)). The journal entry **"The name of your company"** shows your standing and a bar toward the next.
 
-| Points | Your company is | What it brings |
+| Fame | Your company is a | What it brings |
 |---|---|---|
-| 0 | a company few have heard of | — |
-| 10 | a company with a name | +10% pay; other rulers send for you |
-| 25 | a company of renown | +20% pay; the enemy tries to buy you |
-| 50 | a company famed across Calradia | +30% pay; the enemy tries more often |
+| 0 | **Band** | — |
+| 30 | **Company** | +10% pay; other rulers send for you |
+| 100 | **Free Company** | +20% pay; the enemy tries to buy you |
+| 200 | **Great Company** | +30% pay; the enemy tries more often |
+| 320 | **Grand Company** | +35% pay |
 
 | Gains | Losses |
 |---|---|
-| +1 for every task done | -1 for a task failed (refusing costs nothing here) |
-| +2 for every 40 days of a contract served | -3 for a contract broken |
-| +1 for reporting an enemy's purse to your ruler | -3 for being dismissed by the crown |
-| | -3 for being found out standing aside at a siege |
-| | -3 for changing sides |
+| +1 for every day you serve under a mercenary contract | -3 for a task failed (refusing costs nothing here) |
+| +3 for every task done | -20 for a contract broken, being dismissed by the crown, being found out standing aside at a siege, or changing sides |
+| +6 for every 40 days of a contract served to its end | -8 for being crushed in battle while under contract: your party loses three quarters or more of at least 20 men |
+| +3 for reporting an enemy's purse to your ruler | |
+| +1 for every 25 men of the beaten side in a battle you win while under contract, up to +4 (none for fewer than 30 men) | |
 
-Without failures, that is roughly 90 days of service to make a name, 225 to be renowned and 455 to be famed. The name never falls below nothing. A rank lost is told in the taverns' words, and the pay falls with it at the game's next renewal of your pay.
+Fame stops at 400, so even a Grand Company that rests on its name may in time lose it. It never falls below nothing. A rank gained or lost is told in the taverns' words, and the pay follows at the game's next renewal of your pay.
 
-The extra pay applies to the game's mercenary wages, to the contract's advance and to the enemy's purse. The entry closes when you swear fealty to a realm or come to rule one.
+The extra pay applies to the game's mercenary wages, to the contract's advance and to the enemy's purse. The entry closes when you swear fealty to a realm or come to rule one. If you found a company of your own, it starts with the name you have earned.
 
 ## Offers from other rulers
 
-Once your company has a name, other crowns want it. Only rulers at war with some kingdom send for you, never one at war with the crown you serve, never one you betrayed, and not if you have fallen too low with them. Honourable rulers will not send for a company that ever changed sides. A crown that knows your work, or a generous ruler, sends more readily.
+Once your company is counted a **Company**, other crowns want it. Only rulers at war with some kingdom send for you, never one at war with the crown you serve, never one you betrayed, and not if you have fallen too low with them. Honourable rulers will not send for a company that ever changed sides. A crown that knows your work, or a generous ruler, sends more readily.
 
 - **Near the end of a contract** (12 days before it), a messenger may ask you to come when your time is up: **"Tell {ruler} I will come when my time is up, for 30 days."** (or 60, or 100), or **"Not this time."** If you give your word, the crown you serve sends its farewell. You may still change your mind: **"...We will stay for another 30 days."** costs -3 with the ruler you let down. Otherwise, when the contract ends, your company rides for that crown at once.
 - **While you serve nobody**, a messenger comes every 6 to 15 days. Sign on the spot (**"30 days. Tell {ruler} my company is on its way."**) or answer **"Not now. My company has other plans."** After a refusal the next one waits 20 to 40 days. After two refusals in a row, none comes until you serve a crown again or your name grows. Not while you carry [the King's Writ](kings-writ.md).
@@ -87,9 +88,9 @@ A crown that sent for you pays **25% more** for that whole service.
 
 ## The enemy's purse
 
-A company of renown is worth buying.
+A Free Company or better is worth buying.
 
-**On the road.** From the 10th day of a contract, a messenger of a ruler at war with your crown may find you: about 1 chance in 70 a day (1 in 40 once you are famed), once per contract, and never within 45 days of the last offer. An honourable ruler is less likely to be the one who sends it. The purse is **3,000 denars + 40 per man in your party**, raised by your name. Your answers:
+**On the road.** From the 10th day of a contract, a messenger of a ruler at war with your crown may find you: about 1 chance in 70 a day (1 in 40 once you are a Great Company), once per contract, and never within 45 days of the last offer. An honourable ruler is less likely to be the one who sends it. The purse is **3,000 denars + 40 per man in your party**, raised by your name. Your answers:
 
 - **"Give me the purse. Tell {ruler} my company is hers/his."** You change sides at once (see below).
 - **"My company is not for sale. Go, while you still can."**
@@ -215,14 +216,76 @@ A refusal or a failed task (time ran out, the caravan lost, the village looted, 
 
 - your **mercenary pay is cut by half for 12 days**;
 - **-2 relation** with the ruler, but never more than **-5** in all with the same ruler;
-- a failed task (not a refusal) takes 1 point from your company's name;
-- **three in a row** and the ruler ends your contract: *"A rider brings a sealed letter: the crown of {KINGDOM} no longer wants your swords. Your contract is ended, and you are free to sell them elsewhere."* That counts as a dismissal: your name falls by 3, and the unserved advance goes back. You are warned after the second. Any task done resets the count.
+- a failed task (not a refusal) takes 3 points of fame from your company's name;
+- **three in a row** and the ruler ends your contract: *"A rider brings a sealed letter: the crown of {KINGDOM} no longer wants your swords. Your contract is ended, and you are free to sell them elsewhere."* That counts as a dismissal: your company loses 20 fame, and the unserved advance goes back. You are warned after the second. Any task done resets the count.
 
 A task **lapses**, with no penalty, through no fault of yours: you were a prisoner when time ran out, the ruler is no longer on the throne, the caravan has nowhere left to go, the village changes hands, or it went wrong while you rode in the realm's host.
 
 ## Mercenary pay without influence
 
 In the base game a mercenary is paid in denars for the influence they earn. With `MercInfluencePayEnabled` set to `false`, your clan earns no silver for influence while it serves as mercenaries: your pay is the contract's advance, the tasks and the hosts. The ruler says so in their own words when you ask for mercenary work, and so does the game's offer of service on the map. There are no wages to cut, so failures cost no pay, and a better price from a crown that sent for you goes into the advance. AI mercenaries are not affected.
+
+## Riding as a captain of a free company
+
+You need not sell your swords alone. Talk to the head of a minor faction (sellswords, outlaws, sects or nomads, not bandits) and ask: **"I want to ride under your banner, as one of your captains."** If something stands in the way, the line is greyed and its hint says what: you already serve a company or lead your own, the company threw you out, you serve a lord as a squire, your house rules a realm, is sworn to one or holds a contract of its own, you hold land or are a knight, your house is caught in a feud, you are at war with the company's realm, its head thinks too little of you (below 0) or is a captive.
+
+The head takes you if your house has a name (tier 1 or more) or if they count you a friend (relation 10 or more). Otherwise they send you off to make one. Accept the bargain with **"I'll ride where you ride. You have my sword."**
+
+While you serve:
+
+- **The head signs every contract.** Your house follows the company into a realm's pay, from one crown to the next and out again. You draw the game's mercenary pay. The crowns' offers of service, the tasks of the crown and contracts of your own are closed to you meanwhile.
+- **Your house wears the company's name, banner and colours**, and gets its own back when you leave.
+- Your battles add to the company's fame, not to your own name.
+- The company's page in the **Mercenaries** tab of the clan screen shows its head, contract, men, standing and where it was last heard of.
+
+To leave, tell the head **"I am done riding with you. I am leaving the company."**, or use **"Leave the company"** in the clan screen's Mercenaries tab. While the crown the company serves is at war, that crown counts it as a broken contract. Land, an oath to a crown or a crown of your own also end your service, as does the end of the company. If you attack the company, or drag its crown into a war by attacking those it is at peace with, it throws you out and will not hear you again for 24 days, nor while that war lasts.
+
+## A company of your own
+
+A landless house can raise its own free company from the **Mercenaries** tab of the clan screen: **"Found a company"**. If you cannot, the button's hint says why: you already lead or serve one, you serve a lord as a squire, you are sworn to a realm or hold a contract with one, you hold land or are a knight, your house is in a feud, your house's tier is below what the game asks of a mercenary, or you lack the silver.
+
+Choose what kind of men your company trains (the line of troops of one of Calradia's minor factions), give it a name, and pay **50,000 denars**. From that day:
+
+- Your house goes by the company's name, keeps its banner and sells its swords to the crowns, with the game's offers of service and the rulers who send for you (see [Offers from other rulers](#offers-from-other-rulers)).
+- It fields the parties the game allows its tier. A party over that limit is stood down, the smallest first.
+- Your recruits may rise into the company's own line (see [Recruits in a company's colours](#recruits-in-a-companys-colours)).
+- It starts with the name you have earned as a sellsword.
+- Land or an oath to a crown will not sit with it (see [Leaving your company](#leaving-your-company)).
+
+### Offers to your company
+
+Besides the crowns, others send riders to a company of your own, never sooner than **8 days** after the last offer:
+
+- **A house at feud** in the realm your company serves hires it for that feud, at the feud's own price, once a feud, by the side whose head thinks most of you. The rider says what leaving the crown's pay would cost you: a contract kept if it was nearly served, a clean end with a just cause or after the crown let you go, or a broken contract. Answer **"Tell {lord} the {house} has my company."** or **"My company stays in the crown's pay."**
+- **A lord at a siege** near you (up to about two and a half towns' distance), besieging a town or castle or shut in one, pays you to join it on their side, whatever crown you serve, if the game would let your banner stand there; at most one such offer every **16 to 32 days**. Join the camp, or get inside the walls, within **2 days** and stay until the siege is over. The purse is that of a summons to the host (by the rank of your men), from the lord's own purse when it is over, and +2 with them. Leave before the end, or never come, and you get nothing and lose 5 with them. The task goes into your journal, with the place marked.
+- **The rebels of a civil war** send for your company while it serves nobody: a contract of 30, 60 or 100 days with an advance, at **half again** the game's price, once a war. The crown they rose against loses 10 relation with you when you sign.
+
+### Life in your company
+
+Now and then your own men come to you, never more than one ask every **12 days**:
+
+- **"Men of a beaten band"**: after you beat a band of a minor faction, a quarter of its men among your prisoners (at most 20) ask to wear your colours, within 2 days of the battle.
+- **"The plunder"**: after a great victory (the foe brought at least 150 men and your part in the battle was at least a fifth) or the raid of a large village, the purses taken wait to be shared: 12 denars for each man the foe brought, times your part of the battle, or 4 for each hearth the village keeps. **"Share it out among the men, every coin."** raises your men's spirits by 15 and your companions' regard by 2; **"Into the company's chest. Their wage is their share."** keeps the silver, and both fall (12 and 2).
+- **"A veteran asks leave"**: every 48 to 96 days, a soldier of tier 4 or more asks to go home with 20 days of his wage. Let him go and your company gains 1.5 fame; keep him and your men's spirits fall by 8.
+- **"A captain's ambition"**: a companion who has shared 30 victories with you asks for a band of their own. Give it and they ride out with a fifth of your soldiers (+3 relation). Refuse and they may leave your house with a tenth of them (if they stay, -3 relation): about 40% likely, less for an honourable companion or a friend, more for a brave or calculating one or one who dislikes you. At most one such ask every 48 days, and none while you cannot field another band.
+
+Some taverns also offer men of your company's own line, more as its name grows: when a town's tavern changes its sellswords, a chance of 3% for a Band, then 6%, 10% and 15% for a Great or Grand Company. Only you can hire them.
+
+### Leaving your company
+
+**"Leave your company"** in the clan screen's Mercenaries tab hands it to one of your companions (never a squire), who stays with it for good. It rides on as a minor faction of its own, under its name and arms, with **50,000 denars** in its new head's purse (not taken from yours), and its standing then is the lowest it will ever fall to. It takes as many of your other bands as it has captains to lead them; your companions and kin in those bands come back to you, and you keep your own party. The contract in hand goes with the company. If the advance for the days still to serve is not all in your chests, the court counts it as a broken contract. Your house takes back its own name.
+
+You cannot hand it over in the middle of a fight, a siege, a host or a parley, nor while the bands that would go are fighting, at sea or on a task. When land, an oath or a crown of your own comes to your house, you are asked once a day who takes the company over. Until you choose, your house keeps only the bands a sworn, landed or ruling house may, and the rest are sent home.
+
+## Recruits in a company's colours
+
+While you serve a free company or lead your own, a recruit of yours ready to rise may take the company's colours instead of following his people's ways: in the party screen, the company's first trained man is one more upgrade for him, with the game's own costs and requirements. A recruit who takes the company's colours has left his village for good.
+
+## The standing of the free companies
+
+Every minor faction but the bandits (sellswords, outlaws, sects, nomads), and your own company, has a standing: **Band**, **Company**, **Free Company**, **Great Company** or **Grand Company**. It rises with fame: a day under a mercenary contract, a battle won against a real force (more against a larger one). A crushing defeat lowers it, and so does a contract you break. The AI's companies start as a Great Company and never fall below it. A company's standing is shown on its page in the encyclopedia (**"Standing:"**) and, for the company you serve, in the clan screen's Mercenaries tab with its fame and what it still needs for the next. A rank won or lost by the company you ride with is told to its captains.
+
+The standing gives a company its name, and for you, the pay and offers above. It adds no men or bands: a company's parties and their sizes are the game's.
 
 ## The Unsworn troop tree
 
@@ -271,5 +334,12 @@ In the settings file, set the switch to `false`. See [Settings](../settings.md).
 - `MercTurncoatEnabled`: no enemy messenger with a purse on the road.
 - `MercSiegeBribeEnabled`: no visitor in the night at a siege.
 - `MercTurncoatBloodFeud`: changing sides no longer brings a blood feud.
+- `MercCompanyRanksEnabled`: no standing for the companies of the AI; your own name as a sellsword still rises and falls with your career.
+- `MercJoinEnabled`: you cannot ride as a captain of a free company (a service under way ends).
+- `MercFoundEnabled`: you cannot found a company of your own.
+- `MercBranchUpgradeEnabled`: your recruits rise only into their people's line.
+- `MercFeudOfferEnabled`, `MercSiegeOfferEnabled`, `MercRebelOfferEnabled`: no offers to your company from houses at feud, from lords at a siege, or from rebels.
+- `MercTavernLineEnabled`: taverns offer no men of your company's line.
+- `MercDefectorsEnabled`, `MercLootShareEnabled`, `MercVeteranEnabled`, `MercAmbitionEnabled`: none of those asks of your men.
 - `UnswornTroopsEnabled`: taverns no longer offer the Unsworn, and the two Unsworn tasks are not given.
 - `FixMercHideoutMenEnabled`: the hideouts of the Unsworn and of [your rival](rival.md) hold only as many men as the game's own hideouts.

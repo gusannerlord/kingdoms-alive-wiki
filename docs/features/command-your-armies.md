@@ -9,10 +9,14 @@ A second part, **Smarter warlords**, changes how AI lords wage war. It is **on b
 ## One Marshal
 
 - The Marshal of the court is the one who leads the realm's armies. The Crown tab says so: *"The Marshal leads the realm's armies in the field. The ruler's orders for the war go to the Marshal, who carries them to the lords and sees them done..."*
-- A Marshal who is a captive, in hiding or away on another duty keeps the office but gives no orders until they are back. A realm at war with another kingdom cannot wait on a captive Marshal: an AI ruler names another at once, at no cost to the one taken.
+- A Marshal who is a captive, in hiding or away on another duty keeps the office but gives no orders until they are back. A realm at war with another kingdom cannot wait on a Marshal held captive or away at a feud of his house: an AI ruler names another at once, at no cost to the one taken.
+- **The Marshal leads from the saddle.** No one is named Marshal, or Marshal of a Front, unless they lead a company of their own and govern no town. One in hiding, just set free, or a few days into a war with no company of their own keeps the office but gives no orders meanwhile, and an AI ruler may give it to another if they still cannot command at a later review.
+- **The Marshal comes first.** At each review of their court, AI rulers fill the Marshal's seat before any other office, and may move a lord from a lesser office into it; the office he leaves is filled again at once.
+- **A Marshal leading an army.** An AI ruler who means to replace a Marshal while he leads an army of the realm waits for that army to end, up to 45 days; after that he acts, but never in the middle of a battle or a siege, and the army then breaks up. If you rule and put out a Marshal who leads an army, that army ends with the office: after any battle it is in, its men leaving any siege it holds.
+- **A regent.** While an AI ruler is held captive, the [regent](succession.md) who acts for the crown names the court and the crown's commands in the ruler's place, and the Marshal rides under the regent as under the ruler.
 - Orders exist only in your own realm: when you rule it, when you are its Marshal, or when you lead one of its armies as a vassal (see [Aims for your army](#aims-for-your-army-as-a-vassal)). Elsewhere, the armies wage war as the AI decides.
 - Mercenaries cannot be Marshal.
-- **The Marshal heads a house**: only the head of a house can raise a host of the realm, so only the head of a house can be Marshal. A Marshal who no longer leads his house lays the office down, and an AI ruler names another at once, as he does when the realm begins or the seat falls empty for any reason. As ruler, you are told, and you offer the office to the new one yourself, in person or by [envoy](envoys.md): never one of your kin or companions who does not head a house.
+- **The Marshal heads a house**: only the head of a house can raise a host of the realm, so only the head of a house can be Marshal. With the crown's council of its own vassals (see [The royal court](royal-court.md)), only the head of the ruler's house or of a house sworn to the crown alone may hold it. A Marshal who no longer leads his house lays the office down, and an AI ruler names another at once, as he does when the realm begins or the seat falls empty for any reason. As ruler, you are told, and you offer the office to the new one yourself, in person or from the **Crown** tab: never one of your kin or companions who does not head a house.
 - **The Marshal raises the hosts.** Of all the lords of the realm, the Marshal is the most eager to raise a host, the ruler next, then the [princes](#who-raises-the-realms-hosts) of the ruling house. The other lords are slower to raise their own while the Marshal or the ruler can; when neither can (a captive, short of men, food or standing, or away), they raise hosts as they always have, the princes first. So too while you are the ruler or the Marshal yourself and the other cannot.
 - **The Marshal rides under the ruler only.** As the ruler rides in no other lord's host, the Marshal rides in none but the ruler's or a host of the Marshal's own: no lord calls the Marshal to theirs, nor can you unless you rule. As Marshal, you are called to none but the ruler's, though you may still join any host of your own accord.
 - Any lord of your realm can ask the ruler *"Who leads the realm's armies, and to what end?"*, and hear who the Marshal is and what they have been sent to do.
@@ -24,10 +28,10 @@ A second part, **Smarter warlords**, changes how AI lords wage war. It is **on b
 
 A host of the realm is raised by a lord of rank, as it was in the realms Calradia is drawn from. You and the AI keep the same rules.
 
-- **Lords of rank.** Only the ruler and the ruling house, the Marshal, a [Marshal of a Front](#marshals-of-the-fronts), the holder of a province (a duke, a strategos, a noyan...) and the lord of a town raise a host of the realm. A house that holds castles alone, or no land, rides in the hosts of others.
+- **Lords of rank.** Only the ruler (or the regent who acts for a captive ruler) and the ruling house, the Marshal, a [Marshal of a Front](#marshals-of-the-fronts), the holder of a province (a duke, a strategos, a noyan...) and the lord of a town raise a host of the realm. A house that holds castles alone, or no land, rides in the hosts of others.
 - **Precedence.** No lord is called to a host by one of lower rank, save by the ruler, the Marshal or a Marshal of a Front: a duke does not ride at a count's call, and a prince of the ruling house rides at no duke's nor count's.
 - **Princes lead.** A prince of the ruling house at the head of his own company may raise a host of the realm even though the head of his house rides too, and the more readily when neither the ruler nor the Marshal can. One of a duke's house may raise one when no ruler, Marshal, prince, duke or count can, before any lord of castles. Their house pays the influence. If you rule or hold a province, your own kin at the head of their companies may raise hosts too, on your house's influence. A lord who raises a host this way calls no head of a house of his own rank.
-- **When no lord of rank can.** If no lord of rank, princes included, can raise a host, the lords of castles may, so a realm is never left without one.
+- **When no lord of rank can.** If no lord of rank, princes included, can raise a host, the lords of castles may, and in a realm that holds no castle or town at all, the head of any house, so a realm is never left without one.
 - **Risings and feuds keep their own rules.** A realm risen in arms (the rebels of a [civil war](civil-war.md), a house breaking away) lets the lords of castles raise hosts too, and the hosts of a [feud](factions.md#when-a-reckoning-takes-up-arms-feuds-between-houses) raise theirs by their own rules. A host already raised goes on.
 
 <a id="captains-of-the-host"></a>
@@ -38,8 +42,10 @@ A realm at war on more than one front needs more than one sword, as the great re
 
 - **What it gives.** While that war lasts, the Marshal of the Front may call to his host any lord of the realm save the Marshal, the great houses as well as the lesser, and raises hosts as readily as the ruler does. One for each such war; a realm risen in arms gives no such commands, and a landed knight never holds one.
 - **AI rulers** name one for each war beyond the Marshal's, to the count or duke of a house of some standing they think best fit, one who leads his own party and does not dislike them. They may offer it to you, face to face or by letter: accept or decline (declining sits a little ill with them).
-- **Asking for it.** As the head of a house with a town or a province, say to your ruler *"My liege, give me command of the realm's lords in one of your wars."*, in person or by [envoy](envoys.md), and name the war. They grant it by the same weighing, in their own voice, or tell you why not: no command left to give in that war, a house too small yet for the great lords to follow, or a trust you have yet to earn. If they say no, give it a while before you ask again.
-- **As ruler**, offer it to a lord in person (*"I would have you lead the realm's lords in one of my wars."*) or by [envoy](envoys.md); a lord who bears you ill will may turn it down. The **Crown** tab shows each war and who leads it, and there you can take a command away (the lord takes it a little ill).
+- **Who may hold one.** The head of a house that holds a town or a province, who leads a company of their own and governs no town. With the crown's council of its own vassals (see [The royal court](royal-court.md)), only a house of the crown's own vassals, sworn to no other lord of the realm; one whose house stops being so leaves the command. AI rulers give the commands to the heads of houses before any other lord, their own kin included.
+- **Asking for it.** As the head of such a house, say to your ruler *"My liege, give me command of the realm's lords in one of your wars."*, in person or by [envoy](envoys.md), or press **Ask for a command...** in the **Crown** tab, and name the war. They grant it by the same weighing, in their own voice, or tell you why not: no command left to give in that war, a house too small yet for the great lords to follow, or a trust you have yet to earn. If they say no, give it a while before you ask again.
+- **As ruler**, offer it to a lord in person (*"I would have you lead the realm's lords in one of my wars."*), or with **Give a command...** in the **Crown** tab or on a house's card in the **Realm** tab: choose the war and the lord, and each answers as in person, those who cannot or will not take it in grey with the reason. A lord who bears you ill will may turn it down. The **Crown** tab shows each war and who leads it (*"Against the Vlandians: ..."*), and there you can **Take a command away** (the lord takes it a little ill).
+- **Laying it down.** Holding a command for an AI ruler, say *"My liege, I would lay down my command against the {enemy}."*, or press **Lay down my command** in the **Crown** tab. Your ruler thinks a little less of you and gives it to another, and does not offer it to you again in that war unless you ask.
 - **It ends** with the peace or the fall of that enemy, when its holder is taken captive, is no longer the lord of a town or a province of the realm (or is made Marshal, or comes into the ruling house), leaves the realm, or is relieved by the ruler. A Marshal of a Front keeps his command until his war ends, even if the realm is left with that war alone. The command is in your journal while it is yours.
 
 ## As ruler
@@ -83,7 +89,7 @@ A new order replaces any the army holds. Your own orders are always taken up.
 
 - An AI ruler may offer you the office like any other, with the letter **"An office at court"** (see [The royal court](royal-court.md#ai-rulers-and-their-courts)). Once named, the ruler tells you in their own voice, for example *"You are Marshal of {REALM}. My orders will come to you, and you will pass them to the lords."*
 - Only the head of a house can be Marshal: if you are not, it is not offered to you and you cannot ask for it.
-- Or ask for it. Talk to your ruler: *"My liege, let me lead the realm's armies as your Marshal."* They grant it if there is no Marshal, if the Marshal is a captive, or if you stand higher than the one who holds it. Your house's tier counts most, then how your ruler likes you, then your record as Marshal (aims met and the realm's walls well kept count for you, aims failed and walls lost through your neglect against you). If they say no, they say why: *"The great houses would not follow a lesser one..."*, *"... has my trust, and you have yet to earn as much."* or *"... Show me what you can do in the field, and we will speak again."* You cannot ask while you hold another office, or soon after being dismissed from one.
+- Or ask for it. Talk to your ruler: *"My liege, let me lead the realm's armies as your Marshal."*, or ask from the Marshal's page of the **Crown** tab. They grant it if there is no Marshal, if the Marshal is a captive, or if you stand higher than the one who holds it. Your house's tier counts, how your ruler likes you, and the sitting Marshal's [record](#the-marshals-record). A Marshal who leads an army is not put out for you while it lasts. If they say no, they say why: *"The great houses would not follow a lesser one..."*, *"... has my trust, and you have yet to earn as much."* or *"... Show me what you can do in the field, and we will speak again."* You cannot ask while you hold another office, or soon after being dismissed from one.
 - Once you are Marshal, your ruler does not replace you with someone better suited. You lose the office only if you cannot serve (a captive, or away) for a long while, or are taken captive while the realm is at war with another kingdom, if you leave the realm, or if you [lay it down](royal-court.md#laying-down-an-office) yourself. Ask for it again with the same words, and your ruler answers as above.
 
 ### Your liege's aims { #your-lieges-aims }
@@ -116,6 +122,17 @@ An aim that waits for the realm's defence is not passed on, and the lords do not
 
 Ask your ruler *"Who leads the realm's armies, and to what end?"* and they remind you of the aim they gave you: *"You do, Marshal. Have you forgotten? And I still want {PLACE} taken; the lords look to you for it."*
 
+## The Marshal's record { #the-marshals-record }
+
+Every realm remembers what its Marshal does at the head of its armies. Only the realm's Marshal has a record, never a Marshal of a Front, and only for what they lead themselves, their own company or an army of theirs.
+
+- **What counts for them:** battles won against a realm at war with theirs (more against greater odds), towns and castles taken, enemy villages burned, and the crown's charges carried out.
+- **What counts against them:** battles lost, sieges given up, towns and castles of the realm lost by siege in their time (in full if they never came, less if they were busy elsewhere, little if they fought for the place), the realm's villages burned by the enemy, being taken captive, and the crown's charges failed.
+- **It fades.** Each deed weighs half as much after 48 days, and is forgotten in the end.
+- **Their standing:** **Glorious**, **Trusted**, **Untested**, **Doubted** or **Disgraced**. It shows under the office in the Crown tab (*"Standing as Marshal: Trusted"*) and on the Marshal's page in the encyclopedia, with their last deeds in the tooltip. For their first 30 days in the seat the lords do not judge them: *"Too new to the office for the lords to judge."*
+- **What it does.** AI rulers weigh it whenever they review their court: a Glorious or Trusted Marshal is harder to replace, a Doubted one easier. A **Disgraced** Marshal is put out (once any army they lead has ended) and no ruler seats them again for 48 days; a merciful or honourable ruler does it kindly, another before the whole court, at a cost of 15 relation between them. Rising to Trusted, and to Glorious, earns relation with the ruler; rising to Glorious also earns renown and influence for their house, and that house weighs more when the realm shares out a fief.
+- **You** live by the same record as Marshal, and as ruler: if you keep a Disgraced Marshal, the houses of your realm hold it against the crown, again every 15 days, and putting them out costs you nothing. When your Marshal's standing changes, the lords of your realm talk of it.
+
 ## As a vassal: aims for your army { #aims-for-your-army-as-a-vassal }
 
 When you lead an army of a realm at war as one of its vassals (not its ruler, not its Marshal, not a mercenary), the Marshal keeps an eye on it. Now and then they give you **one aim your army can really carry out**, as they see it from where you stand. If the realm has no Marshal free to command, your liege gives it instead. The lords of the AI choose their own aims: only you are given these.
@@ -145,8 +162,8 @@ Each aim is in your journal, with the days left (a broken siege has no time but 
 
 You do not have to chase lords across the map. Riders go **much faster than a lord's party** and find the lord wherever the road has taken them. The answer is the one you would hear face to face, and you hear it when the rider arrives. If the lord has died, been captured or left the realm, the rider comes back and tells you.
 
-- **From a town or castle of your realm**: choose **"Send a rider with the realm's word"** in its menu. Not while the place is under siege.
-- **From your own party, anywhere**: talk to a companion or family member riding with you and say *"Find me a rider. The realm's word must reach our lords."* The rider sets out from where you stand. Not at sea, and not from inside a besieged place.
+- **From the Crown tab**: press **Send the realm's word** on the Marshal's page. In a town or castle of your realm, its riders set out from there (not while it is under siege); anywhere else, one of your house riding with you picks a rider from among your men, and the road begins where you stand. Not at sea, and not from inside a besieged place.
+- **In talk**: say to a companion or family member riding with you *"Find me a rider. The realm's word must reach our lords."*
 
 The window **The realm's riders** offers, as ruler: *"Offer a lord the office of Marshal"* and *"Send orders to your Marshal"*. As Marshal: *"Carry the king's order for {PLACE} to the lords"* (pick as many lords as you like, nearest to the place first) and *"Send your orders to one of the realm's armies"*.
 
@@ -156,7 +173,7 @@ While you serve a realm you do not rule, as a vassal or a mercenary, your liege 
 
 When your liege says the realm turns to the defence, its armies really do (see [Realms on the back foot](#realms-on-the-back-foot-on-by-default)), and the enemy named is the one the realm is losing to. A realm weaker than its enemies that is not on the defence does not pretend to be their match.
 
-You can also ask your liege in person: *"My liege, what is our plan for this war?"*
+You can also ask your liege in person: *"My liege, what is our plan for this war?"*. The **Crown** tab gives the same answer on the Marshal's page, with the order in hand.
 
 ## Realms on the back foot { #realms-on-the-back-foot-on-by-default }
 
@@ -183,7 +200,7 @@ This part changes how every AI lord and army wages war. It plays by the same rul
 - **They lift sieges they cannot win.** A besieger who sees a relief coming, or defenders too strong for them, lifts the siege instead of dying at the walls, once the danger outweighs the camp. A siege all but won (the garrison nearly gone) is kept unless the danger is far greater than the camp. A camp that sees itself losing a battle at the walls breaks off and leaves; if you ride in an AI lord's army, you go with it. They do not start a siege they would lift at once, and they remember an enemy lord they saw ride into the place while that lord stays nearby.
 - **They take refuge.** A lord fleeing a stronger host (they stand their ground against one about as strong as they are, a brave lord a little sooner, a cautious one a little later) rides into the nearest fortress of a friendly realm they can reach first, instead of running across the map. They stay inside while the host is in sight, and lay no siege it could reach until it is far, weaker or gone. Not your clan, and not lords riding in an army.
 - **They hunt armies they can catch.** An AI army may ride at an enemy army it sees, when it is at least as strong but not so much stronger that the enemy would only run, and only if it can catch it before long. Your army is fair game if you lead one, and so are armies still gathering and armies besieging a third realm.
-- **A relief waits out of reach.** Lords riding to relieve a place gather a few hours' march from the besiegers' camp until they are strong enough, instead of right beside it (not on 1.4.8, where they keep the game's own waiting). If the place is yours, or you are inside it, word reaches you that the relief waits and why.
+- **A relief waits out of reach.** Lords riding to relieve a place gather a few hours' march from the besiegers' camp until they are strong enough, instead of right beside it. If the place is yours, or you are inside it, word reaches you that the relief waits and why.
 - **They call more lords.** An AI army set on a siege or on relieving one of its places, but too weak for it, calls free lords nearby, a few at a time, paying the influence as you would. If you ride in that army, its leader tells you when they send for more lords, and why. It never calls while its own men are worn down well below full strength (a relief waiting out of reach may be a little more worn).
 - **The army leader tells you why.** Riding in an AI army, you hear from its leader why they lift a siege, break off a battle, ride at an enemy army or let one go. When an enemy army turns toward the army you lead or ride in, your scouts ride in to warn you. A line on screen tells you when a siege is lifted for fear of a relief and your realm is on either side.
 
@@ -208,10 +225,13 @@ In the settings file (see [Settings](../settings.md)), set to `false`:
 - `ArmyRankEnabled`: any head of a house may raise a host.
 - `KinHostsEnabled`: only the head of a house raises one, as in the base game.
 - `CaptainsEnabled`: no Marshals of the Fronts: the Marshal alone leads the realm's lords.
-- `PrudenceRiderEnabled`: no riders (from towns and castles or from your party).
-- `PrudenceFieldRiderEnabled`: no riders from your own party.
+- `PrudenceRiderEnabled`: no riders.
+- `PrudenceFieldRiderEnabled`: riders only from a town or castle of your realm, never from your own party.
 - `PrudenceMarshalEnabled`: your liege and army leaders do not explain the war.
 - `DefensiveStanceEnabled`: AI realms that are losing do not turn to the defence.
+- `MarshalRecordEnabled`: no Marshal's record and none of what it does.
+- `CourtMarshalPartyEnabled`: a Marshal or Marshal of a Front need not lead a company of their own; only captivity or a feud keeps them from commanding.
+- `CourtMarshalFirstEnabled`: AI rulers fill the offices of the court in no set order.
 
 Smarter warlords (`PrudenceEnabled`, on by default) and its pieces:
 
