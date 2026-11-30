@@ -88,7 +88,7 @@ When the empire is in trouble, a strategos may try to seize the throne for thems
 
 **Who joins.** Mostly the strategos's kin and the houses that hold land in their theme; others only rarely. A house of another people than the strategos's is slower to march for them, and quicker to leave. If you are one of them, a rider may bring you "A word from the strategos": answer "Send word: we stand with the strategos" or "Burn the letter and say nothing". The letter tells you what failure would cost you.
 
-**Leading one yourself.** If you are a strategos and the empire is in trouble, tell a lord of the realm: "The empire is in trouble, and {RULER} cannot save it. My army would follow me to the palace. Would you?" Win over your kin and the houses of your theme in person or through an envoy. Your journal and **Causes** in the Realm tab show how much of the realm stands behind you. After some time, with enough of the realm behind you, press **"Strike for the throne"** under Causes. You can strike at war or at peace, but not while you ride in an army.
+**Leading one yourself.** If you are a strategos and the empire is in trouble, tell a lord of the realm: "The empire is in trouble, and {RULER} cannot save it. My army would follow me to the palace. Would you?" Win over your kin and the houses of your theme in person or through an envoy. Your journal and **Plots** in the Realm tab show how much of the realm stands behind you. After some time, with enough of the realm behind you, press **"Strike for the throne"** under Plots. You can strike at war or at peace, but not while you ride in an army.
 
 **How it strikes.**
 

@@ -2,7 +2,7 @@
 
 Lords do not only plot against the throne. They remember what the crown has done to them, and they band together behind a cause: a charter to bind the ruler's hands, or the fall of a house that holds what they claim. A charter tries the council first, the lawful way, and only when the ruler refuses it does it think of arms. A reckoning against a house is heard by the ruler at the realm's assembly, and only a verdict it cannot bear sends it to the sword.
 
-All of this happens in every kingdom, not only yours. You can join a faction, lead one, betray a charter to the crown, or face them from the throne. What you know of them is in the **Realm** tab of the kingdom screen (**K**): the feuds under **Wars within**, the charters and plots under **Causes**, the rights of your house under **Claims** and the reckonings waiting to be heard under **Assembly**.
+All of this happens in every kingdom, not only yours. You can join a faction, lead one, betray a charter to the crown, or face them from the throne. What you know of them is in the **Realm** tab of the kingdom screen (**K**): the feuds under **Wars within**, the charters and plots under **Plots**, the rights of your house under **Claims** and the reckonings waiting to be heard under **Assembly**.
 
 ## Lords remember {#lords-remember}
 
@@ -83,7 +83,7 @@ When the head of the house leading a charter or a reckoning dies, the heir leads
 
 **A captive ruler.** While a ruler of the AI is held captive, the regent answers a charter in his stead, by the regent's own character, and answers the crown's part in a feud the same way; a charter that asks a change of law, and every decree over a fief or a title, waits for the ruler himself. With no regent (nobody of the ruling house grown and free), all of it waits until the ruler is free.
 
-**From the Realm tab.** At the top of **Causes**, **"Draft a charter..."** begins a charter with the lord you choose beside you, and at the top of **Assembly**, **"Call a reckoning..."** begins a reckoning; each lord in the list shows the odds of a yes, thrown when you click. On a charter's or a reckoning's entry: **"Join the charter"** or **"Join the reckoning"** (asked of its leader), **"Leave it"**, **"Give up the cause"** (yours), **"Win a lord over..."**, **"Tell the crown"** and, as ruler, **"Win a house back..."**. A button that cannot be used now is greyed, with the reason in its tooltip.
+**From the Realm tab.** At the top of **Plots**, **"Draft a charter..."** begins a charter with the lord you choose beside you, and at the top of **Assembly**, **"Call a reckoning..."** begins a reckoning; each lord in the list shows the odds of a yes, thrown when you click. On a charter's or a reckoning's entry: **"Join the charter"** or **"Join the reckoning"** (asked of its leader), **"Leave it"**, **"Give up the cause"** (yours), **"Win a lord over..."**, **"Tell the crown"** and, as ruler, **"Win a house back..."**. A button that cannot be used now is greyed, with the reason in its tooltip.
 
 **Not in a civil war.** No charter or reckoning can begin while the realm is in a civil war or in the calm after one, yours either: you are told, and the Realm tab says so.
 

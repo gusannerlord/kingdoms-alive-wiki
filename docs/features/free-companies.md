@@ -57,6 +57,15 @@ In the kingdom screen (**K**), the Realm tab's **Mercenaries** section has two b
 - **Clan**: the free companies your house hires for itself, paid from your purse. Those in your pay (where each stands, its pay a day, **"Release..."** once it stands with you), those you could hire now with what they ask (**"Hire..."**: with the captain in person if you are in the company's town, otherwise by a rider from where your party stands, within a rider's reach), and those that will not sign, with the true reason.
 - **Realm**: the game's own mercenary houses, as your realm may take them into its pay. Those in your realm's pay (their rate per influence point, what they are paid at the day's end, their days of service), those its ruler could hire now and at what rate (**"Hire..."**), and those that will not come, with the reason. **"Dismiss..."** ends a contract by the game's own rules: what is owed for their deeds is paid from your purse, or refused at a cost in their leader's regard, and either way -2 with their leader. Only the ruler acts here; a vassal sees it all, with the buttons greyed.
 
+**What a mercenary house of the game costs the realm.** The same for your realm and the AI's:
+
+- **A fee to sign**, paid once from the realm's purse for mercenaries, which every house of the realm shares with the wages: 1,000 denars for each tier of the house, twice that in peace.
+- **Hired in peace, it is paid twice its rate** each day for its whole contract, even once war comes. A house hired at war is paid its rate.
+- **Your rate** is never less than an AI ruler would offer that house; taking one from another realm's pay costs you more, as in the base game.
+- **A realm that does not need it:** an AI realm hires a house only when it needs it: not while it is at war with no realm, far stronger than its foes, or rich and large enough to fight its wars alone. If yours keeps one it does not need, the head of every other house of your realm thinks 3 the worse of you, however many such houses you keep, and it fades by one every 3 days once you keep none.
+
+The row of each house, the window before you hire, the rider's letter and the talk with its leader all say what it will cost and whether the realm needs it.
+
 Without a realm, hire and release through the talk and the menus as above.
 
 ## What it costs
