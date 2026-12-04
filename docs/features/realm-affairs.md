@@ -225,7 +225,6 @@ If you hold an office in an AI ruler's court, the affairs of that office come to
 - **Marshal:** the free company and the revolt pay half as much again. Leaving them undone when the time runs out costs **−5** with the ruler.
 - **Steward:** for hunger, the crown pays half the grain, and leaving it undone costs −5.
 - **Chancellor:** +25 to the chance of making peace between feuding houses.
-- **Master of Works:** a work of the realm brings you twice the influence and twice the relation with the ruler.
 
 If the messenger could not reach you because you were a prisoner, the ruler does not hold it against you.
 

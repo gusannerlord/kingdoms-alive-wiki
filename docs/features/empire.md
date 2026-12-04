@@ -103,7 +103,7 @@ After a coup, the realm is spared another for a long while, longer still after o
 
 The three empires are what was left when the Empire split after Arenicos, and each emperor claims all of it.
 
-- **A cause for war.** Between two imperial realms, the claim to the whole Empire is a reason for war: "there is one Empire, and {RULER} is not its emperor". It mostly replaces other reasons (the rulers' ill will, lost land) and adds few new wars.
+- **A cause for war.** Between two imperial realms, the claim to the whole Empire is a reason for war: "there is one Empire, and {RULER} is not its emperor". It is a weak cause, added to any other the two realms have.
 - **Yielding the purple.** In the [Terms of Peace](war-and-peace.md) between two empires, one emperor may agree to "Yield the purple to {RULER} of the {EMPEROR}". The beaten realm ends: its ruling house and its lords go over to the winner and keep their towns and castles. A lord who loves their old emperor more may leave or rise with their land, as when a vassal realm is annexed. This is only possible for an emperor clearly beaten by that rival in this war, and it is the costliest term of all, so in practice only an empire that is almost destroyed accepts it. It cannot happen during a civil war or while either realm has vassal realms or is one, and never too soon after another such union anywhere on the map. You can ask for it or be asked; the term is greyed out with the reason when it is not possible.
 - **Lords who change emperors.** A house on bad terms with its own emperor and on better terms with another goes over to that other empire more readily than lords elsewhere. This works the same for your vassals when you are emperor, and for a rival emperor's lords you try to bring over.
 

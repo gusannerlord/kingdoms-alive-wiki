@@ -2,7 +2,10 @@
 
 In the base game, men are a resource that refills by itself: any lord, or you, can ride into any village, buy whoever is waiting and ride out again, and the village never notices. With Kingdoms Alive, soldiers come from the land and belong to it. A village's young men owe their service to the lord of that land, a thriving place sends more of them than a poor one, every man raised is missed at home, the best of them wait for their own lord, and a veteran is made on campaign, not bought at the well.
 
-It is on from the start of a campaign. The same rules hold for you, the lords of the AI and the garrisons alike.
+!!! note "Off by default"
+    Since 2.9.0, recruitment by the land is **off** for a new install: recruitment, perks and garrisons are then the base game's, the castles have no muster masters, and conquered lands give their men as in the base game. If you played an earlier version, your setting is kept. To turn it on: **Options > Mod Options > Kingdoms Alive > Recruitment by the land**, or set `"RecruitmentEnabled": true` in `CampaignImprovements.json` (see [Settings](../settings.md)). It applies the next time you start the game.
+
+Turned on, the same rules hold for you, the lords of the AI and the garrisons alike.
 
 ## Where the men come from
 
@@ -70,7 +73,7 @@ After that the men come back one by one, a notable's first place opening first, 
 - A realm retaking land of its own culture and faith pays nothing. A fief granted within a realm, or changing hands between the two sides of a civil war or a feud, starts nothing; a town that rises and takes itself back is its own people's again.
 - The recruit screen says why, in the folk's words: *"The folk of Pravend still call your realm foreigners and conquerors, and not one of their sons will take its coin yet."* When you take such a place, and when the people of one of yours come round to your rule, you are told.
 
-This works even with the rest of recruitment by the land switched off.
+It has its own switch, but needs recruitment by the land on.
 
 ## The castle's muster
 
@@ -134,8 +137,8 @@ The lords of the AI live by the same rules: the same right of levy, the same fee
 
 ## Turn it off
 
-Recruitment by the land is on by default. Set `RecruitmentEnabled` to `false`, in the game's options or in the settings file, to go back to the base game in all of it: who may raise men where, how fast they come back, what they cost the land and what they are paid. Each part can also be turned off on its own. See [Settings](../settings.md).
+Recruitment by the land is off by default. With `RecruitmentEnabled` set to `false`, in the game's options or in the settings file, everything is the base game's: who may raise men where, how fast they come back, what they cost the land and what they are paid, the perks it changes (Combat Tips, Firebrand, Flexible Ethics, Engineering Guilds, Artisan Community), the garrisons' rise on every branch, the castles' muster masters and the men the conquered hold back. With it on, each part can also be turned off on its own. See [Settings](../settings.md).
 
-[Conquered lands](#conquered-lands) has its own switch, `ConquestRecruitEnabled`.
+[Conquered lands](#conquered-lands) has its own switch, `ConquestRecruitEnabled`, and needs `RecruitmentEnabled` on.
 
-Turned off in a campaign under way, the castles' keepers stay but raise no men and are no longer offered in the castle's menu, and the notables' men go back to the base game's as they are taken.
+Turned off in a campaign under way, the castles' muster masters leave their castles when the campaign is next loaded, and the notables' men go back to the base game's as they are taken. Turned on again, every castle has its muster master once more at the next load.

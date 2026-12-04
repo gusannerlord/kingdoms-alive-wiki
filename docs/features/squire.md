@@ -214,7 +214,7 @@ Ride to them and choose **"You sent for me, my lord."** (*"my lady"*). They prai
 
 - **A knight's kit.** The full battle gear of the **tier 4 troop of the noble line** of their kingdom's culture (the same line as the tier 3 gear of your first day), put straight into your inventory: *"{lord} has had a full kit of arms and armour put in your baggage, the same that her/his household knights wear (...)"*. Once per campaign.
 - **The accolade.** They offer to knight you. Your answers:
-    - **"(Kneel before him/her) I am ready."** They dub you with their own hand. If they rule the realm (or serve no crown), they take your oath on the spot. Otherwise: *"Now go to {ruler} and swear your oath: a knight without a liege is only half a knight."* A journal entry tells you to swear your oath to the ruler, who is marked on your map.
+    - **"(Kneel before him/her) I am ready."** They dub you with their own hand. If they rule the realm (or serve no crown), they take your oath on the spot. Otherwise: *"Now go to {ruler} and swear your oath: a knight without a liege is only half a knight."* A journal entry tells you to swear your oath to the ruler, who is marked on your map. A squire of a small house is made a landed knight there and then instead (see [A village of your own](#a-village-of-your-own)).
     - **"Not yet, my lord. Let me ride at your side a while longer, as your squire."** You stay on (see below). The gear is yours anyway.
     - **"Give me a little time before I kneel."** The offer keeps; talk to them again.
 
@@ -232,7 +232,12 @@ If your lord dies after **7 or more** errands, their ruler keeps the promise: go
 
 ### A village of your own {#a-village-of-your-own}
 
-When you swear, if your house is still of clan tier 1 or lower and holds no fief, the lord who knighted you (or the ruler, if that lord is gone) gives you a village of one of their castles to hold as a [landed knight](landed-knights.md), when their house has a castle with no knight and the 100,000 denars an AI lord needs to raise any knight. If only the silver is lacking, they say so in their own words, and you are a knight without land. In the Empire only the emperor grants such land.
+How the knighting ends is weighed when your lord offers it:
+
+- **A small house** (clan tier 2 or lower): you are made a [landed knight](landed-knights.md) at the dubbing itself, with no trip to the ruler, and you swear your oath to the realm there. The village is of your lord's house; if it cannot grant one (no village to spare, or not the silver a new knight costs it), of the house of your lord's best friend in the realm; else of the crown (in the Empire always the throne). If none can, you are a landed knight without land. You may still turn the oath down and stay a knight sworn to no one.
+- **A greater house** (above tier 2): your renown is too great for a knight's village, and you go to the ruler to swear as a lord of the realm, with the game's vassal rewards, as above.
+
+The tier is a number you can change in the settings: `SquireLandedMaxTier` (2).
 
 ## Staying on
 

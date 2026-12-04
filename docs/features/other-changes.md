@@ -38,13 +38,13 @@ With the mod, once a kingdom has gone some days without a war against another ki
 - Experience from battles and from perks is untouched.
 - A recruit who spends a peace in a lord's party no longer rises in rank by himself.
 
-Under the [recruitment by the land](recruitment.md#wages-and-rising-in-rank), every soldier also needs more experience, and more gold, to rise in rank, much more for the highest ranks.
+With the [recruitment by the land](recruitment.md#wages-and-rising-in-rank) turned on (it is off by default), every soldier also needs more experience, and more gold, to rise in rank, much more for the highest ranks.
 
 ## Garrisons rise on every branch
-In the base game, every man of a garrison who can rise to one of two troops always rises to the same one, so a castle fills up with a single kind of soldier. With the mod, each day's rise in a garrison goes either way, so a castle or town ends up with a mix of troops. Lords' parties keep the base game's choice.
+Part of the [recruitment by the land](recruitment.md), so only while it is on (it is off by default). In the base game, every man of a garrison who can rise to one of two troops always rises to the same one, so a castle fills up with a single kind of soldier. With it, each day's rise in a garrison goes either way, so a castle or town ends up with a mix of troops. Lords' parties keep the base game's choice.
 
 ## Perks that opened more recruits
-In the base game a few perks let you hire more of a notable's men. Under the [recruitment by the land](recruitment.md) no perk does that any more; instead (for you and the lords of the AI alike):
+In the base game a few perks let you hire more of a notable's men. With the [recruitment by the land](recruitment.md) turned on (it is off by default), no perk does that any more; instead, for you and the lords of the AI alike (with it off, these perks are the base game's):
 
 - **Combat Tips:** each man you raise from a notable of your own culture comes with some drill (up to 75 experience), never enough to rise at once.
 - **Firebrand** and **Flexible Ethics:** as a governor, more volunteers a day (30% more): with Firebrand, in the villages of the town or castle governed; with Flexible Ethics, among the merchants, artisans and gang leaders of the town governed.
@@ -73,6 +73,12 @@ Armour is priced by its protection, rising steadily across the whole range. In t
 ### Weapons
 Weapons are cut a little less than armour, and the dearer the weapon, the more it is cut.
 
+## Each troop's wage { #each-troops-wage }
+On the party screen, rest the mouse on a troop to see what one of his men costs a day: his own wage, and what he is paid in the party he stands in and in yours.
+
+## Starting as a ruler { #starting-as-a-ruler }
+When you start a campaign as the ruler of a realm (the game's own choice when you make your character), the mod takes you as that realm's ruler from the first day, as if you had always ruled: its titles, the reign and its claim, the court and the vassal realms. A save made that way with an older version is not mended: start a new campaign.
+
 ## Turn it off
 In the settings file, set the switch to `false`. See [Settings](../settings.md).
 
@@ -82,8 +88,9 @@ In the settings file, set the switch to `false`. See [Settings](../settings.md).
 - `SiegePatienceIgnoresAddedPreparationTime`: the AI's assault patience counts the extra preparation time (only matters while longer preparations are on).
 - `AiPeaceTrainingEnabled`: AI troops gain their full free experience in peace.
 - `GarrisonUpgradeBalancedEnabled` (*Garrisons rise on every branch*): garrisons rise as in the base game.
-- `CombatTipsDrillEnabled` (number: `CombatTipsRecruitXp`, 75), `CharmGovernorVolunteersEnabled` (number: `CharmGovernorVolunteerBonus`, 0.3), `TradeEngineeringRewriteEnabled` (numbers: `EngineeringGuildsProsperity`, 1, and `ArtisanCommunityFeeCut`, 0.5): those perks keep only the rest of what they do (they still open no more recruits).
+- `CombatTipsDrillEnabled` (number: `CombatTipsRecruitXp`, 75), `CharmGovernorVolunteersEnabled` (number: `CharmGovernorVolunteerBonus`, 0.3), `TradeEngineeringRewriteEnabled` (numbers: `EngineeringGuildsProsperity`, 1, and `ArtisanCommunityFeeCut`, 0.5): those perks keep only the rest of what they do (they still open no more recruits). All three need recruitment by the land on; with it off, the perks are the base game's.
 - `TavernCultureEnabled` (*Wanderers keep to their own lands*): wanderers move between any towns, as in the base game. Number you can change: `TavernOwnCultureChance` (0.85).
 - `CommonerLadsEnabled` (*Lads who ask to serve*): no lad comes (one you took on stays). Numbers you can change: `CommonerLadFirstDays` (60), `CommonerLadGrowth` (2), `CommonerLadMinAge` (17), `CommonerLadMaxAge` (21).
 - `GearPricesEnabled`: base-game prices for weapons and armour.
 - `ApplyToWeapons`: when `false`, only armour gets cheaper.
+- `PartyWageHintEnabled` (*Wage of each troop*): no wage in the troop's hint.

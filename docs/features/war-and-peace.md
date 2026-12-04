@@ -4,27 +4,65 @@ AI kingdoms now go to war for a reason, stay in it until it is settled, and rest
 
 ## Why a kingdom goes to war { #why-a-kingdom-goes-to-war }
 
-The AI still weighs what it could win against what it could lose. On top of that, these causes push it toward a war:
+A kingdom goes to war for real causes. Each cause it has against a neighbour weighs on its own, and a war is put to the council only when they add up to enough. The bar is the same whatever the kingdom it would fight, rich or poor. **Being the stronger side is never a cause on its own:** it helps a war that has a cause, but a kingdom with nothing against its neighbour leaves it in peace however much weaker it is.
 
-- **A hated ruler.** A bad relation between the two ruling clans counts far more than in the base game, though it rarely makes a war on its own: it adds to a cause. It works both ways, and friendship weighs more than hatred: a ruler on good terms with another is much less likely to attack them.
-- **Lost land.** A town or castle of the attacker's culture held by a kingdom of another culture counts many times as much as in the base game: in full when the attacker is at least as strong, less the weaker it is. Between two kingdoms of the same culture it counts as in the base game.
-- **The right moment.** A kingdom at peace with every other kingdom sees its chance when a stronger neighbour of another culture holds some of its land and has just gone to war with someone else. The lost land then counts for much more again. It still needs a good part of the neighbour's strength, and it will not do this to a ruler it is close friends with.
-- **A rival grown too large.** See [A kingdom that grows too much](#a-kingdom-that-grows-too-much) below.
-- **An ally already at war** with the target.
+**Strong causes** (each enough for a war on its own, unless something holds it back):
+
+- **Its holy city.** The holy town of the ruler's faith (see [The faiths of Calradia](faiths.md)) held by a kingdom whose ruler keeps another faith.
+- **Its lost capital.** The [capital](#the-realms-capital) it lost to this kingdom, while the house that held it still rules and keeps a firm right to it.
+
+**Medium causes:**
+
+- **A firm right to a town.** One of the kingdom's houses holds a firm [right](fief-rights.md) to a town of the other kingdom.
+- **A town of its own people.** A town of the attacker's culture held by a kingdom of another culture.
+- **A town of its duchies.** In a kingdom of [dukes and counts](titles.md), a town of one of its duchies that a house of the kingdom held and lost to the other kingdom. The claim lasts as long as that house keeps its right and stays in the kingdom: it fades when the right passes on weak and is forgotten, or when that house leaves the kingdom, even only to ride out in a [feud](factions.md#when-a-reckoning-takes-up-arms-feuds-between-houses).
+- **A town of its faith.** A town whose people keep the ruler's faith, held by a kingdom whose ruler keeps another.
+- **A neighbour grown too large.** See [A kingdom that grows too much](#a-kingdom-that-grows-too-much) below.
+
+**Weak causes:**
+
+- **A castle of its counties** lost the same way, or **a castle of its faith**.
+- **Any other right** of one of its houses to a town or castle of the other kingdom.
+- **A hated ruler.** Bad blood between the two ruling houses, the worse the relation the more it weighs.
 - **A grievance.** Incidents between neighbouring kingdoms build up tension between them. See [Events between kingdoms](events-between-kingdoms.md).
-- **Its holy city.** When the holy town of the ruler's faith (see [The faiths of Calradia](faiths.md)) is held by a kingdom whose ruler keeps another faith, the kingdom wants it back more than a town of its faith or of its duchies.
-- **Lands of its faith.** Towns and castles whose people keep the ruler's faith, held by a kingdom whose ruler keeps another, are land the kingdom covets: their people look to it.
-- **Its duchies and counties.** In a kingdom of [dukes and counts](titles.md), a town of one of its duchies, or a castle of one of its counties, that it held and lost to another kingdom counts as land to take back: a town of a duchy more than a castle of a county. The claim lasts as long as the house that lost it keeps its [right](fief-rights.md) and stays in the kingdom: it fades when the right passes on weak and is forgotten, or when that house leaves the kingdom, even only to ride out in a [feud](factions.md#when-a-reckoning-takes-up-arms-feuds-between-houses).
-- **Rulers of different faiths** are a little readier for war with each other; rulers of the same faith a little slower to it.
-- **One Empire.** Between two realms of the Empire, each emperor claims the whole of it, and that claim is a cause of its own (see [The Empire's own ways](empire.md)): *"there is one Empire, and Lucon is not its emperor"*.
+- **One Empire.** Between two realms of the Empire, each emperor claims the whole of it (see [The Empire's own ways](empire.md)): *"there is one Empire, and Lucon is not its emperor"*.
+- **An ally already at war** with the target.
+- **The Nords look south.** The Nords always have a weak cause against Vlandia, Sturgia and the Khuzaits while they share a border with them, as the northmen of the age pushed south.
 
-For all of these, the two churches count as one faith, and so do the two northern faiths. A town or castle counts only for its strongest reason, and its lords name it for that: a holy city that is also lost land of the attacker's culture counts, and is named, as the holy city, not as both. The holy city, the lands of the faith, the towns of the duchies and the castles of the counties count in full only when the attacker is at least as strong, as lost land does; the rulers' faiths count whatever the odds. Among them the holy city weighs most, then a town of a duchy, then a castle of a county or a town of the faith, and the rulers' faiths least. Lost land of the attacker's culture still counts as above, and at "the right moment" it can weigh even more than the holy city.
+How the causes add up:
 
-A war with none of these behind it needs clearly better odds. Causes that are strong enough remove that handicap completely; weaker ones remove part of it.
+- **A place counts once,** for its strongest cause, and its lords name it for that: a holy city that is also a town of the attacker's people counts, and is named, as the holy city. The two churches count as one faith, and so do the two northern faiths.
+- **Several places of one kind** weigh more than one, but not as much as each alone: two towns of its people weigh half as much again as one, and no number of them weighs more than twice one.
+- **The longer the peace, the more the causes weigh.** After 30 days without a war against another kingdom, a kingdom's causes begin to count for more each day: twice as much by 52 days of peace, three times by 75 and for as long as the peace lasts. It gives no cause of its own: a neighbour it has no quarrel with stays safe however long the peace. The lords say so: *"And after so long a peace, our lords are eager for it."*
+- **The right moment.** A kingdom at peace sees its chance when a stronger neighbour holds towns it has a medium cause for and has just gone to war with someone else: those towns then weigh three times as much. Castles and lesser rights weigh as ever.
+- **Strength.** Being stronger adds a little, the more the stronger, up to as much as a weak cause at twice the other side's strength. Being weaker holds a war back, the more the weaker it is: against a side twice as strong, the risk outweighs a medium cause and nearly a strong one. A calculating ruler fears the odds a little more, a valorous one a little less. The other side's allies and the other kingdoms already at war with the attacker count against it.
+- **No war without a cause.** A war with no cause at all is held back further still; a weak cause lifts that weight.
 
-## Dukes and counts in the vote { #dukes-and-counts-in-the-vote }
+And what holds a war back:
 
-When a kingdom of dukes and counts votes on a war, a duke or count whose lands border the enemy, or who has lost one of them to it, is more eager for it; a duke more than a count. One whose lands lie far from the enemy is a little less keen. The same goes for you: your own vote is yours, but the AI lords of your kingdom weigh their lands when you propose a war.
+- **Wars already fought.** Each war a kingdom is already fighting against another realm (its own civil war counts, a feud between its houses does not) weighs as much as a medium cause against a new one, and against answering an ally's call into one.
+- **Friendship.** A ruler on good terms with another is much less likely to attack them; friendship weighs more than hatred.
+- **A trade agreement** with the target, **war weariness** (see [below](#wars-that-stop-and-start-sensibly)), **feuds** among its own houses, a **tribute** it is paid by the target (see [Truce and tribute](#truce-and-tribute)) and a **weak crown** (see [The crown and its claim](succession.md)).
+
+Each house in the council votes by all its causes for that war. A house that holds a right of its own to a town or castle of the enemy is keener still: its own right weighs as a weak cause more, in its vote only.
+
+### Claims at the start of a campaign { #claims-at-the-start-of-a-campaign }
+
+In a new campaign some neighbours begin with old quarrels: a house of each of these kingdoms holds a firm, ancestral claim to the town or castle of the other on their border nearest to it:
+
+- Vlandia and the Western Empire, each on the other.
+- The Aserai on the Southern Empire, and on the Khuzaits.
+- The Khuzaits on the Northern Empire, the Southern Empire and the Nords (when the Nords are in the game).
+- Battania on the Western Empire.
+- Vlandia on Battania.
+
+With no place on their border, there is no claim. A campaign already under way when you install this version gets none.
+
+### The realm's capital { #the-realms-capital }
+
+Every realm has a capital: a town of its ruling house, its most prosperous, chosen when the house comes to the throne or loses its capital. An AI ruler never moves it otherwise. As ruler you can move yours from **Clan > Fiefs**: pick one of your towns and **Make it the capital**, once every 48 days.
+
+A capital taken by another realm is a strong cause to win it back, while the house that lost it rules a realm and keeps a firm right to the town. Of the capitals a house has lost, only the first that another realm still holds counts. The lords say so: *"they hold Pravend, the old seat of our crown"*.
 
 ## What a war is for { #what-a-war-is-for }
 
@@ -45,15 +83,15 @@ The defender's goal is always to hold: **Hold {place}**, or **Hold the line** wh
 
 - **Always a border place.** A goal of land is always a town or castle on the border between the two realms, never one deep in the enemy's lands.
 - **How the AI picks.** The lord who proposes the war picks the goal that weighs most for his house. A border place his realm has a claim to (lost land, its people, its faith, its holy city) comes first; with none, between two realms of the Empire the purple, else the richest place on the border; with no border at all, the strongest of its own causes, as its culture leans. Tribute and plunder are picked only when no real cause weighs enough. Each culture leans towards some goals more than others, as the peoples it is drawn from made war around the year the game begins: the Empire to reclaim, the purple and its own people; Vlandia to reclaim, its own people and tribute; Sturgia and the Nords to plunder, tribute and reclaim; the Khuzaits to plunder, tribute and humbling; the Aserai to tribute, the holy city and their own people; Battania to reclaim, plunder and tribute. These are leanings only: any goal can be picked.
-- **You pick yours.** When you propose a war from the kingdom screen, a window asks *"What is this war for?"* and lists every goal you could name, each with what your lords would say for it. Every house votes by how much that goal matters to it; its other reasons for the war count for half. Name a goal your lords care little for and fewer will stand with you.
+- **You pick yours.** When you propose a war from the kingdom screen, a window asks *"What is this war for?"* and lists every goal you could name, each with what your lords would say for it. Every house votes by all its reasons for the war, whatever goal you name: the goal is what the war is fought for, not what carries the vote.
 - **Where you see it.** In your journal (*"The war with the Vlandians: Reclaim Sargot"*), with the place marked on your map; on the war's score in the Diplomacy tab, as its **Objective** line; on the banners at the top right of the map (see [Wars at a glance](#wars-at-a-glance)); in the news (*"The Vlandians march on the Battanians to reclaim Sargot."*); and in the window when war is declared on your kingdom.
 
 ### How the goal weighs on the war
 
 - **The Objective line.** When the goal names a place, the war score gets an **Objective** line: each day the attacker holds the place it gains 5 points, each day the defender keeps it 2, up to 375 either way. While a third realm holds it, the line stands still.
-- **Armies go for it.** The attacker's lords lean towards besieging the goal's place, the defender's towards relieving it. In a war for plunder, the attacker's lords lean towards raiding the defender's villages.
+- **Armies go for it.** The attacker's lords weigh a siege of the goal's place twice as much as any other, and while the defender still holds it, their sieges of its other places weigh less; the defender's lords lean towards relieving it. While the defender besieges a place of the attacker's, defending it comes first: neither weight counts then. In a war for plunder, the attacker's lords lean towards raiding the defender's villages. A siege deep in the enemy's land weighs far less than one on the border (see [Sieges along the border](command-your-armies.md#sieges-along-the-border)).
 - **Peace comes sooner once it is settled.** An attacker that has met its goal wants peace more: it has what it came for. When the place falls into a third realm's hands, neither side can win it any more, and both want peace sooner.
-- **The side ahead holds out for it.** Before the war has dragged on (60 days), an attacker that is ahead but has not met its goal is slow to take a plain peace, unless it is fighting another realm too. Terms that give it its goal are another matter.
+- **The side ahead holds out for it.** Before the war has dragged on (48 days), an attacker that is ahead but has not met its goal is slow to take a plain peace, unless it is fighting another realm too. Terms that give it its goal are another matter.
 - **At the table.** The goal's place costs the defender half as much to give up as another town or castle, and can be asked once one side is clearly ahead, not only crushed (see [What the AI gives and asks](#what-the-ai-gives-and-asks)).
 - **The end.** When the peace is made, each realm's lords judge their ruler by it, yours too if you rule: goal met, the attacker's ruler gains 3 relation with the head of every house of the realm; goal failed, they lose 3. The defender's ruler gains 2 with the head of each of their houses if the attacker failed, and loses 2 if it succeeded.
 
@@ -61,19 +99,17 @@ The defender's goal is always to hold: **Hold {place}**, or **Hold the line** wh
 
 - **Strength is measured fairly.** Much of each kingdom's strength is counted from its size (its towns, castles and clans), not only from the men it has right now. A kingdom that has just lost an army is no longer everyone's prey.
 - **Allies deter.** Part of the strength of the target's allies counts on the target's side.
-- **Spoils are shared.** A target that others are already fighting promises less, and less again with each kingdom already at war with it: with three foes already on it, little is left to win. A cause of its own (lost land, its faith, its titles, a bad relation) still counts in full.
-- **A kingdom is a little less afraid of a stronger one.**
-- **Rich kingdoms are easier to attack.** In the base game, how much a lord must stand to win before he puts a war to his council rises with the wealth of the kingdom he would fight, so the richest kingdoms were seldom attacked and the poorest were the easy prey. That bar is now drawn toward that of a kingdom of middling wealth: it still rises with wealth, but far less steeply.
-- **"We are stronger" is not reason enough.** When a kingdom at peace weighs a new war, what it simply stands to win ("Right now we are stronger than them", "their lands are rich") counts for less than in the base game; a real cause weighs as before, and so does the fear of losing. Wars already under way, and the making of peace, are weighed as before: kingdoms only start fewer wars of plain greed, and rest longer between them.
-- **No third front lightly.** A kingdom already at war with two realms (the hosts of its own feuds not counted) is very slow to declare a third war. What it simply stands to win, "we are the stronger side" above all, barely counts then, and the war must clear a much higher bar, higher still for a fourth. Only a strong cause carries it: land it lost, its holy city, its titles, a ruler it hates. This weighs only on a war it would declare itself, never on answering an ally's call, and your own realm's lords weigh it the same way. The kingdom screen says so when it holds your council back: *"we are already at war on two fronts, and will not open a third"*. Switch: `WarFrontsRestraintEnabled`.
+- **One war at a time.** Each war a kingdom already fights holds it back from declaring another (see [above](#why-a-kingdom-goes-to-war)), and from answering an ally's call into one.
+- **Spoils are shared.** Against a kingdom already at war with two other realms or more (its civil wars, and the houses that broke from it, not counted), everything that draws an attacker to the war counts for only a third, as whatever it took would be shared out; a house's own right to a fief there still counts in full in its vote. Not against a dominant kingdom, nor where the attacker has a strong or medium cause of land against it (its holy city, its lost capital, a town it holds a firm right to, a town of its people, of a lost duchy or of its faith). Your lords say so on the kingdom screen: *"they are already at war with others, and whatever we took from them would be shared out"*.
+- **An ally's help comes dear.** An ally called into a war asks a high price, as if the war had to be worth a good deal more to it than one it would declare itself, and it weighs the war as a new one of its own: the wars it already fights and the spoils shared count against it. Calls are rarer, and an ally that comes means it.
 
 ## A kingdom that grows too much
 
 Every kingdom has an even share of the towns and castles on the map. Kingdoms that have been destroyed still count, so the share does not grow as kingdoms fall.
 
 - **Resentment.** A kingdom that holds clearly more than its share is resented: other kingdoms weigh a war against it as if they liked its ruler less, the more so the larger it grows. The real relation is not changed, and this goes away when the kingdom shrinks.
-- **Fear.** A little larger still, it is feared: its neighbours expect more from a war against it, the war gets an extra push of its own, and its land counts at full value (the base game counts the land of a very large kingdom at less than its worth).
-- **Coalition.** Weaker kingdoms do not open a war against it alone, but once someone is fighting it, others count part of that strength as their own and join in. Joining others against it costs little or nothing in shared spoils, the less the more dominant it is.
+- **Fear.** A little larger still, it is feared: for its neighbours the fear is a cause for war of its own, as heavy as a medium cause once it is far too large.
+- **Coalition.** Weaker kingdoms do not open a war against it alone, but once someone is fighting it, others count part of that strength as their own and join in. The spoils shared do not hold them back against it.
 - **The right moment lasts longer** against it, and an attacker needs less of its strength alone, because the kingdoms already fighting it count too.
 - **Fear weighs strength too.** A kingdom stronger than a dominant one fears it, and resents its growth, only as much as their strengths say: a large realm with a weak army is little threat to a mightier one, and its many fiefs give the stronger side little reason to attack it. A kingdom weaker than the dominant one fears it as before. Switch: `DominanceFearWeighsStrength`.
 - **Good relations calm the fear.** The better the two ruling clans get on, the less the fear, though it never goes away entirely.
@@ -86,7 +122,7 @@ Your own kingdom counts like any other.
 ## Wars that stop and start sensibly { #wars-that-stop-and-start-sensibly }
 
 - **Weariness.** The men a kingdom has lost in the field in its current wars, and each peace it has signed lately (that fades with time), make it expect less from a new war. Only the men of lords' hosts count: villagers, caravans, militia and garrisons killed in a fight do not make a realm weary. The losses are weighed against all the men the realm can still put in the field (its hosts, its garrisons and the volunteers waiting in its towns and villages), so a realm that lost an army but keeps its lands is far from spent. The same losses make it want peace in the war it is fighting, whether it is winning or losing, but not at once: they weigh nothing towards a peace while the war is young, more each day once peace can be talked of, and fully once the war has dragged on.
-- **Restlessness.** A kingdom with no war against another kingdom for a long while starts to expect more from a war, more with every further day of peace. This is a last resort against endless peace; most wars should come from real causes.
+- **Restlessness.** A kingdom with no war against another kingdom for a long while weighs its causes for war more, more with every further day of peace (see [above](#why-a-kingdom-goes-to-war)). It never invents a cause: a neighbour it has no quarrel with stays safe.
 - **The ruler looks for a war.** In the base game, a lord who wants to put a war to his council picks a kingdom at random, often one on the far side of the map, so a kingdom could sit at peace for months beside a neighbour its ruler longed to fight. Now, once an AI kingdom has had a long, complete peace (no war with another kingdom, and no war within: no civil war, no feud fought in arms), its ruler weighs every day each kingdom it could fight: one with a common border, no truce, nothing in the rules that forbids it. He takes the one he would most gladly fight and, if that war is worth what any war needs and his council leans towards it, puts it to the council himself, paying the same influence as anyone. A ruler whose council would vote him down keeps his influence and waits. The council votes as always, and the reason given is the real one. If no war is worth it, nothing happens: peace goes on. A kingdom you rule is never pushed: you decide. If you serve an AI ruler, his proposal comes before the council, and to you, like any other. The other lords' own proposals go on as in the base game.
 - **Feuds hold wars back.** A kingdom whose houses are fighting a [feud](factions.md#when-a-reckoning-takes-up-arms-feuds-between-houses), or have one waiting to resume, is slower to start a new war abroad: the larger the share of its strength caught up in feuds, the more it holds back, and more still while a feud is being fought in arms. This binds your council's vote as much as the AI's. While such a feud lasts, the restlessness of a long peace does not count and the ruler looks for no war; the days of peace still count, so once the last feud is over both come back as strong as those days make them.
 - **A feud's hosts are the realm's border.** The towns and castles held by the hosts of a [feud](factions.md#when-a-reckoning-takes-up-arms-feuds-between-houses) between a kingdom's houses count as that kingdom's border when it would otherwise have none with its foe: for its wars, so the game does not force a peace for lack of a border, and for who counts as its neighbour.
@@ -108,7 +144,7 @@ What counts is how far apart the two sides are: a close war, one side somewhat a
 
 In the base game the kingdom that wants out just leaves, usually paying tribute. Now a peace between realms follows the course of the war, the same course as a war within a realm, and nobody is ever made to take one: your kingdom too answers every peace offered to it.
 
-- **The first weeks.** Peace can always be offered, but blood runs hot: for its first 30 days a war weighs heavily against its peace, on both sides, so that it takes very rich terms, or one side crushed, to end it so soon. The weight fades day by day, slowly at first, and sooner the further one side pulls ahead. A refusal says so: *"The war with the Vlandians has barely begun, and blood runs too hot: they will not end it so soon on such terms."*
+- **The first weeks.** Peace can always be offered, but blood runs hot: for its first 24 days a war weighs heavily against its peace, on both sides, so that it takes very rich terms, or one side crushed, to end it so soon. The weight fades day by day, slowly at first, and sooner the further one side pulls ahead. A refusal says so: *"The war with the Vlandians has barely begun, and blood runs too hot: they will not end it so soon on such terms."*
 - **Peace can be talked of.** Either side may offer it, and the other must want it, not merely lose nothing by it. Until the war has dragged on, no peace is made for nothing: the side behind must pay the side ahead a tribute for it. *"So soon, and for nothing? My lords have bled for this war."*
 - **The war drags on.** The lords on both sides grow weary of it, and a peace is more welcome than it was, above all to the side that is behind. A white peace, with nothing given either way, is possible again: it is for a long war that has stalled.
 - **Both sides are sick of it.** Their lords want it ended more than they want to win it.
@@ -120,7 +156,7 @@ A house that [breaks with its realm](realm-houses.md#a-house-that-breaks-with-it
 ## Truce and tribute { #truce-and-tribute }
 
 - **Truce.** For a good while after a peace, neither kingdom's council can declare war on the other (in the base game the truce is shorter, and binds only the AI).
-- **Tribute.** A tribute does not forbid a war, but it weighs against one: a kingdom that is paid tribute by another thinks twice before attacking it, because the war would end the silver still owed, and breaking a peace whose price is still being paid looks bad. The weight fades as the tribute runs out. A strong cause, such as a hated ruler or lost land, can still outweigh it.
+- **Tribute.** A tribute does not forbid a war, but it weighs against one: a kingdom that is paid tribute by another thinks twice before attacking it, because the war would end the silver still owed, and breaking a peace whose price is still being paid looks bad. The weight fades as the tribute runs out. A strong enough cause can still outweigh it.
 
 On the kingdom screen, a war you cannot propose shows the reason, for example *"A truce holds with Vlandia: the peace is barely sealed, and to break it now would shame the realm."*. When the tribute weighs, your lords say so among their reasons against a war: *"they still pay us tribute, and one does not take a man's silver and his throat in the same season"*.
 
@@ -162,6 +198,7 @@ At your table the AI ruler will not give more than that: what lies beyond is gre
 A war is fought for its [goal](#what-a-war-is-for), and what else is won along the way is owed back. The towns and castles one side took from the other by siege in this war, other than the goal's place, are listed on the screen under **Taken in this war**, each as **Give back {place}**, already ticked: with the peace, it goes back to the realm it was taken from. Untick it and the holder keeps it, but the other side will want more for the peace. Only the ruler can keep such a place: a lord who puts terms before his council gives it back.
 
 - **Kept without asking:** a place of the holder's culture or faith that is not also the other side's (they freed their own), the goal's place once the attacker holds it, and anything taken between two realms of the Empire, whose wars are a quarrel over one throne.
+- **How many it may keep.** A side keeps only as many of these places as its lead on the war score allows: none when it is behind, even or only somewhat ahead, one when it is clearly ahead, two when it has crushed the other; the rest go back. It keeps those it values most, and the rows beyond that are greyed at the table. The goal's place it keeps whatever the lead. You and the AI alike.
 - **How dearly a realm keeps it.** The further ahead the holder is, the more it wants to keep what it took, and the less the beaten side asks for it back. Some peoples hand back what they took more readily than others: the Khuzaits most of all, then the Sturgians and the Nords, then the Battanians; the Empire, Vlandia and the Aserai least readily. An honourable ruler gives back more readily, a valorous one less.
 - **To whom.** It goes back to the house that held it when the war began, if that house is still in the realm; else to the house of that realm with the firmest [right](fief-rights.md) to it; else to the realm's share-out.
 - **Under siege.** A place owed back that is under siege when the peace is signed goes back once the siege is lifted, unless it falls first. You are told when a place goes back, and when it will not.
@@ -231,28 +268,28 @@ In the [settings file](../settings.md), set any of these to `false`:
 
 - `WarScoringEnabled`: all the new reasons for war (everything below that changes how kingdoms weigh a war needs it).
 - `WarStrengthEnabled`: strength measured by size, allies deterring, less fear of the stronger.
-- `WarSharedSpoilsEnabled`: a target already at war promises less.
-- `WarRulerRelationEnabled`: the rulers' relation weighing far more (`WarRelationIgnoresStrength` and `WarGoodRelationCounts` fine-tune it).
-- `WarReconquestEnabled`: lost land weighing far more (also turns off the right moment).
-- `WarOpportunityEnabled`: the right moment to take land back (`WarOpportunityStrengthCountsTargetEnemies` lets kingdoms already fighting a dominant target count toward it).
+- `WarSpoilsSharedEnabled`: a target already at war with two realms or more promises less; `WarAlreadyAtWarEnabled`: each war already fought holding back a new one.
+- `WarRulerRelationEnabled`: bad blood between the rulers as a cause, friendship holding a war back (`WarRelationIgnoresStrength` and `WarGoodRelationCounts` fine-tune it).
+- `WarReconquestEnabled`: towns of the attacker's people as a cause.
+- `WarClaimsEnabled`: the houses' rights to the other kingdom's towns and castles as a cause.
+- `RealmCapitalEnabled`: the realm's capital, and a lost capital as a cause; `WarStartClaimsEnabled`: the claims at the start of a new campaign.
+- `WarNordSouthEnabled`: the Nords' cause against the south.
+- `WarOpportunityEnabled`: the right moment (`WarOpportunityStrengthCountsTargetEnemies` lets kingdoms already fighting a dominant target count toward it).
 - `WarNoCausePenaltyEnabled`: wars without a cause needing better odds.
-- `DominanceEnabled`: everything about a kingdom grown too large (`DominanceLiftsSharedSpoils`, `DominanceRemovesSizeDiscount` and `DominanceCountsDestroyedKingdoms` fine-tune it; switch the last one off in a campaign that starts with kingdoms removed).
+- `DominanceEnabled`: everything about a kingdom grown too large (switch `DominanceCountsDestroyedKingdoms` off in a campaign that starts with kingdoms removed).
 - `ExpansionResentmentEnabled`: resentment of a growing kingdom.
 - `DominanceFearWeighsStrength`: a stronger kingdom fearing a dominant one only as much as their strengths say.
-- `WarFrontsRestraintEnabled`: the resistance to a third front.
 - `WarHolyCityEnabled`: kingdoms want back the holy city of their faith.
 - `WarFaithLandEnabled`: lands of the ruler's faith under a ruler of another faith are coveted.
-- `WarRulersFaithEnabled`: rulers' faiths push toward war or peace.
 - `WarTitlesEnabled`: towns of duchies and castles of counties lost to another kingdom count as land to take back.
-- `WarTitleVotesEnabled`: dukes and counts of the border vote for a war more, those far away a little less.
 - `WarWearinessEnabled`: war weariness and the wish for peace after losses; `PeaceWearinessRampEnabled`: losses weighing towards a peace only as the war goes on.
-- `WarAmbitionEnabled`: restlessness after a long peace.
+- `WarAmbitionEnabled`: causes weighing more after a long peace.
 - `WarAfterLongPeaceEnabled`: the ruler looking for a war after a long peace.
 - `WarPrisonersLineEnabled`: the Prisoners line of the war score.
 - `PeaceNeedsOtherSideConsent`: peace between kingdoms following the course of the war, with the other side's consent.
 - `NoWhitePeaceBeforeWearyEnabled`: no peace for nothing in a young war.
 - `PeaceYoungWarEnabled`: a young war no longer weighs against its peace (numbers: `PeaceYoungWarWill`, and `PeaceBreakAwayYoungWarFactor` for a house that leaves its realm in arms).
-- `WarGoalsEnabled`: wars between realms have no goal; `WarGoalReturnsEnabled`: what was taken outside a war's goal is not given back at the peace.
+- `WarGoalsEnabled`: wars between realms have no goal; `WarGoalReturnsEnabled`: what was taken outside a war's goal is not given back at the peace; `WarGoalKeepCapEnabled`: no limit on how many of those places a side keeps.
 - `TruceEnabled`: the longer truce.
 - `WarTributeWeightEnabled`: a tribute weighing against a war on the realm that pays it.
 - `WarDuringFeudPenaltyEnabled`: feuds holding a kingdom back from new wars; `WarWaitsForFeudsEnabled`: restlessness and the ruler's search for a war waiting while a feud lasts.
@@ -260,7 +297,6 @@ In the [settings file](../settings.md), set any of these to `false`:
 - `CallerStaysWhileAlliesAreBound`: a caller cannot leave while its ally is bound.
 - `CallerPeaceCoversCalledAllies`: called allies make peace with the caller.
 - `NoCallWhileLosingEnabled`: no ally called into a war the caller is clearly losing.
-- `WarBarSmoothingEnabled`: the bar for a war against a rich kingdom rising less with its wealth.
 - `HeirRelationEnabled`: heirs inheriting a random share of relations.
 - `NegotiatedPeaceEnabled`: the Terms of Peace screen; `NegotiatedPeaceAiEnabled`: AI kingdoms offering and demanding fuller terms; `NegotiatedAiCedePinnedEnabled`: a kingdom held between two fronts giving land a little sooner.
 - `WarSupportExplained`: the reasons for a war or a peace on the kingdom screen.

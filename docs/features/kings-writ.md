@@ -22,9 +22,7 @@ With the writ come **15 manhunters** from the sheriff's yard (once a campaign). 
 
 ### Warden of the King's Peace
 
-The writ carries a seat at court. Every kingdom has a fifth office in its [court](royal-court.md), **Warden of the King's Peace**, the keeper of the roads. When no hunter holds it, the ruler gives it to a noble like the other offices (skill: Scouting and Leadership). It adds a little security every day to every town and castle of the realm, according to the holder's skill.
-
-When you get the writ, the seat is yours, and it shows in the Crown tab. A noble who held it before gives it up *"and not gladly"*: they think worse of you (**−8**). When the writ ends, the seat falls vacant and the ruler fills it within a few days.
+Every kingdom has an office of its [court](royal-court.md), **Warden of the King's Peace**, the keeper of the roads, given to a lord of the realm like the other offices (skill: Scouting and Leadership). The writ carries no seat at court: the Warden is a lord of the realm, whose house fields the [Warden's Riders](royal-court.md#the-wardens-riders) against the realm's outlaws, and you can ask the Warden for a writ as you ask the ruler.
 
 ## Paid only in the king's lands
 
@@ -57,7 +55,7 @@ Then, in your own words:
 - *"Has the crown any work for a hunter?"*: the next contract comes sooner, or he tells you why not (nothing near you, a wanted chief to bring in first, or your last contract was only just paid).
 - *"I need men who know the work. Who is waiting in your yard?"*: hire manhunters (see [The manhunters](#the-manhunters)).
 - *"Show me what the crown's armoury has on its racks."* and, in one town, the master-at-arms (see [The sheriffs' master-at-arms](#the-sheriffs-master-at-arms)).
-- For a contract: take a prisoner in charge, or lead a raid; after a sentence, walk a chief to the gallows; with captains, *"I need riders sent to my captains of the hunt."*
+- For a contract: take a prisoner in charge, or lead a raid; after a sentence, walk a chief to the gallows
 
 The more you are paid at a sheriff's table, and the more chiefs and contracts you bring home to his town, the more he trusts you (up to a point), and the more men he lets you take from his yard.
 
@@ -213,8 +211,8 @@ Dens, bands, chiefs and contracts earn the writ's trust (the bar in your journal
 |---|---|---|
 | **King's Hunter** | normal | the writ |
 | **Hunter of the March** (25) | +15% | more manhunters in the sheriffs' yards |
-| **High Justice of the Roads** (70) | +30% | the right of the rope, **one captain** of the King's Hunt, more manhunters |
-| **Master of the King's Hunt** | as High Justice | a castle and an oath (below), up to **three captains**, and nobody counts your men |
+| **High Justice of the Roads** (70) | +30% | the right of the rope, more manhunters |
+| **Master of the King's Hunt** | as High Justice | a castle and an oath (below), and nobody counts your men |
 
 ## The Outlaw King
 
@@ -222,7 +220,7 @@ After **4 wanted chiefs** taken or killed in the same realm, its outlaws crown a
 
 ## Nobles freed from the outlaws
 
-Outlaws sometimes carry lords as captives. When you or your captains beat such a band, the lord goes free: *"Tell the king's hunter that my house does not forget."* Freed by your captains, they and their house think better of you (**+8**, unless their realm is at war with you; freed in your own fight, the game gives its own). And they [remember it for ever](memories.md): *"There is the hunter who freed me from the outlaws. You are always welcome at my fire."* Even an enemy lord says so: *"We are not friends, you and I, not now. But I have not forgotten who cut my ropes."*
+Outlaws sometimes carry lords as captives. When you beat such a band, the lord goes free: *"Tell the king's hunter that my house does not forget."*, and the game gives its own thanks. And they [remember it for ever](memories.md): *"There is the hunter who freed me from the outlaws. You are always welcome at my fire."* Even an enemy lord says so: *"We are not friends, you and I, not now. But I have not forgotten who cut my ropes."*
 
 ## Master of the King's Hunt
 
@@ -256,16 +254,6 @@ Every month or so, the outlaws of the realm gather a great host under a warlord 
 
 Inside the castle, choose **"Man the walls against the outlaws' host"** and wait for them. When the horns sound, **"To the yard!"**: they break in through the gate in waves, the warlord with the last, and you hold the courtyard with your company and half the garrison. Win and the crown pays well, the ruler is pleased and the warlord is yours, alive or dead. Lose and the castle bleeds, but it is never taken. If you are not there when they come, the garrison fights alone and the villages suffer; if you are a captive or riding in another lord's army, the host loses its nerve and scatters.
 
-## Captains of the King's Hunt
-
-From **High Justice of the Roads** you may name **one captain**, and as Master **up to three**. You are told when the right comes. A captain is a companion or kin who already leads a party of your clan (made in the clan screen, as usual), with at least half manhunters in it; your clan must be large enough to field another party. Talk to them: *"I would have you ride as one of my captains of the King's Hunt."* Release one with *"I release you from your captaincy."*
-
-- Each keeps the march around the nearest town of the realm, falls on the outlaw bands there that they can beat, and now and then clears a den of that march. Each has a journal entry, **"Captain of the King's Hunt: {name}"**, following their party.
-- The crown owes you about **half** of what it would pay you for their work, less if their company is not all sworn men. A wanted chief they take goes to the nearest dungeon, for his full price (half, with his ring).
-- When their company is worn down, they rest a few days in a town, heal and refill with manhunters, paid from your purse (you are told how much). They take no other recruits: no village or town volunteers, none of their prisoners, and captives they free go home.
-- A captain rides at the crown's den only with a company at least as strong as the outlaws in it. If the den holds against them, they keep the march for a few days to mend and then try again on their own.
-- At the sheriff, *"I need riders sent to my captains of the hunt."*: hunt a wanted chief, see to the crown's contract, or go back to the march.
-
 ## When the writ ends
 
 | How | What follows |
@@ -273,7 +261,7 @@ From **High Justice of the Roads** you may name **one captain**, and as Master *
 | You give it back: *"I have come to give you back your writ. I will hunt no more in your name."* | Closed with thanks. |
 | You become a vassal or mercenary of any realm, a squire, or the ruler of a realm of your own | Closed with thanks, in the ruler's voice. |
 | The realm is destroyed | Closed. |
-| You leave the realm as Master of the King's Hunt | Closed; your captains ride home. |
+| You leave the realm as Master of the King's Hunt | Closed. |
 | You go to war with that realm | **Lost.** |
 | A bribe is found out | **Lost.** |
 
@@ -302,4 +290,3 @@ In the settings file, set the switch to `false`. See [Settings](../settings.md).
 - `WritGearGiftsEnabled`: no kits from the master-at-arms. `WritArmouryEnabled`: no crown's armoury (`WritArmouryWeapons`: armour only).
 - `WritOutlawKingEnabled`: no Outlaw King.
 - `WritVassalOfferEnabled`: no summons and no Master of the King's Hunt.
-- `WritCaptainsEnabled`: no captains.

@@ -122,6 +122,10 @@ An aim that waits for the realm's defence is not passed on, and the lords do not
 
 Ask your ruler *"Who leads the realm's armies, and to what end?"* and they remind you of the aim they gave you: *"You do, Marshal. Have you forgotten? And I still want {PLACE} taken; the lords look to you for it."*
 
+## What the Marshal gains { #what-the-marshal-gains }
+
+Besides the advantages every office brings its holder's house (see [The royal court](royal-court.md#what-an-office-gives-its-holder)), the Marshal leads **20 more men** in his own party, and calls each lord to his army for **30% less influence**.
+
 ## The Marshal's record { #the-marshals-record }
 
 Every realm remembers what its Marshal does at the head of its armies. Only the realm's Marshal has a record, never a Marshal of a Front, and only for what they lead themselves, their own company or an army of theirs.
@@ -162,7 +166,7 @@ Each aim is in your journal, with the days left (a broken siege has no time but 
 
 You do not have to chase lords across the map. Riders go **much faster than a lord's party** and find the lord wherever the road has taken them. The answer is the one you would hear face to face, and you hear it when the rider arrives. If the lord has died, been captured or left the realm, the rider comes back and tells you.
 
-- **From the Crown tab**: press **Send the realm's word** on the Marshal's page. In a town or castle of your realm, its riders set out from there (not while it is under siege); anywhere else, one of your house riding with you picks a rider from among your men, and the road begins where you stand. Not at sea, and not from inside a besieged place.
+- **From the Crown tab**: on the Marshal's page, the ruler presses **Orders to the Marshal**, and the Marshal **Orders to the armies** (each greyed, with why, for anyone else). In a town or castle of your realm, its riders set out from there (not while it is under siege); anywhere else, one of your house riding with you picks a rider from among your men, and the road begins where you stand. Not at sea, and not from inside a besieged place.
 - **In talk**: say to a companion or family member riding with you *"Find me a rider. The realm's word must reach our lords."*
 
 The window **The realm's riders** offers, as ruler: *"Offer a lord the office of Marshal"* and *"Send orders to your Marshal"*. As Marshal: *"Carry the king's order for {PLACE} to the lords"* (pick as many lords as you like, nearest to the place first) and *"Send your orders to one of the realm's armies"*.
@@ -201,8 +205,13 @@ This part changes how every AI lord and army wages war. It plays by the same rul
 - **They take refuge.** A lord fleeing a stronger host (they stand their ground against one about as strong as they are, a brave lord a little sooner, a cautious one a little later) rides into the nearest fortress of a friendly realm they can reach first, instead of running across the map. They stay inside while the host is in sight, and lay no siege it could reach until it is far, weaker or gone. Not your clan, and not lords riding in an army.
 - **They hunt armies they can catch.** An AI army may ride at an enemy army it sees, when it is at least as strong but not so much stronger that the enemy would only run, and only if it can catch it before long. Your army is fair game if you lead one, and so are armies still gathering and armies besieging a third realm.
 - **A relief waits out of reach.** Lords riding to relieve a place gather a few hours' march from the besiegers' camp until they are strong enough, instead of right beside it. If the place is yours, or you are inside it, word reaches you that the relief waits and why.
+- **An army waits for its siege.** An army whose best siege it set aside for the enemy hosts about the place holds where it is instead of breaking up idle, while that siege stays worth more than anything else it could do. It spends no influence to keep together meanwhile: its cohesion running out, or its food, still ends a wait that lasts too long. You hear when one of your realm's armies holds, or breaks up without doing anything: from its leader if you ride with it, otherwise from the realm's Marshal or its ruler.
 - **They call more lords.** An AI army set on a siege or on relieving one of its places, but too weak for it, calls free lords nearby, a few at a time, paying the influence as you would. If you ride in that army, its leader tells you when they send for more lords, and why. It never calls while its own men are worn down well below full strength (a relief waiting out of reach may be a little more worn).
 - **The army leader tells you why.** Riding in an AI army, you hear from its leader why they lift a siege, break off a battle, ride at an enemy army or let one go. When an enemy army turns toward the army you lead or ride in, your scouts ride in to warn you. A line on screen tells you when a siege is lifted for fear of a relief and your realm is on either side.
+
+### Sieges along the border { #sieges-along-the-border }
+
+AI lords would much rather besiege a town or castle on their realm's border with the enemy than one deep in its land: a siege far from the border weighs less than a third as much. The border is the game's own neighbours of a place, by land, and by sea only for a port. A realm with no border on its foe weighs all its places alike. Never the war's [goal](war-and-peace.md#what-a-war-is-for), a place the realm was ordered to take, the sieges of a feud's hosts, nor your own armies. This works whether **Smarter warlords** is on or off.
 
 ### Is it for you?
 
@@ -249,3 +258,6 @@ Smarter warlords (`PrudenceEnabled`, on by default) and its pieces:
 - `PrudenceHuntBesiegersEnabled`: armies besieging a third realm as prey.
 - `PrudenceReliefWaitEnabled`: the relief waiting out of reach.
 - `PrudenceRallyEnabled`: calling more lords.
+- `PrudenceArmyWaitEnabled`: armies waiting for their siege.
+
+And `SiegeFrontierEnabled`: sieges deep in the enemy's land weighed as any other.

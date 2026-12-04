@@ -71,7 +71,7 @@ Without a realm, hire and release through the talk and the menus as above.
 ## What it costs
 
 - **Earnest**, paid when you sign. It is reckoned man by man, and a veteran counts for more of it than a green hand, as his pay does.
-- **Daily pay**, from the day they join you: for each man, what a soldier of his rank is paid **and somewhat more**, the same rate the taverns' sellswords ask. Under the [recruitment by the land](recruitment.md#wages-and-rising-in-rank), the pay of a soldier rises steeply with his rank, so a company heavy with veterans is dear.
+- **Daily pay**, from the day they join you: for each man, what a soldier of his rank is paid **and somewhat more**, the same rate the taverns' sellswords ask. With the [recruitment by the land](recruitment.md#wages-and-rising-in-rank) turned on, the pay of a soldier rises steeply with his rank, so a company heavy with veterans is dear.
 
 A longer term costs more up front but less per day. The captain's terms tell you the exact figures before you sign.
 

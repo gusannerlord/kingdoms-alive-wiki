@@ -115,20 +115,68 @@ Some things are said face to face. **Seek him out** opens an entry in your journ
 |---|---|---|
 | **Marshal** | Leadership and Tactics (the average) | More militia and security every day in every town and castle of the realm, whoever holds it, and a little more militia in the villages. Also leads the realm's armies and carries the ruler's orders and aims to the lords (see [Command your armies](command-your-armies.md)) |
 | **Steward** | Steward and Trade (the average) | More tax in the towns and castles of the ruler's own clan |
-| **Master of Works** | Engineering | Faster building in the towns and castles of the ruler's own clan |
+| **Spymaster** | Roguery | A chance each week to find out who leads a plot growing in the realm before the court would hear of it, the better the Roguery the likelier; and in the Empire, a strategos's coup is heard of more readily (see [The Spymaster](#the-spymaster)) |
 | **Chancellor** | Charm | More influence every day for the ruler's clan; and a house loses less of its goodwill toward the ruler over the [crown's wrongs](factions.md#lords-remember): a good Chancellor spares a fair part of it, only a truly exceptional one a great deal (a small wrong may then cost no goodwill at all, now and then; the grievance itself is remembered just the same). With the old [discontent of large kingdoms](civil-war.md#discontent-off-by-default) turned on, less of that too |
-| **Warden of the King's Peace** | Scouting and Leadership (the average) | More security every day in every town and castle of the realm, whoever holds it |
+| **Warden of the King's Peace** | Scouting and Leadership (the average) | More security every day in every town and castle of the realm, whoever holds it; and the [Warden's Riders](#the-wardens-riders) |
 
-!!! note "The Warden and the King's Writ"
-    A free man-hunter who carries an AI ruler's [writ](kings-writ.md) holds that realm's Warden seat for as long as the writ lasts, without being of the realm. AI rulers never give the Warden seat to your house any other way.
+The Warden is never of the ruler's own house. The Master of Works is gone: in a campaign begun with an older version, he leaves his seat when it loads, with no ill will on either side, and the ruler names a Spymaster to it.
 
 - **Skill decides how much.** A holder with little skill gives nothing; a master of the craft gives the full effect. In between it grows steadily.
-- **A place at court is an honour.** The clan of each holder gets a little influence every day (once per clan, however many offices it holds). The ruler's own clan does not get this.
+- **A place at court is worth having.** See [What an office gives its holder](#what-an-office-gives-its-holder) below.
 - **The Marshal leads the armies.** Whatever their skill, the Marshal is the one who takes the ruler's war aims and carries them to the lords; as ruler you give your orders through them, and as Marshal you take up your liege's aims for the war. See [Command your armies](command-your-armies.md).
 - **No landed knight sits at court.** A [landed knight](landed-knights.md) serves the lord who granted his land and sits on no council of the crown: he holds none of the five offices, yourself included. One who becomes a landed knight while holding an office leaves it, and the realm is told.
 - One office per person. A holder who is a prisoner, in hiding or away on another task keeps the office, but it gives nothing until they are back. While the realm is at war with another kingdom, an AI ruler names another Marshal at once in place of one held captive or riding in a [feud](factions.md#when-a-reckoning-takes-up-arms-feuds-between-houses)'s host, and you cannot name a lord riding in a host. Someone [sent](#sending-others-on-the-realms-business) on an affair that belongs to their own office keeps working while away.
 - You see the bonus in the game's usual tooltips, for example *"Marshal (Name)"*.
 - An office falls vacant when its holder dies, leaves the realm, becomes ruler, becomes a landed knight, (a companion) leaves the ruler's household, or their house is no longer one of the crown's own vassals (see below). You are told: *"The office of {office} of {realm} is vacant..."*
+
+### What an office gives its holder { #what-an-office-gives-its-holder }
+
+While one of a house holds an office and can serve it, the house gains, AI and player alike (never the ruler's own house):
+
+- **1 influence a day**, once however many offices it holds.
+- **300 denars a day for each office**, paid from the ruler's purse.
+- **The holder's skill rises** a little every day in the office's own skill, however little he has studied it: Leadership for the Marshal, Trade for the Steward, Roguery for the Spymaster, Charm for the Chancellor, Scouting for the Warden.
+- **Something of its own for each office:**
+
+| Office | The holder's house |
+|---|---|
+| **Marshal** | 20 more men in the Marshal's own party, and 30% less influence to call each lord to his army |
+| **Steward** | 5% more tax in the house's towns and castles |
+| **Spymaster** | Noble prisoners held by the house's parties, towns and castles are 30% less likely to escape |
+| **Chancellor** | 25% less influence to back an option of a decision of the realm |
+| **Warden of the King's Peace** | The [Warden's Riders](#the-wardens-riders) |
+
+Each office's page in the Crown tab says what it gives, and so does the hint of each lord you could name.
+
+**Great houses left out.** A great house of a realm (a count or a duke, a house with two towns and castles or more, or one of the strongest of the realm's houses) that holds no office, while a lesser house holds one, thinks a little less of the ruler (3 relation) for as long as that lasts. AI rulers weigh it when they fill their court, and favour a lord of a great house over an equal one of a lesser house.
+
+### Records of service { #records-of-service }
+
+Every realm remembers how each holder serves it, as it does its [Marshal](command-your-armies.md#the-marshals-record), with the same standings (**Glorious**, **Trusted**, **Untested**, **Doubted**, **Disgraced**), each deed fading with time:
+
+- **Warden of the King's Peace:** outlaw bands and dens beaten in the realm's lands (more if by his Riders or his house) and wanted chiefs brought in, against the realm's caravans and villagers taken by outlaws and dens left standing long.
+- **Spymaster:** plots uncovered, against plots that rose unforeseen and houses lost to them.
+- **Chancellor:** feuds talked down, grievances soothed, peaces and alliances made, houses won back, against feuds come to arms, new grievances and houses that break with the realm.
+- **Steward:** towns fed and their prosperity, against towns left starving.
+
+AI rulers weigh it when they review their court: a Disgraced holder is put out, a Glorious one honoured. You live by the same rules, as holder or as ruler.
+
+### The Spymaster { #the-spymaster }
+
+Each week the Spymaster may find out who leads a plot growing in the realm before the court would hear of it, the better his Roguery the likelier; from then on the ruler knows its head and can act on it. An emperor hears of a strategos's coup more readily with a Spymaster. A Spymaster whose house is in the plot never gives it away. AI rulers weigh their regard for a lord much more when they name a Spymaster or a Chancellor, and never name one they are on bad terms with; when you name them, you see their regard for you.
+
+### The Chancellor { #the-chancellor }
+
+- **Soothing a grievance.** At most once every 30 days in each realm, the Chancellor may call on a house with a grievance against the crown, with the crown's gold and the influence of the Chancellor's own house: taken well, the wrong is forgotten; called a bribe, it rankles the more. AI Chancellors do it for the heaviest grievances when the crown can spare the gold; you, as Chancellor or ruler, with **Soothe a grievance...** on the Chancellor's page of the Crown tab.
+- **Going between feuding houses.** Once in each [feud](factions.md#when-a-reckoning-takes-up-arms-feuds-between-houses) still in its rumours or under its ultimatum, the Chancellor may talk both houses into letting the quarrel rest, for some of the crown's influence. You, as Chancellor or as ruler through your Chancellor, from **Realm > Wars within** and in your answer to the ultimatum.
+- **Winning houses back.** When an AI ruler tries to win a house back from a plot, the Chancellor speaks for the crown instead if he would be heard better.
+- **A disloyal Chancellor**, whose house is in a plot or who is on bad terms with the ruler, mends no quarrel and soothes no one for the crown, and the lords take the crown's wrongs the harder.
+
+### The Warden's Riders { #the-wardens-riders }
+
+The house holding the office of Warden of the King's Peace fields one party more than its limit: the **Warden's Riders**, writ-men under a captain of the house, who hunt outlaw bands and dens in the realm's lands on their own and never join an army. Their size is the one the house's rank gives a party of the house led by one who is not its head (the captain takes one place), so a greater house rides with more. The house pays for their men and their wages and is paid nothing for their work. Their losses are made good in any town of the realm they stop at, as many as the house can pay for, without asking; their prisoners go to its dungeon. Beaten in the field, they are raised again some days later.
+
+If your house holds the office, you are asked before they are raised, with what they cost, and you can stand them down or raise them again from the Warden's page of the Crown tab. AI houses and yours by the same rules.
 
 ### Naming your court (as ruler)
 
@@ -143,7 +191,7 @@ You name your court from the Crown tab, from the Realm tab, or in person:
 - **From the Crown tab.** Pick an office and **Appoint...** (or **Replace...**): the game's list of everyone who could take it, each with what the office would give with them; those who cannot or will not serve are greyed, with why. It is done at once; the answer is theirs, as in person.
 - **From the Realm tab.** Pick a house under Fealty and **Name to your court...**: which lord of that house, then which office.
 - **In person.** Say *"I would have you serve at my court."* (for a lord of another house, under *"There is something I'd like to discuss."*, in the group about the court), then pick the office: *"As my {office}."*, or *"As my {office}, in place of {holder}."* Hovering shows what they would give.
-- **By rider, for the Marshal.** With **Send the realm's word** under the Marshal in the Crown tab, a rider can offer the office of Marshal to a lord of another house, wherever they are. See [Riders](command-your-armies.md#riders).
+- **By rider, for the Marshal.** With **Orders to the Marshal** on the Marshal's page in the Crown tab, a rider can offer the office of Marshal to a lord of another house, wherever they are. See [Riders](command-your-armies.md#riders).
 - **Dismiss** a holder from the office's entry in the Crown tab.
 
 A command against one enemy realm (a [Marshal of a Front](command-your-armies.md)) is given the same ways: **Give a command** under Marshals of the Fronts in the Crown tab (a war, then whom), **Give a command...** on a house in the Realm tab (whom, then which war), or in person (*"I would have you lead the realm's lords in one of my wars."*). Only a war with no Marshal of the Front of its own: take a command away first to give it to another.
@@ -157,7 +205,7 @@ Who says no:
 What it costs or gives:
 
 - **A place at court warms a house to its ruler** for as long as it lasts: the head of a house thinks better of the ruler for each office one of his house holds, and the warmth goes when the office does. It never builds up: naming the same house again and again adds nothing.
-- Clan leaders of more renown than the house you chose, who are not your friends, feel passed over and think a little less of you.
+- [Great houses left out](#what-an-office-gives-its-holder) of the council while a lesser house sits on it think a little less of you.
 - **Putting someone of another house out of an office** while they serve, by dismissing or replacing them, leaves their house thinking less of the ruler for a good while, or until one of it is named again; each office lost counts, and it never builds up beyond that. The same for an AI ruler. None if they could not serve at the time. Dismissing your own family or companions costs nothing. The known leader of a plot leaves the court at no cost.
 - **One house with more than one office** is resented: while it holds them, every other house of the realm thinks less of the ruler and of that house (if it is the ruler's own, of the ruler). An AI ruler is loath to give a second office to a house that already holds one.
 - An office given as a term of a house's oath is kept while that oath binds it.
@@ -192,7 +240,7 @@ When a fief of the realm falls to a siege and no army of the realm marched to it
 
 **Offers to you.** If you or a noble of your family is the best choice for an office, the ruler sends a letter, **"An office at court"**, saying what the office would give. **Accept** for the office and the ruler's warmer regard. **Decline** costs some of it, and that ruler will not ask again for a while. Your companions are never offered offices by an AI ruler, and no office is offered to you while you are a landed knight.
 
-**Holding an office for an AI ruler.** Your office works for the whole realm according to your skill, and your clan gets the daily influence of a place at court. As **Marshal** you also take up your ruler's aims for the war (see [Command your armies](command-your-armies.md#your-lieges-aims)), and you can ask your ruler for that office yourself. A ruler never replaces you as Marshal with someone better suited: only if you have been unable to serve (a captive, or away) for about a month, or no longer may hold it (you leave the realm, for instance). The [affairs of your kingdom](realm-affairs.md) that belong to your office come to you as the ruler's charge: the messenger rides from the ruler, and the rewards are bigger. Leaving a charge undone as Marshal or Steward costs relation with the ruler.
+**Holding an office for an AI ruler.** Your office works for the whole realm according to your skill, and your clan gets what [an office gives its holder](#what-an-office-gives-its-holder). As **Marshal** you also take up your ruler's aims for the war (see [Command your armies](command-your-armies.md#your-lieges-aims)), and you can ask your ruler for that office yourself. A ruler never replaces you as Marshal with someone better suited: only if you have been unable to serve (a captive, or away) for about a month, or no longer may hold it (you leave the realm, for instance). The [affairs of your kingdom](realm-affairs.md) that belong to your office come to you as the ruler's charge: the messenger rides from the ruler, and the rewards are bigger. Leaving a charge undone as Marshal or Steward costs relation with the ruler.
 
 ### Laying down an office { #laying-down-an-office }
 
@@ -201,7 +249,6 @@ An office you hold at the court of an AI ruler need not be yours for good. In th
 - The ruler thinks a little less of you and names someone else to the office at once.
 - From then on, that office is offered to no one of your house, at the ruler's monthly look, at the [assembly](assembly.md) or by letter, until you ask for it again.
 - **Asking for it again.** **Ask to serve again** on the office in the Crown tab, or speak to the ruler: *"My liege, I would serve you again as {office}."* The ruler weighs you against whoever holds it now, as at their monthly look: *"Very well. You are my {office} again."*, or a refusal that gives the real reason (the holder serves them better, your house has not sworn to them, they know of your plot, or the holder sits there by the terms of their house's oath). For the Marshal, ask as always: *"My liege, let me lead the realm's armies as your Marshal."*
-- The **Warden of the King's Peace** is not laid down this way: that seat comes with the [King's Writ](kings-writ.md#warden-of-the-kings-peace) and goes back with it, at no cost, when you give the writ back.
 - Only you lay an office down: the lords of the AI keep theirs until the ruler relieves them or they can no longer serve.
 
 ## Sending others on the realm's business
