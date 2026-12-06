@@ -28,6 +28,7 @@ A kingdom goes to war for real causes. Each cause it has against a neighbour wei
 - **One Empire.** Between two realms of the Empire, each emperor claims the whole of it (see [The Empire's own ways](empire.md)): *"there is one Empire, and Lucon is not its emperor"*.
 - **An ally already at war** with the target.
 - **The Nords look south.** The Nords always have a weak cause against Vlandia, Sturgia and the Khuzaits while they share a border with them, as the northmen of the age pushed south.
+- **Restless after a long quiet.** After 70 days with no war against another realm and none within (a feud fought in arms, a civil war), a realm's men want plunder: it has a weak cause against every realm it shares a border with by land that is not in a civil war (*"our men are restless after a long peace, and their villages are close"*). When it is what carries the war, the war is fought to **Plunder their lands**. A realm of the Empire gets no such cause, but its claim to the whole Empire then counts half as much again.
 
 How the causes add up:
 
@@ -51,12 +52,14 @@ Each house in the council votes by all its causes for that war. A house that hol
 In a new campaign some neighbours begin with old quarrels: a house of each of these kingdoms holds a firm, ancestral claim to the town or castle of the other on their border nearest to it:
 
 - Vlandia and the Western Empire, each on the other.
+- The Western Empire and the Aserai, each on the other.
 - The Aserai on the Southern Empire, and on the Khuzaits.
-- The Khuzaits on the Northern Empire, the Southern Empire and the Nords (when the Nords are in the game).
+- The Khuzaits on the Northern Empire, the Southern Empire, the Aserai and the Nords (when the Nords are in the game).
+- The Northern Empire and the Southern Empire, each on the Khuzaits.
 - Battania on the Western Empire.
 - Vlandia on Battania.
 
-With no place on their border, there is no claim. A campaign already under way when you install this version gets none.
+With no place on their border there is no claim, except between the Khuzaits and the Aserai, between the Western Empire and the Aserai, and from either Empire on the Khuzaits: there it is the other realm's town or castle nearest the claimant's lands. No claim is given to a place a house of the claimant's realm already holds a firm or ancestral right to. A campaign already under way when you install this version gets none.
 
 ### The realm's capital { #the-realms-capital }
 
@@ -94,6 +97,19 @@ The defender's goal is always to hold: **Hold {place}**, or **Hold the line** wh
 - **The side ahead holds out for it.** Before the war has dragged on (48 days), an attacker that is ahead but has not met its goal is slow to take a plain peace, unless it is fighting another realm too. Terms that give it its goal are another matter.
 - **At the table.** The goal's place costs the defender half as much to give up as another town or castle, and can be asked once one side is clearly ahead, not only crushed (see [What the AI gives and asks](#what-the-ai-gives-and-asks)).
 - **The end.** When the peace is made, each realm's lords judge their ruler by it, yours too if you rule: goal met, the attacker's ruler gains 3 relation with the head of every house of the realm; goal failed, they lose 3. The defender's ruler gains 2 with the head of each of their houses if the attacker failed, and loses 2 if it succeeded.
+
+### Conquests held till the peace { #conquests-held-till-the-peace }
+
+In a war between realms, a town or castle taken from the enemy stays in the hands of the crown while that war lasts. No vote shares it out, the council is not asked to take it from its holder, nobody claims it at court or by decree, it cannot be bartered away, and the button for it in the kingdom screen is greyed with the reason. Once peace is made with that enemy, or that realm is no more, what the peace gives back goes straight back (see [What was taken outside the goal](#what-was-taken-outside-the-goal)), and the council votes on the rest as usual. Your realm too, your own conquests included if you rule it. In a campaign saved with an earlier version, what was already open to a vote is voted on as before.
+
+### A failed attacker pays { #a-failed-attacker-pays }
+
+A realm that went to war on another for its own ends (not called in by an ally) and makes peace without what it went to war for, with the realm it attacked at least somewhat ahead on the war score, pays for it once. Its ruler's house and its lords holding a castle, a town or a title pay, each by its rank and as much as its purse allows while keeping 10,000 denars (not its landed knights), and the other realm's ruler receives it all for the crown:
+
+- **60,000 denars** for a castle it went to war for (or for any war not fought for a town), **120,000** for a town;
+- **twice that** when the defender is clearly ahead, **three times** when it crushed the attacker.
+
+Nothing is paid when the peace gives either side tribute, land, fealty or the purple, when either side keeps a town or castle it took from the other in that war, or when one realm becomes the other's vassal. You are told what your realm pays or receives, and what your house pays. The same for you and the AI.
 
 ## Less piling on { #less-piling-on }
 
@@ -284,7 +300,8 @@ In the [settings file](../settings.md), set any of these to `false`:
 - `WarTitlesEnabled`: towns of duchies and castles of counties lost to another kingdom count as land to take back.
 - `WarWearinessEnabled`: war weariness and the wish for peace after losses; `PeaceWearinessRampEnabled`: losses weighing towards a peace only as the war goes on.
 - `WarAmbitionEnabled`: causes weighing more after a long peace.
-- `WarAfterLongPeaceEnabled`: the ruler looking for a war after a long peace.
+- `WarAfterLongPeaceEnabled`: the ruler looking for a war after a long peace; `WarLongQuietEnabled`: a realm restless after a long quiet.
+- `WarConquestHeldTillPeaceEnabled`: conquests held by the crown till the peace; `WarGoalReparationsEnabled`: a failed attacker paying.
 - `WarPrisonersLineEnabled`: the Prisoners line of the war score.
 - `PeaceNeedsOtherSideConsent`: peace between kingdoms following the course of the war, with the other side's consent.
 - `NoWhitePeaceBeforeWearyEnabled`: no peace for nothing in a young war.

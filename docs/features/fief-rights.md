@@ -64,6 +64,8 @@ The same can be done for a **duke's or a count's title**: leave your companion o
 
 AI houses forge claims too. Now and then a house whose head is not honourable quietly works on a claim to one of the fiefs nearest its own, in any kingdom, yours included; a house that bears a grudge against the holder is likelier to choose that house's fief, and one very seldom works against its own kin, the more seldom the better they get on. They pay the same price as you, from the purse of the house's head, and wait until they have it. You see nothing of it until it succeeds. If the fief is yours, word reaches you: *"the {house} have found an old grant to {fief} in their name, sealed and witnessed, though nobody had heard of it before."* That house can now press it against yours: in a [reckoning](factions.md#the-reckoning-of-a-house) or by the sword, and it will weigh in a share-out. And if you are the ruler, in peace, the head of that house may come to [your court](royal-court.md#the-requests) to ask you for it.
 
+**Against other realms too.** Besides those, each realm keeps one more place for a house without much honour to forge a claim to a fief of another realm, among the nearest to its lands (not of its overlord nor of a realm sworn to it); it takes no place, and no house, from the others. No house forges a claim to a fief of a realm at war with its own, and one it was forging is given up when war breaks out, as yours is.
+
 ## In the council and at the assembly {#in-the-council}
 
 - **Sharing out a fief.** A house with a firm right counts double when the council picks the candidates and weighs them; a weak right counts half as much again. Honourable lords care most about this. It is never a sure thing: a house that already holds a lot is still weighed down by it, and the ruler has the last word.
@@ -91,6 +93,6 @@ In the [settings file](../settings.md), set to `false`:
 - `FiefRightsForgeRiskEnabled`: the risk of being found out while forging;
 - `FiefRightsMarriageEnabled`: claims by marriage;
 - `FiefRightsReckoningNeedsRight`: a reckoning needs a right;
-- `FiefRightsAiForgeEnabled`: AI houses forging claims too;
+- `FiefRightsAiForgeEnabled`: AI houses forging claims too; `FiefRightsAiForgeForeignEnabled`: one more of them in each realm on fiefs of other realms;
 - `FiefRightsFeudHonourEnabled`: honourable houses standing with the better right in a feud;
 - `FiefRightsEncyclopediaEnabled`: rights in the encyclopedia.

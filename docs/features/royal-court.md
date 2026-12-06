@@ -154,7 +154,7 @@ Each office's page in the Crown tab says what it gives, and so does the hint of 
 
 Every realm remembers how each holder serves it, as it does its [Marshal](command-your-armies.md#the-marshals-record), with the same standings (**Glorious**, **Trusted**, **Untested**, **Doubted**, **Disgraced**), each deed fading with time:
 
-- **Warden of the King's Peace:** outlaw bands and dens beaten in the realm's lands (more if by his Riders or his house) and wanted chiefs brought in, against the realm's caravans and villagers taken by outlaws and dens left standing long.
+- **Warden of the King's Peace:** outlaw bands and dens beaten in the realm's lands (more if by his Riders or his house) and wanted chiefs brought in, against the realm's caravans and villagers taken by outlaws and dens left standing long once the Warden's men have found them.
 - **Spymaster:** plots uncovered, against plots that rose unforeseen and houses lost to them.
 - **Chancellor:** feuds talked down, grievances soothed, peaces and alliances made, houses won back, against feuds come to arms, new grievances and houses that break with the realm.
 - **Steward:** towns fed and their prosperity, against towns left starving.
@@ -174,7 +174,11 @@ Each week the Spymaster may find out who leads a plot growing in the realm befor
 
 ### The Warden's Riders { #the-wardens-riders }
 
-The house holding the office of Warden of the King's Peace fields one party more than its limit: the **Warden's Riders**, writ-men under a captain of the house, who hunt outlaw bands and dens in the realm's lands on their own and never join an army. Their size is the one the house's rank gives a party of the house led by one who is not its head (the captain takes one place), so a greater house rides with more. The house pays for their men and their wages and is paid nothing for their work. Their losses are made good in any town of the realm they stop at, as many as the house can pay for, without asking; their prisoners go to its dungeon. Beaten in the field, they are raised again some days later.
+The house holding the office of Warden of the King's Peace fields one party more than its limit: the **Warden's Riders**, writ-men under a captain of the house, who hunt outlaw bands and dens in the realm's lands on their own and never join an army. The house pays for their men and their wages and is paid nothing for their work. Beaten in the field, they are raised again some days later.
+
+- **How many.** The better the Warden's Scouting and Leadership (the average), the more they are: 20 with their captain at 100 or less, 30 at 250 or more, and in between in proportion. Their losses are made good in any town of the realm they stop at, as many as the house can pay for, without asking. Riders raised under an earlier version with more men send the extra ones to the nearest garrison of their house.
+- **Only what they see.** They chase the outlaw bands they can see, as far as your own party would see them (a forest hides a band, a large one is seen from further off), and only the dens the Warden's men have found: each hour any party of the Warden's house, the Riders included, may find a den in sight as your own party does. If you are the Warden, the dens you find count too, and those your men find are shown on your map. An emptied den is forgotten.
+- **Their prisoners.** Once they hold more than half the prisoners they can keep (fewer when they have wounded), they ride to the nearest town of the realm and leave them in its dungeon, before any slip away.
 
 If your house holds the office, you are asked before they are raised, with what they cost, and you can stand them down or raise them again from the Warden's page of the Crown tab. AI houses and yours by the same rules.
 

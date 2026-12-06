@@ -132,13 +132,19 @@ What a house owes its lord counts for nothing once its head is on very bad terms
 
 When the weight of it all is enough, the lord **joins**. In a large realm, less is enough: the wider the realm, the more readily lords band together against the crown. A lord who has joined does not walk out over a passing chill: he **leaves** only once his leaning has fallen well below what it took to join him, and in the greatest realms it must fall further still. A pretender who is not the plot's leader weighs it the same way each week: if he leaves, the plot ends.
 
+<a id="the-same-claim-again"></a>
+**The same claim again.** Once a plot has risen in arms to crown a house, a later plot of the same realm to crown that same house again (or, for a plot to break away or a coup, one led by the same house) finds the lords slower to join it and to be won over to it, more so with each rising before it. A lord's reasons show it as *The same claim, risen before*. The first rising is as ever, a charter does not count as one, and a lord already in such a plot does not leave over it. Yours as any other.
+
 "The realm's strength" here means the Clan Strength of all its vassal clans together, the ruler's clan included and mercenaries left out. The plot's **share** is the part of that held by its clans.
 
-**The plot's leader recruits.** Each week an AI plot leader tries to win over one undecided lord who is already close to joining, the closest of them. A lord further from it will not hear of it, from the AI or from you. Who the leader is moves them a little: a fine speaker, or one whose character sits well with the lord's, does better; a poor speaker, or one whose character grates, does worse. Charm helps, but a lord's own grudges and leanings weigh far more. At the same feast or the same [hunt](hunts.md) the odds are better. A lord won over this way stays in the plot for a while at least. Once the plot holds most of the realm, the leader stops recruiting (lords may still join by themselves).
+<a id="the-plots-leader-recruits"></a>
+**The plot's leader recruits.** Every 3 days an AI plot leader tries to win over one undecided lord who is already close to joining, the closest of them. A lord further from it will not hear of it, from the AI or from you. Who the leader is moves them a little: a fine speaker, or one whose character sits well with the lord's, does better; a poor speaker, or one whose character grates, does worse. Charm helps, but a lord's own grudges and leanings weigh far more. At the same feast or the same [hunt](hunts.md) the odds are better. A lord won over this way stays in the plot for a while at least. Once the plot holds most of the realm, the leader stops recruiting (lords may still join by themselves).
+
+**A no is remembered.** A lord who refuses a plot's leader is not asked again by that plot for 24 days, and each refusal that still counts makes the next one harder, unless he has come closer to the plot since. The same for the ruler trying to win a lord back. Yours as any other, counted apart: in your own talks and your envoys', each refusal that still counts lowers your odds the same.
 
 **At a hunt.** An AI plot leader who hosts a hunt likes to invite wavering lords. On the last day of the hunt they try once to win over each wavering guest who came, with better odds. A member of the plot who hosts a hunt sometimes tries too. An AI ruler who knows of the plot and hosts a hunt tries to win back each guest who is in it, except its pretender.
 
-**The ruler wins lords back.** Once the plot has grown to a real danger, an AI ruler tries each week to win back the member who is least committed, never the leader, the pretender, a house that swore to the plot lately, nor you. The deeper the lord is in it, the harder. A lord won back leaves the plot, thinks better of the ruler and stays loyal for a good while. If you are the ruler, this is your job (see below).
+**The ruler wins lords back.** Once the plot has grown to a real danger, an AI ruler tries every 3 days to win back the member who is least committed, never the leader, the pretender, a house that swore to the plot lately, nor you. The deeper the lord is in it, the harder. A lord won back leaves the plot, thinks better of the ruler and stays loyal for a good while. If you are the ruler, this is your job (see below).
 
 ## Rumours
 
@@ -469,4 +475,5 @@ In the settings file (see [Settings](../settings.md)):
 - `HuntPlotRecruitEnabled` to `false`: hunts no longer make talking lords into or out of a plot easier.
 - `IndependencePlotEnabled` to `false`: no plots to break away. Its numbers are on the [Settings](../settings.md#kingdoms-and-court) page.
 - `CivilWarBriefingEnabled` to `false`: no window when your realm falls into civil war.
+- `PlotRefusalEnabled` to `false`: a lord who said no to a plot may be asked again at once, weekly; `PlotRepeatRiseEnabled` to `false`: a plot for a house that already rose is joined as easily as the first.
 - `InternalWarWeaknessEnabled` to `false`: a realm weak in its wars abroad no longer holds its plots back (nor its other quarrels, see [Factions and grievances](factions.md)).
