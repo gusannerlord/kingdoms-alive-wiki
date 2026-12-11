@@ -250,7 +250,7 @@ When a fief of the realm falls to a siege and no army of the realm marched to it
 
 An office you hold at the court of an AI ruler need not be yours for good. In the Crown tab, pick the office and **Lay down the office** (its tooltip says what it costs); or speak to the ruler: for each office you hold there is a line, *"My liege, I would lay down the office of {office}."* (hovering over it says what it costs). The ruler asks whether you mean it, in their own voice (*"You wish to lay down the office of {office}? Then I must find another for it. Are you certain?"*): answer *"It is my wish. I lay it down."* or *"No, forget I spoke of it."*
 
-- The ruler thinks a little less of you and names someone else to the office at once.
+- The ruler thinks a little less of you (not when you lay down the office of Marshal after 24 days in it) and names someone else to the office at once.
 - From then on, that office is offered to no one of your house, at the ruler's monthly look, at the [assembly](assembly.md) or by letter, until you ask for it again.
 - **Asking for it again.** **Ask to serve again** on the office in the Crown tab, or speak to the ruler: *"My liege, I would serve you again as {office}."* The ruler weighs you against whoever holds it now, as at their monthly look: *"Very well. You are my {office} again."*, or a refusal that gives the real reason (the holder serves them better, your house has not sworn to them, they know of your plot, or the holder sits there by the terms of their house's oath). For the Marshal, ask as always: *"My liege, let me lead the realm's armies as your Marshal."*
 - Only you lay an office down: the lords of the AI keep theirs until the ruler relieves them or they can no longer serve.

@@ -252,7 +252,7 @@ They are raised only there too. In any other castle the projects screen shows th
 
 Every month or so, the outlaws of the realm gather a great host under a warlord to take back the roads from you. A rider of the ruler brings word some days ahead: **"A Host at the Gates of {castle}"** opens in your journal with your castle marked. You are always given time to ride home.
 
-Inside the castle, choose **"Man the walls against the outlaws' host"** and wait for them. When the horns sound, **"To the yard!"**: they break in through the gate in waves, the warlord with the last, and you hold the courtyard with your company and half the garrison. Win and the crown pays well, the ruler is pleased and the warlord is yours, alive or dead. Lose and the castle bleeds, but it is never taken. If you are not there when they come, the garrison fights alone and the villages suffer; if you are a captive or riding in another lord's army, the host loses its nerve and scatters.
+Inside the castle, choose **"Man the walls against the outlaws' host"** and wait for them. When the horns sound, **"To the yard!"**: they break in through the gate in waves, the warlord with the last, and you hold the courtyard with your company, and the garrison fights beside you as its own party under your command, half of its men on their feet coming down into the yard; its dead and wounded are its own. Win and the crown pays well, the ruler is pleased and the warlord is yours, alive or dead. Lose and the castle bleeds, but it is never taken. If you are not there when they come, the garrison fights alone and the villages suffer; if you are a captive or riding in another lord's army, the host loses its nerve and scatters.
 
 ## When the writ ends
 

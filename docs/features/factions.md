@@ -17,7 +17,7 @@ Every house keeps a short list of wrongs, each with a name, a place and a date. 
 | The crown found against them in a [reckoning](#the-reckoning-of-a-house) at the assembly, and they gave the fief up | the crown, and the house that led the reckoning |
 | The ruler took a fief of theirs by decree, or their lord by his demand | the crown, or their lord (and the house that asked for it, if the ruler backed someone) |
 | The ruler gave a fief of theirs to their rivals by decree, in a feud | the crown |
-| The realm bought its peace with tribute | the crown |
+| The realm bought its peace with tribute, and they did not back it in the council's vote | the crown |
 | A kinsman was executed | the crown, or the house that did it |
 | The crown shielded a house they wanted brought down, left their reckoning unheard, or spurned their charter | the crown |
 | The crown took a conquered fief for itself while a charter forbade it | the crown |

@@ -8,7 +8,7 @@ A beaten kingdom no longer just pays and walks away. It can bend the knee: it ke
 
 A kingdom that is clearly winning a war can ask fealty instead of tribute. It can only ask when all of these hold:
 
-- it is **300 or more** ahead in the war score;
+- it is **575 or more** ahead in the war score (not needed to ask a vassal realm at war for its freedom to swear again: see [Rebellion](#rebellion));
 - the loser holds at most **0.85 times** a kingdom's even share of the towns and castles (about 12 on the usual map);
 - the winner is at least **1.2 times** as strong;
 - the winner has fewer than **2** vassal realms, and a free alliance place (see [What the overlord owes](#what-the-overlord-owes));
@@ -28,7 +28,7 @@ Then the loser decides by adding up points. It bows at **7 points** or more:
 | Its ruler is valorous | −1 |
 | The crown itself is asked, not fealty (it refused to be annexed and lost the war that followed) | −2 |
 
-Between AI kingdoms, a peace that carries such terms says so in the council vote: *"The {loser} swear fealty to the {winner}: they keep their crown, pay tribute and march in its wars."* Each house of the loser votes against it more the worse its leader stands with the winner's ruler. An AI winner pays the same influence for a demand, once; without it, it makes none. If the loser refuses, the winner insists for **30 days** and takes no other peace meanwhile; after that it settles for an ordinary peace. An AI winner only asks another AI kingdom when it would accept. Between AI kingdoms this is rare, an end-of-campaign event: it never happens before **day 500** of the campaign. A war of independence or of annexation between a vassal and its (former) overlord is the exception: there the beaten side bows at 5.5 points, with no share of fiefs needed and no day limit.
+Between AI kingdoms, a peace that carries such terms says so in the council vote: *"The {loser} swear fealty to the {winner}: they keep their crown, pay tribute and march in its wars."* Each house of the loser votes against it more the worse its leader stands with the winner's ruler. An AI winner pays the same influence for a demand, once; without it, it makes none. If the loser refuses, the winner keeps its demand for **30 days**, then gives it up. The demand bars no other peace, if the winner will hear of one: at the peace table fealty counts 6 steps of the terms, more than a town of one's own (4) (see [Fair terms](war-and-peace.md#fair-terms)). An AI winner only asks another AI kingdom when it would accept. Between AI kingdoms this is rare, an end-of-campaign event: it never happens before **day 500** of the campaign. A war of independence or of annexation between a vassal and its (former) overlord is the exception: there the beaten side bows at 5.5 points, with no share of fiefs needed and no day limit.
 
 ### Demanding it yourself
 
@@ -54,7 +54,7 @@ If the offer is made to you, a window **"An offer of fealty"** opens: an envoy o
 
 ### When you are the one losing
 
-An AI winner asks it of your kingdom by the same rules: 7 points, and 40% of your towns and castles taken in that war. If it does, a window **"A demand of fealty"** opens, and again 15 days later: a herald of {ruler} of the {winner} rides into your camp: *"Your realm is beaten. Swear fealty to my king, and you keep your lands and your crown; you will pay {N} a day and march in our wars. Refuse, and the war goes on."* Answer **"Swear fealty"** or **"Fight on"** (**"Yield the crown"** if they demand your crown). While the demand stands, no other peace with them is possible (*"The {winner} will only make peace if the {loser} swear fealty to them."*). In the Realm tab, under **Tributaries**, that enemy shows *"Demands your fealty"*, with the button **"Offer fealty"** to accept at any time. After 30 days they give up and an ordinary peace is possible again.
+An AI winner asks it of your kingdom by the same rules: 7 points, and 40% of your towns and castles taken in that war. If it does, a window **"A demand of fealty"** opens, and again 15 days later: a herald of {ruler} of the {winner} rides into your camp: *"Your realm is beaten. Swear fealty to my king, and you keep your lands and your crown; you will pay {N} a day and march in our wars. Refuse, and the war goes on."* Answer **"Swear fealty"** or **"Fight on"** (**"Yield the crown"** if they demand your crown). The demand bars no other peace, if they will hear of one. In the Realm tab, under **Tributaries**, that enemy shows *"Demands your fealty"*, with the button **"Offer fealty"** to accept at any time. After 30 days of refusal they give it up.
 
 ## What a vassal owes
 
@@ -96,7 +96,7 @@ The loyalty reads as **Devoted** (80 or more), **Loyal** (60), **Restless** (40)
 
 An AI vassal whose loyalty stays **below 25 for 6 days** may rise, with a 1 in 10 chance each day, but only if its strength (plus its rival's, if the rival would fight with it) reaches 60% of the overlord's strength, counting only half of what the overlord's other enemies tie down. The rival fights at its side if its ruler likes the vassal's (relation 0 or more): the two ally and the rival declares war on the overlord.
 
-The rising is a war of independence: *"The {vassal} have renounced their fealty to the {overlord} and taken up arms, with the {rival} at their side."* The two rulers lose **30** relation, the tribute stops, and the vassal makes peace with the enemies it fought only for its overlord. A peace without terms leaves it free. If the overlord wins clearly, it can ask fealty again.
+The rising is a war of independence: *"The {vassal} have renounced their fealty to the {overlord} and taken up arms, with the {rival} at their side."* The two rulers lose **30** relation, the tribute stops, and the vassal makes peace with the enemies it fought only for its overlord. A peace without terms leaves it free. The overlord can ask it to swear again with no crushing victory needed: whether it swears depends on how the war has gone, the land taken and its ruler's regard. An AI overlord asks it only when the vassal would swear, and keeps asking while it nearly would.
 
 If you rule a vassal realm, you choose when: **"Renounce fealty"** on your overlord's page under **Tributaries** in the Realm tab, or tell the overlord's ruler *"I renounce my fealty."* (*"So. Say it plainly, and know what follows."*). A window tells you how your hosts compare with theirs and whether a rival would ride at your side, then **"Renounce"** or **"Not yet"**.
 

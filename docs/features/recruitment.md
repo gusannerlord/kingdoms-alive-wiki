@@ -132,7 +132,7 @@ Each party remembers how many of its men came from each village or castle, and w
 The lords of the AI live by the same rules: the same right of levy, the same fees, the same hearths lost and the same wages.
 
 - **They prefer their own lands.** A lord short of men would rather raise them in his own villages and castles, where the best men are his, when they are not far out of his way, and above all at his own castles and their villages, where his knights wait. On his own lands he takes the young nobles first, if his purse allows.
-- **Sellsword houses serving a realm** keep raising men of their own on the march, as they do when free, and, if they can pay them, hire tavern sellswords, until their ranks are well filled. Until then they take no villagers; afterwards, a little more of each notable's men than other outsiders, as your house does while it serves for pay.
+- **Sellsword houses serving a realm** keep raising men of their own on the march, as they do when free, while under half strength, and, if they can pay them, hire tavern sellswords up to four fifths. At any strength they raise villagers as any lord, and in the lands of the realm that pays them a little more of each notable's men than other outsiders, as your house does while it serves for pay.
 - **Garrisons and lords** swap knights and commons as described above.
 
 ## Turn it off

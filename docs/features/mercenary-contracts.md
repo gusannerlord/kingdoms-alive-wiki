@@ -86,6 +86,8 @@ Once your company is counted a **Company**, other crowns want it. Only rulers at
 
 A crown that sent for you pays **25% more** for that whole service.
 
+What a kingdom offers a sellsword company, and how much it feels the need of one, are weighed without the houses of its landed knights: a house of one knight with a village has little gold and few men, and counted among the realm's houses it made the kingdom look poor and short of lords. Your kingdom and the AI's alike; what a company asks to sign does not change.
+
 ## The enemy's purse
 
 A Free Company or better is worth buying.
