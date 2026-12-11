@@ -244,12 +244,13 @@ At your table the AI ruler will not give more than that: what lies beyond is gre
 
 ### Towns and castles taken in the war { #what-was-taken-outside-the-goal }
 
-The towns and castles one side took from the other by siege in this war are listed on the screen under **Taken in this war**, each as **Give back {place}**, already ticked: with the peace, it goes back to the realm it was taken from. Untick it and the holder keeps it, but the other side will want more for the peace. Only the ruler can keep such a place: a lord who puts terms before his council gives it back.
+The towns and castles one side took from the other by siege in this war are listed on the screen under **Taken in this war**, each as **Give back {place}**, already ticked: with the peace, it goes back to the realm it was taken from. Untick it and the holder keeps it, but the other side will want more for the peace. Only the ruler can keep such a place: a lord who puts terms before his council gives it back. With **fealty** in the terms nothing goes back: each side keeps the towns and castles it took in this war, and the **Give back** lines are greyed and say so.
 
 - **Each is weighed by both sides.** Keeping it is worth more to its holder if its people are of the holder's culture or faith, between two realms of the Empire (whose wars are a quarrel over one throne), if it is the place the holder went to war for, and the further ahead the holder is. Having it back is worth more to the other side if its people are of its own culture or faith, if it is the place it defended as the war's goal, or its ruler's seat; less the further behind it is; and up to half as much again when it is now the stronger side.
 - **No fixed number.** A side may keep as many as both sides will take in the terms; the war score's fair terms count what it keeps.
 - **To whom.** It goes back to the house that held it when the war began, if that house is still in the realm; else to the house of that realm with the firmest [right](fief-rights.md) to it; else to the realm's share-out.
 - **Under siege.** A place owed back that is under siege when the peace is signed goes back once the siege is lifted, unless it falls first. You are told when a place goes back, and when it will not.
+- **Swaps of land.** An AI ruler does not put forward terms where a realm cedes a town or castle of its own and gets back another taken from it in this war, unless it is winning back places of its own people: every place it has back is of its culture, and none it gives up is. The terms then say so (*"..., a place of their own people"*), and so does that place's tooltip at the table. You may still put any swap you like on the table; the AI weighs it like any other terms.
 
 ### The councils vote { #the-councils-vote }
 

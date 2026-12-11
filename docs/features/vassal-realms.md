@@ -14,7 +14,7 @@ A kingdom that is clearly winning a war can ask fealty instead of tribute. It ca
 - the winner has fewer than **2** vassal realms, and a free alliance place (see [What the overlord owes](#what-the-overlord-owes));
 - neither of them is a vassal already, and neither is in a [civil war](civil-war.md).
 
-It takes a crushing defeat. The loser will not even listen until the winner has taken from it, in this war, at least **40% of the towns and castles it held when the war began** (at least one). A realm of 10 fiefs must lose 4, a realm of 3 must lose 2.
+It takes a crushing defeat. The loser will not even listen until the winner has taken from it, in this war, at least **40% of the towns and castles it held when the war began** (at least one). A realm of 10 fiefs must lose 4, a realm of 3 must lose 2. When fealty is part of the terms of a peace, nothing taken in the war goes back: each side keeps the towns and castles it took (see [Towns and castles taken in the war](war-and-peace.md#what-was-taken-outside-the-goal)).
 
 Then the loser decides by adding up points. It bows at **7 points** or more:
 

@@ -9,6 +9,10 @@ Every feature can be switched off on its own (see [Settings](settings.md)).
 !!! warning "Start a new campaign with it"
     Play the mod from the start of a campaign and keep it until the end. Removing it from a campaign in progress can break that save. See [Getting started](getting-started.md#new-or-existing-campaign).
 
+## What is new in 2.10.1
+- **[No swaps of land without a reason](features/war-and-peace.md#what-was-taken-outside-the-goal)**: an AI kingdom no longer puts forward a peace where a realm cedes a town or castle of its own and gets back another taken from it in the war. The one swap it still makes is a realm winning back places of its own people, and then the terms say so. You may still propose any swap at the table.
+- **[Fealty gives nothing back](features/war-and-peace.md#what-was-taken-outside-the-goal)**: a realm that swears fealty in a peace gets none of its lost towns and castles back, and each side keeps what it took in the war; at the table the **Give back** lines are greyed and say so.
+
 ## What is new in 2.10.0
 - **[Peace that makes sense](features/war-and-peace.md#what-a-ruler-weighs)**: no peace between kingdoms is left to the game's dice any more. Every day each ruler weighs his war again, the same way it was weighed when it was declared, against that enemy and as it stands now: while he would still declare it he fights on, once he would not he wants peace. On top come its costs (days, men lost, captives, looted villages, an empty purse, sieges, an ally lost, no border) and the terms on the table. A realm fighting on two fronts can turn only part of its strength on each, and its foes know it.
 - **[A young war is not lightly ended](features/war-and-peace.md#what-a-ruler-weighs)**: the realm that declared a war weighs heavily against its peace on the first day, fading by day 48, unless it goes badly indeed; the realm it attacked holds on half as much.
