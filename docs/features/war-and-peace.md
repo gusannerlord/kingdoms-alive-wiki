@@ -27,7 +27,7 @@ A kingdom goes to war for real causes. Each cause it has against a neighbour wei
 - **A grievance.** Incidents between neighbouring kingdoms build up tension between them. See [Events between kingdoms](events-between-kingdoms.md).
 - **One Empire.** Between two realms of the Empire, each emperor claims the whole of it (see [The Empire's own ways](empire.md)): *"there is one Empire, and Lucon is not its emperor"*.
 - **An ally already at war** with the target.
-- **A tribute it pays** to the target, while it pays and for 24 days after (see [Truce and tribute](#truce-and-tribute)).
+- **A tribute it pays** to the target, while it pays and for 24 days after (see [Truce and tribute](#truce-and-tribute)). It counts in full only while the target's side is no stronger than its own, less the stronger that side is, and not at all against a side half as strong again or more (each side with its allies, and the target's other enemies on its own side, each by its share of fronts): a realm does not throw itself at a far stronger foe for the silver it pays.
 - **The Nords look south.** The Nords always have a weak cause against Vlandia, Sturgia and the Khuzaits while they share a border with them, as the northmen of the age pushed south.
 - **Restless after a long quiet.** After 70 days with no war against another realm and none within (a feud fought in arms, a civil war), a realm's men want plunder: it has a weak cause against every realm it shares a border with by land that is not in a civil war (*"our men are restless after a long peace, and their villages are close"*). When it is what carries the war, the war is fought to **Plunder their lands**. A realm of the Empire gets no such cause, but its claim to the whole Empire then counts half as much again.
 
@@ -44,6 +44,7 @@ And what holds a war back:
 
 - **Wars already fought.** Each war a kingdom is already fighting against another realm (its own civil war counts, a feud between its houses does not) weighs as much as a medium cause against a new one, and against answering an ally's call into one.
 - **Friendship.** A ruler on good terms with another is much less likely to attack them; friendship weighs more than hatred.
+- **Fresh from a peace.** A realm wants time between wars: for 15 days after its last peace with another kingdom it starts no new war, however strong its causes, and that weight fades to nothing by day 30. It counts from the end of any war with another kingdom, even one that ended with no peace signed, and for a realm newly made, from its making. It holds back only a war the realm would choose: not an ally's call to arms. The lords say so: *"the ink is hardly dry on our last peace, and the realm needs time before another war"*.
 - **A trade agreement** with the target, **war weariness** (see [below](#wars-that-stop-and-start-sensibly)), **feuds** among its own houses, a **tribute** it is paid by the target (see [Truce and tribute](#truce-and-tribute)), **an empty purse** (the more of its houses short of silver, the slower it is to start a war) and a **weak crown** (see [The crown and its claim](succession.md)).
 
 Each house in the council votes by all its causes for that war. A house that holds a right of its own to a town or castle of the enemy is keener still: its own right weighs as a weak cause more, in its vote only.
@@ -188,7 +189,7 @@ The war score decides what is fair; the will of each side decides when it signs.
 
 Two kingdoms at war hold talks every few days.
 
-1. **At each round, terms both would take** go at once to both councils.
+1. **At each round, terms one side would put and the other would take** go at once to both councils. An AI kingdom with a council puts and takes terms by its council: what its lords would vote for, even when its ruler's own reckoning says no; a realm of a single house, by its ruler. When a council carries terms its ruler would not have chosen, he says so: *"It is not the peace I wanted, but my council will have it, and I will not stand against them."* When the ruler's last word over his houses decides it, he says that instead.
 2. Otherwise, **rounds three days apart**: in the first, each side asks the best for itself it would still take; in the second, each gives up half of what it was holding back; in the third, each makes its last offer.
 3. **No agreement**: the talks break off for 15 days, or until the war changes.
 4. **A change of the war** (a front opened or closed for either side, a town or castle taken in this war that changes hands, a ruler taken captive or freed, an ally in or out, the war score moving to another tier) brings the next round the next day, without waiting the three days, and opens talks that broke off (no sooner than 3 days after they broke off).
@@ -204,7 +205,7 @@ You are told when talks open and when they end, for your own wars always, and fo
 - **A likely outcome:** Vlandia may well keep the town it went to war for and give back the castle.
 - If the Western Empire makes peace with Vlandia in the meantime, everything shifts back: Vlandia can turn its whole strength on Battania again, and the next round comes the next day, without waiting the three days, weighed on that.
 
-**Your kingdom, by the same rounds.** An AI ruler's offers come to you by courier. At the table, what the AI will not give is greyed, and its tooltip says how much it would give at most (*"As this war stands, the Vlandians will give terms worth at most..."*). If the ruler turns down your terms, **Hear their terms** puts the terms he would take on the table instead of yours, to offer as they are or to change. Terms a courier brought are withdrawn if the war turns so that the other side would no longer give them. You may always give more than the war asks of you; the AI never does.
+**Your kingdom, by the same rounds.** An AI ruler's offers come to you by courier. At the table, what the AI will not give is greyed, and its tooltip says how much it would give at most (*"As this war stands, the Vlandians will give terms worth at most..."*). An AI ruler takes your terms when his council would pass them, even if his own reckoning says no (*"My own sums say no. My council's say yes, and it is the council that votes. Offer them."*); if his council would throw them out, he tells you so before you spend any influence. If the ruler turns down your terms, **Hear their terms** puts the terms he would take on the table instead of yours, to offer as they are or to change. A courier may bring terms an AI kingdom's council presses for, or that its ruler wants over the doubts of his lords, and the notice says which. Terms a courier brought are withdrawn if the war turns so that the other side would no longer give them. You may always give more than the war asks of you; the AI never does.
 
 A war within a realm still makes its peace by the course of that war, more the longer it drags on: see [Wars inside a realm](#wars-inside-a-realm). A house that [breaks with its realm](realm-houses.md#a-house-that-breaks-with-its-realm) raises a [civil war](civil-war.md) in it, and that war makes its peace at the same table, with terms of its own. A house that holds no realm, yours or the AI's, makes its peace at the same table as a realm (see [Terms of peace](#terms-of-peace)). When a house leaves its realm in arms without raising a banner, the weight of a young war between them counts from the day of the break, whoever is ahead, and half as heavy again; it weighs too on a realm that would take that house in while its oath would make that peace.
 
@@ -269,7 +270,7 @@ Terms both rulers accept go to the councils of **both** realms. The other realm'
 
 ### The AI too { #the-ai-too }
 
-The AI makes peace at the same table, by the [peace talks](#peace-talks): terms both rulers would take go to both councils, which vote as above. Its ruling house pays influence to put terms, as you do from the Diplomacy tab.
+The AI makes peace at the same table, by the [peace talks](#peace-talks): terms one side would put and the other take go to both councils, which vote as above. Its ruling house pays influence to put terms, as you do from the Diplomacy tab.
 
 Terms offered to you arrive by courier, as a notice on the map: it opens the same screen with their terms, the forecast of both councils, and **Accept the terms** or **Send the courier back**. Closing it, or letting it pass, is a refusal. When a lord of your own realm would put a peace, his proposal comes before your council the same way, and the enemy's council votes on it first.
 

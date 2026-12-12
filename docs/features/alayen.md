@@ -90,7 +90,7 @@ Take Alayen with you, unwounded, to the town and to the hideout: these are his f
 
 ## His errands
 
-Like the companions in [Companion errands](companion-errands.md), Alayen sometimes asks for leave and a few men. The first request comes about **12 days** after he joins, and then one every **22 to 40 days**. He uses the same conversation and the same troop screen, but asks for a handful of men for **5 to 12** days. He never asks for more than about a third of your seasoned soldiers.
+Like the companions in [Companion errands](companion-errands.md), Alayen sometimes asks for leave and a few men. The first request comes about **12 days** after he joins, and then one every **22 to 40 days**. He uses the same conversation and the same troop screen, but asks for a handful of men for **5 to 12** days. He never asks for more than about a third of your seasoned soldiers, and he only comes to ask when there is an errand he could go on with the men you can spare.
 
 | Errand | When he may ask | What comes of it |
 |---|---|---|
