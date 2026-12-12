@@ -9,7 +9,7 @@ Talk to a lord, choose *"There is something I'd like to discuss"* and then **"My
 The lord must belong to a noble house of a kingdom (not a mercenary company or a minor clan), be free and not of your house. A ruler can take you too. The line only appears if you can ask; it does not if:
 
 - You are sworn to a kingdom, or serve **another** kingdom as a mercenary. (Already a mercenary of **their** kingdom is fine.)
-- The lord dislikes you (relation below **0**).
+- The lord hardly knows you or dislikes you (relation below **3**). Ride at their side in a fight or do them some service first.
 - You are at war with their kingdom.
 - The lord is your [rival](rival.md).
 - You are still on a quest this lord gave you.
@@ -18,7 +18,7 @@ The lord states the terms, in a voice that fits their character. Answer **"Then 
 
 ## What you get
 
-- **Their banner.** Your clan joins their kingdom as **mercenaries, without the crown's pay**: "my word is your wage". While you are a squire, the crown sends you no [mercenary contracts](mercenary-contracts.md); your lord sends you errands instead.
+- **Their banner.** Your clan joins their kingdom as **mercenaries, without the crown's pay**: "my word is your wage". While you are a squire, the crown sends you no [mercenary contracts](mercenary-contracts.md); your lord sends you errands instead, and the lords of their realm do not greet you as a hired sellsword.
 - **Their gear.** The battle gear of a **tier 3 noble troop** of their kingdom's culture, in the game's "receive items" screen. Only once per campaign: a second lord tells you to keep the harness you have.
 - **Half your wages.** Every day the lord pays **half of what your men cost**, up to **200 denars a day**, and never more than they have. It shows in your daily income as **"Upkeep from {lord}"**.
 - **A journal entry, "Squire to {lord}"**, with a bar *"Errands done for your lord"* out of **10**. The lord is marked on your map with the game's arrow, even out of sight, for as long as you serve them.
@@ -277,7 +277,8 @@ He serves you for **five years**, counted only while he is free (a prisoner's ti
 - **In battle.** He starts at your side, outlined in **pale blue**, seen through walls and men. If he falls you are told where: reach him and stand over him and he will not forget it; leave him lying and he will not forget that either. Back on the map he tells you what he saw.
 - **The practice yard.** In a castle or a town's arena, at peace, **"Spar with {him} in the yard"** (or **"on the sand"** in a town's arena) is the same bout as with your lord, with him as your opponent: at most every few days, by day, neither of you wounded.
 - **War with his house.** He follows the fortunes of his family: if war comes between your realm and his house, or his house ends up outside your realm or on the other side of a rising, he goes home. If you brought it on them, his house holds it against you.
-- **If he dies** in your service, his house will not forgive it easily (**−40 relation** with its head). Sending him away early: **−10**.
+- **If he dies** in your service, his house will not forgive it easily (**−40 relation** with its head).
+- **Sending him away early.** The game's *"I no longer have need of your services"* is not offered for a squire who serves you. Instead, with him in your party and out of any town, castle or village, choose *"About your position in the clan..."* and **"Your service ends here, before your time. Go home."** He answers in his own way and goes home; his house takes it as an insult (**−10 relation** with its head).
 
 When his time is served, talk to him: **"Kneel, {name}."** Knight him with a charge of your own choosing (honour, valour, mercy or cunning). He goes home a knight, shaped by you: **+25 relation** with the head of his house, **+15** with him, **+5 renown**, and both he and the lord who gave him remember it for good. **"Not yet."** keeps him a while longer.
 
@@ -285,7 +286,7 @@ When his time is served, talk to him: **"Kneel, {name}."** Knight him with a cha
 
 A village can give you a squire too. When you enter a village one of whose notables thinks well of you (**+30** or better), now and then (**1 in 10** each time) that notable asks for a word, from the village's menu or in any talk with them, and offers you their son as your squire, in their own voice. After any such offer, taken or not, no notable offers again for **120 days** (36 in fast mode). Never while you are yourself a lord's squire, nor in a village of a realm at war with yours, and only one at a time, besides a squire from a house.
 
-The son is a young man of the village's culture, built like a soldier of his people. He serves as a squire of a house does: the same **five years**, the same place among your companions, the journal following how he comes along, the governorship he leaves to come back to you, his family's grief if he dies in your service (**−40 relation** with his father or mother) or **−10** if you send him away early. The fireside questions, the practice bouts and the outline in battle are for a squire of a house only.
+The son is a young man of the village's culture, built like a soldier of his people. He serves as a squire of a house does: the same **five years**, the same place among your companions, the journal following how he comes along, the governorship he leaves to come back to you, his family's grief if he dies in your service (**−40 relation** with his father or mother) or **−10** if you send him away early, in the same way. The fireside questions, the practice bouts and the outline in battle are for a squire of a house only.
 
 When his time is served, the journal says so and he is marked on your map. Speak with him and choose: **keep him** in your household for good, as a companion of your house, or **send him home** to his family with your thanks (**+25 relation** with his father or mother, **+15** with him).
 
