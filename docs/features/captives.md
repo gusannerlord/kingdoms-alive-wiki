@@ -130,6 +130,10 @@ A captive with a grudge may then **swear a feud and become your rival** (see [Yo
 !!! tip
     [Lords who remember you](memories.md) also bring up how they left your hands: bought back by their house, or broken out by their house's knives. A captive freed by a marriage at the [ransom table](#the-ransom-table) remembers the wedding instead.
 
+## Escapes {#escapes}
+
+Captive lords and companions try to escape on fewer days than in the base game: three quarters of the game's daily chance, from your camp and dungeons as from any lord's, in a war within a realm too. Held captive yourself, your chances to escape, or to be offered a ransom, come that much later. Switch: `PrisonerEscapeCutEnabled` (number: `PrisonerEscapeFactor`, 0.75).
+
 ## Turn it off
 
 In the settings file, set the switch to `false`. See [Settings](../settings.md).

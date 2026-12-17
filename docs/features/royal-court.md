@@ -335,7 +335,7 @@ Each AI house weighs it up: its relation with the new ruler, its Honor, whether 
 
 | A house... | What happens |
 |---|---|
-| **swears** | It thinks a little better of the ruler, and is less inclined to plot for a good while. |
+| **swears** | It thinks a little better of the ruler (+1, taken back after 120 days, for an oath sworn without terms), and is less inclined to plot for a good while. |
 | **asks for something** | An empty office, or a fief of the ruler's own clan. If the ruler grants it, the house swears on those terms, and the ruler thinks a little less of it for having to buy its oath (an honourable or valiant ruler more so, a generous or calculating one hardly at all). |
 | *(houses riding in a feud's host)* | swear like the rest, within the same days. [Landed knights](landed-knights.md) swear no oath: they are their lord's men. |
 | **refuses**, or lets the time pass | It thinks less of the ruler; the house is **marked** for a long while: far more inclined to plot, and kept out of that ruler's court. Nobody leaves the realm. |
@@ -346,8 +346,8 @@ Each AI house weighs it up: its relation with the new ruler, its Honor, whether 
 
 You are told: *"{ruler} is now ruler of {kingdom}. Every house is to swear fealty within {days} days: go to her/him in person to swear, ask for something, or refuse."* Go to the ruler in person, choose *"There is something I'd like to discuss."* and then *"I have come about my oath of fealty."*:
 
-- *"I swear to be your faithful vassal..."*: the ruler thinks better of you, and you gain some influence.
-- **By an envoy**: from the ruler's page in the encyclopedia you may send a family member or companion, who can swear in your name, with no terms (to ask for something, go in person). When the envoy stands before the ruler within your time, a window **"An oath to {ruler}"** asks you at once: **Swear in my name**, and your house is sworn that day: the same regard any house gets for swearing, but not the extra of kneeling in person, nor the influence; or **Not now**, and your time runs on as usual. Nothing is sworn without your word. If a battle or another window keeps that question from you, your house is not marked before it can be asked. See [Envoys](envoys.md#the-oath).
+- *"I swear to be your faithful vassal..."*: the ruler thinks a little better of you, as of any house that swears (+1, taken back after 120 days), and you gain some influence.
+- **By an envoy**: from the ruler's page in the encyclopedia you may send a family member or companion, who can swear in your name, with no terms (to ask for something, go in person). When the envoy stands before the ruler within your time, a window **"An oath to {ruler}"** asks you at once: **Swear in my name**, and your house is sworn that day: the same regard any house gets for swearing, but not the influence of kneeling in person; or **Not now**, and your time runs on as usual. Nothing is sworn without your word. If a battle or another window keeps that question from you, your house is not marked before it can be asked. See [Envoys](envoys.md#the-oath).
 - *"I will swear, but I would ask something in return."* (once per oath): ask for an empty office, a fief of the ruler's own clan (only if they have one to spare by the rule above; much harder to argue), or gold, more for a greater house. Then you argue it out with the game's persuasion. Win and you get it and swear, but the ruler thinks a little less of you for it, as of any house that names its price. Lose and the ruler says *"No. You will have nothing of me for an oath you owe in any case."* (and thinks less of you); then swear without terms, refuse, or take more time.
 - *"I will not swear to you."*: the ruler thinks far less of you, and your house is marked for a long while.
 - Not going in time costs you the ruler's regard, and your house is marked.

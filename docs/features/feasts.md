@@ -35,6 +35,8 @@ Every evening:
 
 Apart from your own feasts (see below), a feast never raises a relation past warm regard.
 
+**A feast's goodwill wears off.** Every relation a feast gives, between the lords and with you alike, as host or as guest, and for a toast, is taken back 48 days after it was won. Two houses that quarrel at the table stay apart for good. Switch: `FeastRelationFadesEnabled` (number: `FeastRelationDays`, 48). Off, what feasts give from then on stays for good.
+
 What brings the lords together at a feast is the feast itself: while a feast or an [assembly](assembly.md) is announced or held in a town or castle, the game's **Good Lodging** and **Parade** perks bring no relation between two lords there.
 
 ## War breaks it up

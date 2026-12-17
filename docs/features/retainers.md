@@ -37,7 +37,16 @@ A new retainer fills the post of the lord's party that is covered worst, if the 
 
 His skill in it is the party's best plus **40**, never under **60** and never over **150**. If no post lacks, the house hires a **fighter** (the Blade), whose best weapon skill is at least **120**.
 
-Once in the party, a retainer takes each post where he is better than the party's leader and than whoever holds it now. In battle they fight as any companion does. A retainer never leads a party: if the leader of his party falls, a lord of the house takes it, and if there is none the party breaks up.
+Once in the party, a retainer takes each post where he is better than the party's leader and than whoever holds it now. In battle they fight as any companion does.
+
+### Leading a party or a fief {#leading-a-party-or-a-fief}
+
+As your companions can, a retainer stands in where no lord of the house is free, and only for that while:
+
+- **A party.** A house under its limit of parties, with no lord free to lead a new one, may send out its best retainer at the head of a party of its own, as the game would a lord. If a party's leader falls, a lord of the house riding in it takes it at once. Otherwise the lord the game would choose rides to take it, and the retainer leads it until he arrives. With no lord to come, the retainer keeps it.
+- **A fief.** A town or castle of the house with no governor, and no lord free to govern it, may be governed by the retainer best fit for it. When the game sets a lord there, the retainer rides back to his lord.
+- **Never an army.** A retainer never raises nor leads an army.
+
 
 ## What it costs
 
@@ -62,15 +71,12 @@ A retainer wears the gear of a soldier of his lord's culture, of the tiers of th
 ## Their fate
 
 - **Killed in battle.** They die as any companion does.
-- **Taken prisoner.** If you hold him, see [Winning one over](#winning-one-over). **Freed** by anyone, he rides back to his lord's party at once, and is there within **7 days** at the latest. If his lord has no party to ride to, he goes to wait in a castle of the house, or the nearest castle of the kingdom.
+- **Taken prisoner.** If you hold him, see [Winning one over](#winning-one-over). **Freed** by anyone, he rides back to his lord's party at once, and is there within **7 days** at the latest. If his lord has no party to ride to, he goes to wait in a castle of the house, or else of the kingdom, or else the nearest castle of a realm not at war with his house, never in a town. After **20 days** of waiting he rides to the largest party a lord of his house leads (or, with none, the largest party of the house), and while the house has no party at all he waits on.
 - **The head of the house dies or gives way.** The retainers serve the next head, unless they are more than the new head's rank allows.
-- **Let go.** A retainer is let go, and gone from the world, when:
-    - the house holds more than its rank allows;
-    - the house has been in money trouble for **30 days**: one is let go at each weekly look from then on;
-    - the house is destroyed.
+- **Let go.** A house lets a retainer go only for want of money: once it has held less than **5,000 denars** for **10 days** running, the last one hired is let go (never one in battle, under siege or a prisoner), and another every **7 days** while it stays that poor. A house over the number its rank allows only stops hiring. A retainer is also gone from the world when his house is destroyed.
 
     The gold he carries goes back to the head of the house.
-- **Switched off.** With *"Lords hire retainers"* off in the in-game options, every retainer of a lord leaves when a game is loaded.
+- **Switched off.** With *"Lords hire retainers"* off in the in-game options, no retainer is hired nor can be won over, and those serving leave the next day (one in a battle when it ends).
 
 ## Winning one over {#winning-one-over}
 
@@ -99,4 +105,4 @@ Only you can win a retainer over: lords do not try it with the companions they h
 
 ## The switch
 
-*Lords hire retainers* is on by default. Every number above can be changed in the settings file ([Settings](../settings.md)).
+*Lords hire retainers* (`RetainersEnabled`) is on by default. Every number above can be changed in the settings file ([Settings](../settings.md)), among them `RetainerDismissGold` (5000), `RetainerTroubleDays` (10) and `RetainerWaitDays` (20).

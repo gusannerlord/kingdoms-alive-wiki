@@ -14,9 +14,9 @@ A kingdom that is clearly winning a war can ask fealty instead of tribute. It ca
 - the winner has fewer than **2** vassal realms, and a free alliance place (see [What the overlord owes](#what-the-overlord-owes));
 - neither of them is a vassal already, and neither is in a [civil war](civil-war.md).
 
-It takes a crushing defeat. The loser will not even listen until the winner has taken from it, in this war, at least **40% of the towns and castles it held when the war began** (at least one). A realm of 10 fiefs must lose 4, a realm of 3 must lose 2. When fealty is part of the terms of a peace, nothing taken in the war goes back: each side keeps the towns and castles it took (see [Towns and castles taken in the war](war-and-peace.md#what-was-taken-outside-the-goal)).
+It takes a crushing defeat. The loser will not even listen until the winner has taken from it, in this war, at least **30% of the towns and castles it held when the war began** (at least one). A realm of 10 fiefs must lose 3, a realm of 3 must lose 1. When fealty is part of the terms of a peace, nothing taken in the war goes back: each side keeps the towns and castles it took (see [Towns and castles taken in the war](war-and-peace.md#what-was-taken-outside-the-goal)).
 
-Then the loser decides by adding up points. It bows at **7 points** or more:
+Then the loser decides by adding up points. It bows at **6 points** or more:
 
 | What weighs | Points |
 |---|---|
@@ -44,17 +44,17 @@ If you rule your kingdom, pick a war on the **Diplomacy** tab of the kingdom scr
 
 ### Fealty in terms of peace { #fealty-in-terms-of-peace }
 
-Fealty can also be one of the [terms of peace](war-and-peace.md#terms-of-peace) set on the Terms of Peace screen, by you or by an AI ruler. The same rules hold there: an AI realm only bends the knee in such terms when it would accept fealty by the points above (with the same 40% of its towns and castles taken, and never before day 500 between AI kingdoms; in a war of independence, 5.5 points and no share of fiefs), and only once it is beaten badly enough to give up a town (outside a war of independence). So kneeling is never easier than giving up a town.
+Fealty can also be one of the [terms of peace](war-and-peace.md#terms-of-peace) set on the Terms of Peace screen, by you or by an AI ruler. The same rules hold there: an AI realm only bends the knee in such terms when it would accept fealty by the points above (with the same 30% of its towns and castles taken, and never before day 500 between AI kingdoms; in a war of independence, 5.5 points and no share of fiefs), and only once it is beaten badly enough to give up a town (outside a war of independence). So kneeling is never easier than giving up a town.
 
 ### Offered out of fear
 
-A small AI kingdom (at most 0.35 times the even share, about 5 towns and castles or fewer) may offer fealty to the strongest enemy that is at least **1.3 times** as strong and **150** ahead in the war score, if it is surrounded: at war with two or more kingdoms, or having lost two or more towns and castles in the last 60 days. It only offers itself to an enemy that has taken at least **40% of the towns and castles it held when that war began**, as above. It is checked every 3 days with a 2% chance while it stays in that state. Between AI kingdoms, never before day 500. Refused, it does not offer to the same kingdom again for 30 days.
+A small AI kingdom (at most 0.35 times the even share, about 5 towns and castles or fewer) may offer fealty to the strongest enemy that is at least **1.3 times** as strong and **150** ahead in the war score, if it is surrounded: at war with two or more kingdoms, or having lost two or more towns and castles in the last 60 days. It only offers itself to an enemy that has taken at least **30% of the towns and castles it held when that war began**, as above. It is checked every 3 days with a 2% chance while it stays in that state. Between AI kingdoms, never before day 500. Refused, it does not offer to the same kingdom again for 30 days.
 
 If the offer is made to you, a window **"An offer of fealty"** opens: an envoy of their ruler comes under a flag of truce, in words that depend on the ruler's character (for example *"The {loser} are beaten, my lord, and there are wolves at every border. My king offers to swear fealty to you, if there is peace."*), and the window tells you they would keep their crown, pay you tribute every day and march in your wars: **"Accept fealty"** or **"Refuse"**.
 
 ### When you are the one losing
 
-An AI winner asks it of your kingdom by the same rules: 7 points, and 40% of your towns and castles taken in that war. If it does, a window **"A demand of fealty"** opens, and again 15 days later: a herald of {ruler} of the {winner} rides into your camp: *"Your realm is beaten. Swear fealty to my king, and you keep your lands and your crown; you will pay {N} a day and march in our wars. Refuse, and the war goes on."* Answer **"Swear fealty"** or **"Fight on"** (**"Yield the crown"** if they demand your crown). The demand bars no other peace, if they will hear of one. In the Realm tab, under **Tributaries**, that enemy shows *"Demands your fealty"*, with the button **"Offer fealty"** to accept at any time. After 30 days of refusal they give it up.
+An AI winner asks it of your kingdom by the same rules: 6 points, and 30% of your towns and castles taken in that war. If it does, a window **"A demand of fealty"** opens, and again 15 days later: a herald of {ruler} of the {winner} rides into your camp: *"Your realm is beaten. Swear fealty to my king, and you keep your lands and your crown; you will pay {N} a day and march in our wars. Refuse, and the war goes on."* Answer **"Swear fealty"** or **"Fight on"** (**"Yield the crown"** if they demand your crown). The demand bars no other peace, if they will hear of one. In the Realm tab, under **Tributaries**, that enemy shows *"Demands your fealty"*, with the button **"Offer fealty"** to accept at any time. After 30 days of refusal they give it up.
 
 ## What a vassal owes
 
@@ -138,7 +138,7 @@ The encyclopedia page of a kingdom also says *"Vassal realm of the {overlord} si
 - In the fear of a [kingdom that grows too much](war-and-peace.md#a-kingdom-that-grows-too-much), a vassal's towns and castles count **half** for its overlord.
 
 !!! note
-    While the main story's quest is under way, your own kingdom cannot take or become a vassal, or renounce its fealty: *"Not while the story's quest is under way."*
+    While the main story's quest is open, kingdoms can become vassals, demand or offer fealty, renounce their fealty and annex, for you and for the AI alike: only what the game itself forbids in the quest's last phase still applies. One exception: while a quest of the main story runs, your own kingdom (as vassal or ruler) cannot be annexed by any road. The hint of **"Demand fealty"** gives the reason that really blocks it, with how many towns and castles you still need to take.
 
 ## Turn it off
 

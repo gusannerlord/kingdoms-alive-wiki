@@ -291,7 +291,7 @@ The standing gives a company its name, and for you, the pay and offers above. It
 
 ## The Unsworn troop tree
 
-Sellswords of no culture. Their names in the party screen:
+Sellswords of no culture who turned outlaw. Their names in the party screen:
 
 | Tier | Troop | Upgrades to |
 |---|---|---|
@@ -306,8 +306,7 @@ Sellswords of no culture. Their names in the party screen:
 
 Where to get them:
 
-- **Taverns.** When a town's tavern changes the mercenaries it offers (as often as in the base game), now and then they are Unsworn instead, mostly of the lower ranks. You hire them from the tavern's mercenary like any other.
-- AI lords and caravans hire them from the same taverns, so you will also meet Unsworn in other parties.
+- **Unsworn bands.** The Unsworn are outlaws now: you meet them in the crown's tasks and the [King's Writ](kings-writ.md#the-kings-contracts) (their hideout and their bands). The taverns no longer sell them: they offer [detachments of the game's sellsword companies](free-companies.md#companies-in-the-taverns) instead.
 - **Prisoners.** Like any regular troop past the first rank: every Unsworn except the Recruit.
 
 They are swords for hire, and ask the pay of one: somewhat more than a regular soldier of their rank (see [Wages and rising in rank](recruitment.md#wages-and-rising-in-rank)).
@@ -343,5 +342,5 @@ In the settings file, set the switch to `false`. See [Settings](../settings.md).
 - `MercFeudOfferEnabled`, `MercSiegeOfferEnabled`, `MercRebelOfferEnabled`: no offers to your company from houses at feud, from lords at a siege, or from rebels.
 - `MercTavernLineEnabled`: taverns offer no men of your company's line.
 - `MercDefectorsEnabled`, `MercLootShareEnabled`, `MercVeteranEnabled`, `MercAmbitionEnabled`: none of those asks of your men.
-- `UnswornTroopsEnabled`: taverns no longer offer the Unsworn, and the two Unsworn tasks are not given.
+- `UnswornTroopsEnabled`: the two Unsworn tasks are not given.
 - `FixMercHideoutMenEnabled`: the hideouts of the Unsworn and of [your rival](rival.md) hold only as many men as the game's own hideouts.

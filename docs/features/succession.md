@@ -101,6 +101,7 @@ On top of that, a ruler's claim grows or shrinks with the reign:
 
 - **The years on the throne** settle it, slowly. Rulers already reigning when you start (or when you first load a game with this version) count as long established.
 - **Victories and defeats**: every town or castle the realm takes in a siege raises it, and every one it loses to a siege or a rebellion lowers it.
+- **War goals**: at each peace with another kingdom, a ruler who won what he went to war for gains 2, one who did not loses 2, and a defender gains 1 if the attacker went home without its [goal](war-and-peace.md#what-a-war-is-for), or loses 1 if it got it (`RtrWarGoalMetPoints`, `RtrWarGoalFailedPoints`, `RtrWarGoalHeldPoints`, `RtrWarGoalFellPoints`).
 - **The oath**: a new ruler to whom most houses [swore fealty](royal-court.md#the-oath-to-a-new-ruler) stands firmer than one most houses refused.
 - **The lords' regard**: the ruler's relation with the heads of houses.
 - **Sacred Majesty**, and the **Senate** policy in a realm of the Senate, add to it.

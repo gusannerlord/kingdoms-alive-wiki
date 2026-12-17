@@ -2,7 +2,7 @@
 
 When a siege is about to fall and you need two hundred swords by next week, the tavern is where you look. Nine sellsword companies sit in the towns of Calradia, waiting for someone rich and desperate enough to pay them. They are expensive, they take days to reach you, and they leave the day your silver runs out.
 
-These are not the tavern mercenaries of the base game, nor the loose [Unsworn](mercenary-contracts.md) who sell themselves a few at a time in taverns or roam as bands, nor the [free company](realm-affairs.md#a-free-company) that squats in a village in the affairs of your kingdom. You hire a whole company at once, under its own captain, for a fixed term.
+These are not the tavern mercenaries of the base game, nor the [detachments of the game's sellsword companies](#companies-in-the-taverns) a tavern may offer, nor the [Unsworn](mercenary-contracts.md#the-unsworn-troop-tree) who roam as outlaw bands, nor the [free company](realm-affairs.md#a-free-company) that squats in a village in the affairs of your kingdom. You hire a whole company at once, under its own captain, for a fixed term.
 
 ## The nine companies
 
@@ -128,6 +128,18 @@ Prisoners are not dead. If a company's men are captured anywhere, the company bu
 Now and then a free company is hired by a lord in need. Only clan leaders whose realm is at war and who are within a rider's reach can hire them, the most hard-pressed first (a besieged fief, a fief just lost, a realm much weaker than its enemy). A lord may hold more than one, but each he already holds weighs against his need: a second only for a fief lost lately or one of his realm or house under siege, a third only for one of his own house under siege. Nobody who sells his own swords, no landed knight and no lord shut up in a besieged place hires one.
 
 A lord only signs if, after the earnest, the whole term's pay and the blood money, for this company and those already in his pay, they would still have a great deal of gold left. In practice this means rulers and well-off houses. The AI never holds more than 4 companies at once. The lords of both sides of a [feud](factions.md#when-a-reckoning-takes-up-arms-feuds-between-houses) may hire them too once it is declared, taking turns, by the same reckoning (one who holds a company already may hire a second for the feud, not a third), but they always leave a few companies free for you. If the lord is of your realm or near you, you hear of it: *"Word on the road: ... has hired the Thornwall Company..."*. You may meet their column on the road or at sea, and if it is your enemy's, you can attack it.
+
+## Companies in the taverns { #companies-in-the-taverns }
+
+Historically a company was hired through its captain, by the detachment, not man by man. The taverns no longer sell the Unsworn: when a town's tavern changes the men it offers (as often as in the base game), in 3 of every 5 changes (fewer while men of [your own company's line](mercenary-contracts.md#a-company-of-your-own) are offered) it offers instead of its own sellswords a detachment of one of the game's own sellsword companies, such as the Ghilman, the Legion of the Betrayed, the Skolderbroda or the Company of the Golden Boar.
+
+- Any town of Calradia that is not at war with that company, a little more often a town of the land the company comes from.
+- The men are picked in the company's own troop tree as the game picks its own sellswords, mostly of the lower ranks, and in the same numbers.
+- You hire them from the tavern like the game's sellswords, and they cost what a hired sword costs. Their wage is that of their company's soldiers.
+- AI lords and caravans hire them too. Nobody at war with the company can, and you see the option greyed with the reason.
+- The town keeps its detachment until the game changes the tavern's men again, or the company goes to war with the town's realm or is gone.
+
+Turn it off with `MinorClanTavernEnabled` (the taverns offer only their own sellswords again). Numbers: `MinorClanTavernChance` (0.6), `MinorClanTavernHomeWeight` (1.5, the weight of the company's own land), `MinorClanTavernPriceFactor` (3, the price of a man against a soldier of his rank).
 
 ## Turn it off
 In the settings file, set the switch to `false`. See [Settings](../settings.md).

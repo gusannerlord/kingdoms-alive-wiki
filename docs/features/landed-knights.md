@@ -84,6 +84,17 @@ He receives the fief, gives his villages back to his lord, and becomes a house o
 
 In your own kingdom you decide: when you rule and there is land for another house, a ready landed knight appears among those who may receive the fief in the share-out.
 
+### Rising by merit {#rising-by-merit}
+
+A landed knight need not wait for land to spare. Once its house reaches **clan tier 3**:
+
+- **A castle or town as a gift.** Its own lord may give it one, in conversation or with **"Give a castle"** in Realm > Knights, or the ruler may, from the kingdom screen. The knight becomes a house of the realm in its own right and gives back the villages it held of other castles or towns. An AI lord who holds more castles and towns than is his due gives one to such a knight of his who does not think ill of him.
+- **Sworn to the ruler on his lord's word.** Such a knight may also swear to the ruler with its lord's blessing, and then stands in every share-out of the realm's castles and towns, its lord backing it, keeping its villages until a seat is its own. An AI lord gives his word if he likes the knight at 30 or more.
+- **You as the knight:** you ask your lord in person, and swear before the ruler in person, with the game's gifts to a new vassal.
+- **Your own knights** ask you first, in a journal entry, and you answer them in person. Told not yet, they ask again after 24 days.
+
+Switch: `LandedKnightRiseEnabled` (*Knights rise by merit*). Numbers: `LandedKnightRiseTier` (3), `LandedKnightIntercedeRelation` (30), `LandedKnightRiseAskAgainDays` (24).
+
 ## You as a landed knight
 
 - **Knighted as a squire**: at the end of the [squire's road](squire.md), if your house is of clan tier 2 or lower, you are made a landed knight at the dubbing: of your lord's house if it can grant a village and afford a new knight, else of his best friend's house in the realm, else of the crown; with none able, a landed knight without land (see [A village of your own](squire.md#a-village-of-your-own)).

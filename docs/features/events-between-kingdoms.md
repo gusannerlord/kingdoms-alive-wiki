@@ -96,7 +96,7 @@ The window says, for example, *"Your steward reckons that the recent incidents b
 | Neither | "Let it take its course." | "Let it take its course." | Nothing |
 | Toward peace | "Use your credit at court to have it settled quietly." | "Use your credit at court to see the gesture returned." | 15 / 40 / 100 influence |
 
-Hovering over a choice shows the cost and where things will stand afterwards, such as *"Recent incidents with the Vlandians afterwards: grievances 68/100"*. If you cannot pay the full cost, you pay all you have and the effect is smaller in proportion.
+Hovering over a choice shows the cost and where things will stand afterwards, such as *"Recent incidents with the Vlandians afterwards"*, with the grievances or goodwill out of 100 before and after (*"from grievances 42/100 to grievances 68/100"*), or *"unchanged"* or *"barely moved"*. The outcome and the news of an event say the same. If you cannot pay the full cost, you pay all you have and the effect is smaller in proportion.
 
 A choice that would change nothing is not offered: if the grievances or the goodwill are already at 100 that way, or you have no gold (as ruler, toward peace) or no influence (as a vassal) to pay with. If neither paid choice would change anything, no window opens; you only get the message.
 

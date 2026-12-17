@@ -38,11 +38,14 @@ How the causes add up:
 - **The longer the peace, the more the causes weigh.** After 30 days without a war against another kingdom, a kingdom's causes begin to count for more each day: twice as much by 52 days of peace, three times by 75 and for as long as the peace lasts. It gives no cause of its own: a neighbour it has no quarrel with stays safe however long the peace. The lords say so: *"And after so long a peace, our lords are eager for it."*
 - **The right moment.** A kingdom at peace sees its chance when a stronger neighbour holds towns it has a medium cause for and has just gone to war with someone else: those towns then weigh three times as much. Castles and lesser rights weigh as ever.
 - **Strength.** Being stronger adds a little, the more the stronger, up to as much as a weak cause at twice the other side's strength. Being weaker holds a war back, the more the weaker it is: against a side twice as strong, the risk outweighs a medium cause and nearly a strong one. A calculating ruler fears the odds a little more, a valorous one a little less. The other side's allies and the other kingdoms already at war with the attacker count against it, and a target already at war with other realms can turn only its share of its strength on a new enemy.
-- **No war without a cause.** A war with no cause at all is held back further still; a weak cause lifts that weight.
+- **No war without a cause.** A war with no cause at all is held back further still, and a weak cause lifts that weight.
+- **The weaker side counts the cost.** For a kingdom weaker than the strength it would face, the risk of the war cancels its causes in part: not at all with three quarters of that strength or more, wholly with half of it or less, more as the gap grows between, a little more for a calculating ruler and less for a valorous one. Only when declaring a war or answering a call to one, never in a war already fought, so a small kingdom that dares does not then beg for peace.
 
 And what holds a war back:
 
 - **Wars already fought.** Each war a kingdom is already fighting against another realm (its own civil war counts, a feud between its houses does not) weighs as much as a medium cause against a new one, and against answering an ally's call into one.
+- **No second war on a far stronger realm.** A kingdom already at war does not declare a new war, nor answer an ally's call to one, on a kingdom half as strong again as itself or more, counted with all its strength. A kingdom at peace may still seize its chance against one busy elsewhere. Yours alike: your vassals do not propose it and your allies do not answer your call to it, but you may still declare it yourself.
+- **An alliance** with the target (see [Alliances](#alliances)).
 - **Friendship.** A ruler on good terms with another is much less likely to attack them; friendship weighs more than hatred.
 - **Fresh from a peace.** A realm wants time between wars: for 15 days after its last peace with another kingdom it starts no new war, however strong its causes, and that weight fades to nothing by day 30. It counts from the end of any war with another kingdom, even one that ended with no peace signed, and for a realm newly made, from its making. It holds back only a war the realm would choose: not an ally's call to arms. The lords say so: *"the ink is hardly dry on our last peace, and the realm needs time before another war"*.
 - **A trade agreement** with the target, **war weariness** (see [below](#wars-that-stop-and-start-sensibly)), **feuds** among its own houses, a **tribute** it is paid by the target (see [Truce and tribute](#truce-and-tribute)), **an empty purse** (the more of its houses short of silver, the slower it is to start a war) and a **weak crown** (see [The crown and its claim](succession.md)).
@@ -97,7 +100,7 @@ The defender's goal is always to hold: **Hold {place}**, or **Hold the line** wh
 - **Armies go for it.** The attacker's lords weigh a siege of the goal's place twice as much as any other, and while the defender still holds it, their sieges of its other places weigh less; the defender's lords lean towards relieving it. While the defender besieges a place of the attacker's, defending it comes first: neither weight counts then. In a war for plunder, the attacker's lords lean towards raiding the defender's villages. A siege deep in the enemy's land weighs far less than one on the border (see [Sieges along the border](command-your-armies.md#sieges-along-the-border)).
 - **A goal met is a reason gone.** A ruler weighs his peace by the same reasons he went to war for (see [What a ruler weighs](#what-a-ruler-weighs)): once the attacker holds the place it went to war for, or the place falls into a third realm's hands, that reason no longer holds it in the war.
 - **At the table.** Keeping the goal's place is worth much more to the attacker than keeping any other place it took, and having it back is worth more to the defender that defended it (see [Towns and castles taken in the war](#what-was-taken-outside-the-goal)). Ceded by the defender from its own land, it costs it half as much as another town or castle.
-- **The end.** When the peace is made, each realm's lords judge their ruler by it, yours too if you rule: goal met, the attacker's ruler gains 3 relation with the head of every house of the realm; goal failed, they lose 3. The defender's ruler gains 2 with the head of each of their houses if the attacker failed, and loses 2 if it succeeded.
+- **The end.** When the peace is made, the goal moves each ruler's [right to rule](succession.md), in the record of the reign beside the walls won and lost, yours too if you rule: goal met, the attacker's ruler gains 2, goal failed, he loses 2. The defender's ruler gains 1 if the attacker went home without its goal, and loses 1 if it got it. It no longer moves the ruler's relation with his houses.
 
 ### Conquests held till the peace { #conquests-held-till-the-peace }
 
@@ -121,6 +124,8 @@ Every kingdom has an even share of the towns and castles on the map. Kingdoms th
 - **The right moment lasts longer** against it, and an attacker needs less of its strength alone, because the kingdoms already fighting it count too.
 - **Fear weighs strength too.** A kingdom stronger than a dominant one fears it, and resents its growth, only as much as their strengths say: a large realm with a weak army is little threat to a mightier one, and its many fiefs give the stronger side little reason to attack it. A kingdom weaker than the dominant one fears it as before. Switch: `DominanceFearWeighsStrength`.
 - **Good relations calm the fear.** The better the two ruling clans get on, the less the fear, though it never goes away entirely.
+- **Common fear.** Two kingdoms that both border a kingdom grown too large are slower to go to war with each other, the more so the larger it is: the war would only serve it. It weighs towards peace in a war under way too. Your kingdom alike, whichever of the three it is.
+- **What a realm holds** counts the towns and castles its houses hold in the hosts of their [feuds](factions.md) too, so a growing kingdom no longer seems small while its houses are at feud.
 
 Your own kingdom counts like any other.
 
@@ -140,9 +145,9 @@ Your own kingdom counts like any other.
 
 How a war stands is the game's war score, on the Diplomacy tab, and it decides how much each side of the AI gives and asks at the peace table. Its lines:
 
-- **Kills** count only the men lost in battle by lords' hosts, the same losses that make a realm weary: a slaughter of villagers or caravans gains no one ground.
+- **Net kills** count only the men lost in battle by lords' hosts, the same losses that make a realm weary: a slaughter of villagers or caravans gains no one ground.
 - **Town Sieges**, **Castle Sieges** and **Raids**, as in the base game, but in a war between kingdoms raids add **100** points at most: raiding alone can earn a tribute only against an enemy that has gained nothing in the war, and towns and castles taken count for most.
-- **Prisoners**: the lords of the enemy your side holds captive, in its parties or in its towns and castles, the enemy's ruler most of all. A lord who escapes or is freed takes his part with him.
+- **Prisoners**: the lords of the enemy your side holds captive, in its parties or in its towns and castles, the enemy's ruler most of all. A lord who escapes or is freed takes his part with him. In a civil war or a feud, the houses that lead a side (the house that leads the rising and the house it would crown, the royal house, the head house of each side of a feud) weigh more: 30 points for the head of such a house, 20 for each other lord of it, against 10 for any other lord, up to 300 in all.
 
 A war within a realm (a [civil war](civil-war.md#winning-the-civil-war) or a [feud](factions.md#when-a-reckoning-takes-up-arms-feuds-between-houses) fought in arms) also has an **Objective** line: what that war is fought for. So does a war between realms whose [goal](#what-a-war-is-for) names a town or castle: the days each side holds it. Any other war between realms is won in the field and at the walls.
 
@@ -228,7 +233,15 @@ The truce and the peace rules also bind your kingdom, whether you rule it or ser
 - **No ally is called into a lost war.** A kingdom clearly losing a war calls no ally into it: not when the war or an alliance begins, not by its council, not by you. A call already answered stands, and an overlord still comes to defend its [vassal realm](vassal-realms.md). This binds your kingdom too, if the rules bind it: an allied lord does not take up such a call in talk, your envoy is not offered that war, and a message tells you why when your council or a notice would have made the call.
 - **A crown fighting a civil war answers few calls.** A crown of the AI joins an ally's war only if it would choose that war for its realm on its own, whatever it is paid; and any crown fighting a civil war, yours too, may refuse a call at no cost in goodwill (see [Alliances in a civil war](civil-war.md#alliances-in-a-civil-war)).
 
+- **No call to a war it cannot reach.** A kingdom is called by an ally only to a war on a realm with a town or castle on its own border, one its armies could besiege (the fiefs of that realm's feud hosts count with it, and so do the called kingdom's own feud hosts while [they count as its border](command-your-armies.md#waits-deadlocks-and-raiders)). Otherwise the call is not made: not by the game when a war or an alliance begins, nor by a council, nor by you, and no goodwill is lost. Not between an overlord and its vassal kingdom.
+
 The same for your kingdom, as caller or as ally.
+
+## Alliances { #alliances }
+
+- **No war on an ally.** No kingdom may declare war on a kingdom it is allied with while the alliance holds. Your button to declare it is greyed, with the reason.
+- **No alliance with a grievance.** A kingdom with causes for war against another is slower to ally with it, and to renew the alliance when its term is over, the less so the better the rulers get on. When this stops your proposal, its button says why.
+- **Alliances can be broken.** An alliance weighs against a war on the ally. A ruler who wants that war enough all the same breaks the alliance, and both sides are told why, and none is sworn that would be broken so. As ruler you can break yours with **Break alliance** in the Diplomacy tab. The ruler who breaks it loses 30 relation with the other ruler, and neither kingdom may declare war on the other for 10 days. A trade agreement still weighs against a war on an ally.
 
 ## Terms of peace { #terms-of-peace }
 
@@ -278,11 +291,13 @@ Terms offered to you arrive by courier, as a notice on the map: it opens the sam
 
 ### Wars inside a realm { #wars-inside-a-realm }
 
+**Fair terms in points.** Peace within a realm is priced in points of the war score, as between kingdoms, with the lead of the war score as it stands: a lesser term (an heir named, a vassal realm, the fief broken over or in dispute, a claim weakened) counts 150, a greater one (the crown laid down, a vassal freed of his lord, a weak claim given up, and in a feud a peace without a pardon) 350, the greatest (independence with all the rising holds, a firm claim given up, the charter's fullest clause, and in a civil war a peace without a pardon) 500. A sum in silver paid once counts 50, 100 or 150, and none is owed while the side ahead leads by fewer than 100 points. The AI never gives nor asks more than 50 points beyond the lead.
+
 A [civil war](civil-war.md#peace-in-a-civil-war) and a [feud](factions.md#how-a-feud-ends) fought in arms end at the same table, between the crown and the rebels or between the two hosts, with terms of their own instead of tribute and land: a pardon, the crown after this reign or laid down, the charter, a realm of their own, the fief or the title in dispute, a fealty in dispute, a right weakened or given up, a vassal freed, and a sum in silver paid once. No other town or castle changes hands, and no tribute.
 
 - **Who sets terms.** The head of each side (the ruler, the rebels' leader, the head of a host) sets any terms, at no cost. A lord who does not lead his side may only put a pardon (or, in a feud, a white peace) or a modest sum in silver before its council, at the game's cost of proposing a peace.
 - **Both sides vote**, each in its own council, and each leader has the last word over his own.
-- **The AI gives only what the war score has earned, and the side ahead asks for something.** A side well ahead that holds what the war is fought over keeps it; a clear win asks at least the lighter form of the war's own stake, a crushing win the stronger form, and silver only fills out the rest.
+- **The AI gives only what the war score has earned**, by the points above. A side well ahead that holds what the war is fought over keeps it, and silver only fills out the rest.
 - **Without a pardon**, the crown or the lord who keeps his place judges those who rose against him: as traitors in a civil war, for felony in a feud.
 
 ## Vassal realms { #vassal-realms }
@@ -341,7 +356,7 @@ In the [settings file](../settings.md), set any of these to `false`:
 - `PeaceNeedsOtherSideConsent`: peace between kingdoms weighed by both sides, as above, with the other side's consent.
 - `PeaceTributeOwedEnabled`: the side ahead no longer wants less of a peace that falls short of the tribute it has earned.
 - `TributeShareLandedEnabled`: every house of a realm pays a share of its tribute, as in the base game.
-- `NoWhitePeaceBeforeWearyEnabled`: no peace for nothing in a young war within a realm, or with a house that holds no realm.
+- `NoWhitePeaceBeforeWearyEnabled`: no peace for nothing in a young war with a house that holds no realm.
 - `PeaceYoungWarEnabled`: a young war no longer weighs against its peace (numbers: `PeaceYoungWarWill`, and `PeaceBreakAwayYoungWarFactor` for a house that leaves its realm in arms).
 - `WarGoalsEnabled`: wars between realms have no goal; `WarGoalReturnsEnabled`: the towns and castles taken in the war are not given back at the peace.
 - `TruceEnabled`: the longer truce.
@@ -350,6 +365,12 @@ In the [settings file](../settings.md), set any of these to `false`:
 - `DiplomacyRulesApplyToPlayerKingdom`: the truce and peace rules also binding your kingdom.
 - `AllyLeftAloneEnabled`: an ally left alone by its caller's peace no longer seeks its own at once.
 - `NoCallWhileLosingEnabled`: no ally called into a war the caller is clearly losing.
+- `NoCallWithoutBorderEnabled`: no ally called into a war it cannot reach.
+- `WarOnAllyBarredEnabled`, `AllianceGrievanceEnabled`, `WarAllianceBrakeEnabled`: the [alliance](#alliances) rules (numbers: `AllianceGrievancePoints`, `WarAllianceBrakePoints`, `AllianceBrokenNoWarDays` 10, `AllianceBrokenRelation` 30).
+- `WarCommonFearEnabled`: the common fear of a dominant kingdom (`WarCommonFearPoints`).
+- `WarWeakRiskEnabled`: the weaker side counting the cost (`WarWeakRiskFromRatio` 0.75).
+- `WarWeakAtWarBarEnabled`: no second war on a far stronger realm (`WarWeakAtWarStrongerTimes` 1.5).
+- `WarPrisonerLeadingHousesEnabled`: the leading houses of a civil war or feud counting more as prisoners (`WarPrisonerLeadingHousePoints` 20, `WarInternalPrisonerCap` 300).
 - `HeirRelationEnabled`: heirs inheriting a random share of relations.
 - `NegotiatedPeaceEnabled`: the Terms of Peace screen; `NegotiatedPeaceAiEnabled`: no peace talks (the AI kingdoms make peace by the game's own proposals and votes instead).
 - `WarSupportExplained`: the reasons for a war or a peace on the kingdom screen.

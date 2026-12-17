@@ -15,6 +15,7 @@ The larger a kingdom grows beyond its fair share, the more ambitious and rancoro
 - A house needs less to join a plot against the crown, and less still to join a [charter or a reckoning](factions.md).
 - A house needs a smaller grudge to begin a [Reckoning](factions.md#the-reckoning-of-a-house).
 - In the greatest realms, a house in a plot against the crown holds on to it a little longer before it gives up on it.
+- **Plots come easier** (`PlotBigRealmEnabled`): a claimant may stand on better terms with the ruler and still be crowned (relation up to 20 instead of 10 at the largest), a law of blood keeps three claimants instead of two once the realm holds half again its fair share, AI lords start plots more readily, and a plot against the crown needs less of the realm's strength to rise (up to 10 points less). The same for every realm, yours too.
 
 Grievances one house holds against another do not change with the size. A kingdom that shrinks back calms down at once for what comes next; what has already happened stays.
 
@@ -48,7 +49,7 @@ Only a house with a **claim to the throne** can be a pretender. The claim belong
 - **it married into the royal house**: its head's husband or wife is close kin of the ruler;
 - **it once ruled the realm**: a house that wore this crown before, for example one deposed in an earlier civil war or one that lost the throne in a vote;
 - **the law of the realm counts it among the worthy**. Under a law that has the lords choose among the heads of houses (Senate, Acclamation, Tanistry, Shura, Thing, Feudal Elective, Veche, Rule of the Strongest; by custom, the Northern and Western Empire, Battania, the Aserai and the Nords), the three houses with the best [claim to rule](succession.md#what-makes-a-claim), besides the ruler's own, have a claim too;
-- **it is among the mightiest of the realm**. Under a law of blood and under the Kurultai (by custom, Vlandia, Sturgia, the Southern Empire and the Khuzaits), the two houses with the best claim to rule, besides the ruler's own, have a claim too;
+- **it is among the mightiest of the realm**. Under a law of blood and under the Kurultai (by custom, Vlandia, Sturgia, the Southern Empire and the Khuzaits), the two houses with the best claim to rule, besides the ruler's own, have a claim too (three in a [great realm](#great-realms-restless-lords));
 - **it holds a claim of blood** that came down to it from a [pretender](#pretenders-of-the-kings-blood) who died without the crown.
 
 The ruling house itself never plots. Every civil war the rebels win adds the deposed house to those that once ruled, so claims grow with the realm's history.
@@ -155,7 +156,7 @@ When a plot has gathered a fair part of the realm's strength, and you are a vass
 - **It never grew:** a plot that does not gather a real share of the realm in its first months comes to nothing.
 - **It stalls:** a plot that goes a long while without holding enough of the realm to rise gives up. Yours too: the journal tells you how long you have, the houses of your plot warn you when time is running short, and if it falls apart you are told why.
 - **The realm shrank (AI plots only, and only with `PlotsOnlyInLargeRealms` on):** once the kingdom has been back below "too large" for some months, it ends. By default a kingdom that shrinks does not end its plots.
-- **The leader is gone, and no house takes its lead:** the leader leaves the plot, dies, is replaced at the head of the clan, leaves the kingdom, becomes a mercenary or rides out to a feud, and the plot would crown his own house, or no house of it can lead it (see [When the leader leaves](#when-the-leader-leaves)). A leader who comes to the throne, or breaks with the realm alone, ends his plot either way.
+- **The leader is gone, and no house takes its lead:** the leader leaves the plot, dies, is replaced at the head of the clan, leaves the kingdom, becomes a mercenary, and the plot would crown his own house, or no house of it can lead it (see [When the leader leaves](#when-the-leader-leaves)). A leader who comes to the throne, or breaks with the realm alone, ends his plot either way.
 - **The pretender is gone:** the pretender's house dies out, leaves the plot, leaves the kingdom, becomes a mercenary, comes to the throne or loses its claim (see [Who it would crown](#who-it-would-crown)).
 - **The leader or the pretender is talked out of it** (by you, see below).
 
@@ -168,6 +169,10 @@ A plot that would crown another house than its leader's does not die with its le
 - An AI leader never leaves his plot by himself; he leaves it only when talked out of it, in person or by an envoy.
 
 If you knew of it you see *"The plot among the lords of {Kingdom} has come to nothing."* If you were in it and its pretender fell, you are told instead that there is no crowning that house now, and the plot falls apart; if the plot was crowning you and your house lost its claim, you are told that the lords no longer hold your house has any right to the throne.
+
+### A plot waits out a feud {#a-plot-waits-out-a-feud}
+
+A plot no longer ends, nor passes to another house, when its leader rides out to a [feud](factions.md#when-a-reckoning-takes-up-arms-feuds-between-houses). While its leader, or the house it would crown, rides in a feud host of the realm, the plot waits: no house joins it, it does not rise, strike or ask the crown to step down, and the time it has to grow does not run. Its houses may still leave it, and it still ends for any other reason. It takes up again where it left off when no house holding it is out at feud any more: the feud over, its arms laid down, the house come home. A plain member that rides out to a feud still leaves the plot. The same for you: you are warned before you ride, the Plots section says why the plot waits, and an envoy sent to win a house to it comes back with that answer.
 
 ## The rising {#the-rising}
 
@@ -239,13 +244,13 @@ A civil war is decided by the game's own **war score**, on the Diplomacy tab, as
 Nobody is ever made to take a peace, and a peace follows the course of the war:
 
 - **The first weeks.** Blood runs hot: peace may be offered, but both sides want it far less, so it takes very rich terms, or one side crushed, to end the war so soon. This fades day by day, and sooner the more one side has the better of it.
-- **Peace can be talked of.** Either side may set out terms, and the other must truly want them. So soon, no peace is made for nothing: the terms must give the side ahead something, if only a sum in silver, and while the two sides stand even there is no peace yet.
-- **The war drags on.** The lords of both sides grow weary of it, and a peace is more welcome than it was, above all to the side behind. A peace that gives the side ahead nothing is possible again.
+- **Peace can be talked of.** Either side may set out terms, and the other must truly want them.
+- **The war drags on.** The lords of both sides grow weary of it, and a peace is more welcome than it was, above all to the side behind.
 - **Both sides are sick of it.** Their lords want it ended more than they want to win it.
 
 At any time the side behind wants peace more the further behind it falls, and badly once it is crushed; the side ahead takes a peace only if it suits it, and a side close to winning more waits a little for it. A side that has lost every town and castle cannot make peace: it has lost.
 
-**At the table.** Every peace of a civil war is made on the [Terms of Peace](war-and-peace.md#terms-of-peace) screen, as between realms, with the crown on one side and the rebels on the other. Nothing comes of the war score by itself: the two sides agree each term.
+**At the table.** Every peace of a civil war is made on the [Terms of Peace](war-and-peace.md#terms-of-peace) screen, as between realms, with the crown on one side and the rebels on the other. Nothing comes of the war score by itself: the two sides agree each term. Each term has its price in points of the war score, as between kingdoms (see [Wars inside a realm](war-and-peace.md#wars-inside-a-realm)): 150, 350 or 500 by its weight, and a sum in silver 50, 100 or 150, owed only once the side ahead leads by 100 points or more.
 
 - **Where.** In the Diplomacy tab of the kingdom screen, choose the war and press **Negotiate terms** (the game's own way of proposing a peace is gone here too); or speak to the ruler of the other side in person; or, if you lead your side, send an [envoy](envoys.md) with your terms. The AI's terms reach you by courier.
 - **Who sets terms.** The head of each side (the ruler, or the rebels' leader) sets any terms, at no cost. A lord who does not lead his side may only put a pardon, or a modest sum in silver, before its council, and pays the game's influence for proposing a peace; an AI house does the same.
@@ -272,8 +277,8 @@ No tribute, and no town or castle but the one fought over, changes hands at the 
 
 ### What the AI gives and asks {#what-the-ai-gives-and-asks-in-a-civil-war}
 
-- **It gives only what the war score has earned:** little when it is somewhat behind, more when clearly behind, the most when crushed. A peace that leaves its houses to be judged is the heaviest thing it can give: only a crushed side of the AI takes it. You may always give more than the war asks of you.
-- **The side ahead asks for something.** A side well ahead that holds what the war is fought over keeps it by the terms: the fief broken over, or, in a plot to break away, the seat it rose around. A clear win asks at least the lighter form of the war's own stake (an heir or the pledged votes, the charter, a vassal realm, the fief broken over); a crushing win asks the stronger form (the crown laid down, the whole charter, independence). It asks only what the other side could give, and silver only fills out the rest. As the war drags on a side ahead asks less, but a crushing win still asks the stake. At your table the AI leader tells you what is missing: *"There will be no peace without the charter sealed whole."*
+- **It gives only what the war score has earned:** the terms nearest the lead of the side ahead, never more than 50 points beyond it. A peace that leaves its houses to be judged is the heaviest thing it can give: only a crushed side of the AI takes it. You may always give more than the war asks of you.
+- **The side ahead asks for something.** A side well ahead that holds what the war is fought over keeps it by the terms: the fief broken over, or, in a plot to break away, the seat it rose around. A greater lead asks the stronger form of the war's own stake (the crown laid down, the whole charter, independence) instead of the lighter (an heir or the pledged votes, the charter, a vassal realm, the fief broken over). It asks only what the other side could give, and silver only fills out the rest. At your table the AI leader tells you what is missing: *"There will be no peace without the charter sealed whole."*
 - **The AI makes its peace at the same table**, against you or against itself. When the side ahead is clearly the stronger it names its price; otherwise the side behind, once it wants a peace, offers the least the other side would take, what the war is about before silver, and only terms both councils would pass.
 
 **The rebels win** (by a peace in which the ruler lays down the crown, or because the crown has nothing left). The **pretender's** house becomes the ruling clan of the old kingdom, even when another house led the rising (if the pretender's house is no longer with the rebels, the rebel kingdom's ruler takes the crown instead). Every rebel house comes back into it, and the rebel kingdom disappears. The old ruler thinks much less of the new one. If that ruler was you: *"You have lost the throne of {Kingdom}. {New ruler} of the {Clan} now rules; your house remains as a vassal."* If you were the pretender and win, you are told the crown of the kingdom is yours; if you led the rising for another house, that house is crowned and you return as its vassal. The new ruler is a usurper, his claim stained for a while (see [The ruler's own claim](succession.md#the-rulers-own-claim)), and a new ruler means a new [oath of fealty](royal-court.md#the-oath-to-a-new-ruler): the houses that stayed loyal to the old crown are much less willing to swear to the winner.
@@ -326,6 +331,7 @@ It is not impossible: a kingdom with a strong grievance may still attack. In the
 - **The rebels swear no alliance.** While a civil war lasts, the realm of those who rose (by a plot, a coup, the charter, a plot to break away or a house that broke with the realm) neither offers nor accepts an alliance with another kingdom, and none can be offered to it: in the Diplomacy screen the choice is greyed with the reason. With no ally, it calls no one to its wars and is called by no one. An alliance it already held is undone when the campaign is loaded.
 - **The crown answers few calls.** A ruler of the AI fighting his own rebels answers an ally's call to war by his own judgement, not for gold: he joins only a war he would think worth fighting for his realm on its own, and mostly refuses, however well paid. Nothing is paid when he refuses. When you call such a crown, you are told if it will not answer; an [envoy](envoys.md) sent to ask it is not offered that war. He is never barred from answering, and he may still call his own allies, against the rebels too, and make new alliances.
 - **Refusing costs nothing.** While a crown fights its own civil war, turning down an ally's call costs it no goodwill with the ally, for you and the AI alike. If you wear that crown, you still choose whether to answer. If your realm is that crown and the AI rules it, its ruler may refuse whatever the council said, and you are told. The calls between an overlord and its [vassal realm](vassal-realms.md) are not touched.
+- **Allies give back what they take from rebels.** A town or castle of a kingdom's own land that its ally, vassal kingdom or overlord takes from the rebels of its civil war goes back to that kingdom an hour later (once any siege of it is lifted), and the lords of the kingdom that would take it count such a siege at half its worth. Not a place the rebels took from another kingdom, nor in a civil war already under way when an older save is loaded. Your kingdom alike, and you are told as you lay such a siege. Switch: `CivilWarAllyFiefsBackEnabled`.
 
 ## Your part in it
 
@@ -467,7 +473,9 @@ In the settings file (see [Settings](../settings.md)):
 - `PretenderInheritEnabled` to `false`: a pretender's claim dies with them.
 - `InternalWarScoreEnabled` to `false`: civil wars and feuds keep the base game's war score, with no Objective line and the peace open from early on with the other side's consent.
 - `WarPrisonersLineEnabled` to `false`: no Prisoners line in the war score.
-- `NoWhitePeaceBeforeWearyEnabled` to `false`: a white peace may be made as soon as peace can be talked of.
+- `WarPrisonerLeadingHousesEnabled` to `false`: only the ruler of a side counts 30 as a prisoner.
+- `PlotBigRealmEnabled` to `false`: plots come no easier in a great realm.
+- `CivilWarAllyFiefsBackEnabled` to `false`: an ally keeps what it takes from your rebels.
 - `CivilWarOutsideRestraintEnabled` to `false`: other kingdoms treat a war against either side of a civil war like any other war.
 - `CivilWarNoAllianceEnabled` to `false`: the rebels of a civil war may make alliances as in the base game; `CivilWarCallReluctanceEnabled` to `false`: a crown in a civil war answers its allies' calls, and pays for refusing one, as in the base game.
 - `RuptureJoinEnabled` to `false`: a house that breaks with the realm rises alone; `RuptureRejoinEnabled`: houses that stayed home do not weigh it again during the war; `RuptureElectionEnabled`: the rebels of a house that broke away crown the house with the best right, with no vote.

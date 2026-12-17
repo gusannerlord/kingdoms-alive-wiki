@@ -202,12 +202,46 @@ This part changes how every AI lord and army wages war. It plays by the same rul
 
 - **They see as you do.** In the base game a lord reacts only to what is within a short fixed distance, shorter than what you see by day, and scouting never helps. Now each lord sees what your party would see in their place: less at night and in forests, more with a good scout. An army sees with the eyes of every party riding in it, yours included.
 - **They lift sieges they cannot win.** A besieger who sees a relief coming, or defenders too strong for them, lifts the siege instead of dying at the walls, once the danger outweighs the camp. A siege all but won (the garrison nearly gone) is kept unless the danger is far greater than the camp. A camp that sees itself losing a battle at the walls breaks off and leaves; if you ride in an AI lord's army, you go with it. They do not start a siege they would lift at once, and they remember an enemy lord they saw ride into the place while that lord stays nearby.
-- **They take refuge.** A lord fleeing a stronger host (they stand their ground against one about as strong as they are, a brave lord a little sooner, a cautious one a little later) rides into the nearest fortress of a friendly realm they can reach first, instead of running across the map. They stay inside while the host is in sight, and lay no siege it could reach until it is far, weaker or gone. Not your clan, and not lords riding in an army.
-- **They hunt armies they can catch.** An AI army may ride at an enemy army it sees, when it is at least as strong but not so much stronger that the enemy would only run, and only if it can catch it before long. Your army is fair game if you lead one, and so are armies still gathering and armies besieging a third realm.
-- **A relief waits out of reach.** Lords riding to relieve a place gather a few hours' march from the besiegers' camp until they are strong enough, instead of right beside it. If the place is yours, or you are inside it, word reaches you that the relief waits and why.
+- **They take refuge.** A lord fleeing a stronger host (they stand their ground against one about as strong as they are, a brave lord a little sooner, a cautious one a little later) rides into the nearest fortress of a friendly realm they can reach first, instead of running across the map. They lay no siege the host they fled could reach until it is far, weaker or gone. Not your clan, nor a single lord riding in an army. How long they stay is told under [Refuges](#refuges).
+- **They hunt armies they can catch.** An AI army may ride at an enemy army it sees from 95% of its strength, but not when it is so much stronger that the enemy would only run, and only if it can catch it before long (see [Chases](#chases)). Your army is fair game if you lead one, and so are armies still gathering and armies besieging a third realm.
+- **A relief waits out of reach.** Lords riding to relieve a place gather a few hours' march from the besiegers' camp until they are strong enough, instead of right beside it. They ride on once they are as strong as the besiegers. If the place is yours, or you are inside it, word reaches you that the relief waits and why.
 - **An army waits for its siege.** An army whose best siege it set aside for the enemy hosts about the place holds where it is instead of breaking up idle, while that siege stays worth more than anything else it could do. It spends no influence to keep together meanwhile: its cohesion running out, or its food, still ends a wait that lasts too long. You hear when one of your realm's armies holds, or breaks up without doing anything: from its leader if you ride with it, otherwise from the realm's Marshal or its ruler.
 - **They call more lords.** An AI army set on a siege or on relieving one of its places, but too weak for it, calls free lords nearby, a few at a time, paying the influence as you would. If you ride in that army, its leader tells you when they send for more lords, and why. It never calls while its own men are worn down well below full strength (a relief waiting out of reach may be a little more worn).
 - **The army leader tells you why.** Riding in an AI army, you hear from its leader why they lift a siege, break off a battle, ride at an enemy army or let one go. When an enemy army turns toward the army you lead or ride in, your scouts ride in to warn you. A line on screen tells you when a siege is lifted for fear of a relief and your realm is on either side.
+
+### Refuges { #refuges }
+
+- **They stay until the danger passes.** A lord or AI army that took refuge from a stronger host stays in that town or castle (or keeps riding into it) while the host is more than it would face and still near enough to catch it, with a margin so it does not ride in and out at the edge. There is no limit in days. It does not stay once the host lays siege to another place and is not coming at it, nor while the host is shut in a place under siege.
+- **They leave sooner for a good reason.** To relieve a besieged town or castle of its own realm, or to find food when short of it with none to buy there, and only by a road that does not pass within the host's reach. The stay also ends when the refuge is besieged or lost, or another order sends it elsewhere.
+- **Called from a refuge.** A lord in refuge, or fleeing, still answers a call to an army, yours or an AI lord's, and is its member at once, but waits behind his walls until the host he fears is gone, or the army is close by and a match for it with him. If he still waits when the game stops waiting for an army's members (three days), he is let go from that army and is not called into it again while it stands. The army screen says why when you try.
+- If you ride in an army that stays in refuge, its leader tells you, and once it is out of the walls, why it rode out.
+
+### No more dithering { #no-more-dithering }
+
+- **An army keeps the place it rides to**, or stays in, unless another visit is worth half again as much, or the place is lost, besieged or of no more use. A siege, a defence, a raid or a chase still comes first.
+- **A waiting army holds on the border.** An army waiting for its siege rides to its realm's nearest town or castle on the border with an enemy (by the real road, by land or by sea), never one near a stronger enemy host, and stays put there instead of idling deep in enemy land. A wait ends before the army's cohesion would run out (within 3 days), so it turns to something else instead of falling apart.
+- **A barred place stays barred, then opens with a margin.** A town or castle an AI lord found too dangerous to besiege stays barred for a day after he last saw it so, and longer while the lords who barred it stay inside. It becomes worth a siege again only when his side is 15% stronger than the danger there. An army waiting on that place wears the margin down by 5% a day after 2 days, until it only needs to be as strong as the danger.
+- **Never deeper than a barred place.** An AI lord does not besiege a town or castle deeper in enemy land than one the enemy hosts bar him from. Only an order to take a place, from you as ruler or Marshal, goes past it.
+- **Own lands first, among equals.** Between sieges about as good, an AI lord leans to a town or castle of his realm's culture or his own, of his faith, or one his realm lost to the enemy: up to 40% more worth, never a siege beyond his strength.
+- **No memory of old defeats.** An army no longer keeps away from a place for months because it was once driven from it. A host that made the realm lift a siege keeps that place barred only while it can still come back to it.
+- **Garrisons sally as the game sends them.** A besieger counts the garrison and the lords inside as riding out against him only when the game would truly send them out to help a relief (those inside and the relief together more than 1.5 times his army).
+- **Leave sieges his side has in hand.** An army no longer lifts its own siege for a place its side already besieges five to one or more.
+- **No ride back to an empty garrison.** A lord or army whose men the game left none of in a garrison on his last visit is not drawn straight back to it.
+- **Hungry armies keep their ride for food.** An army short of food, riding to a town of its realm to buy some, keeps that ride unless something clearly worth more comes up.
+
+### Chases { #chases }
+
+An AI army chases an enemy army it has not been chasing only if it is clearly faster (by a tenth), and only if that army could not ride into a town or castle not at war with it before the hunter reaches its gate. An army standing still in the field, or riding toward it, is chased whatever its speed (never one laying siege), and so is an army raiding a village. It does not chase too deep into enemy land, and it no longer takes the game's own chase of an army it has just judged out of reach. If you ride in the army, its leader tells you when he lets one go and why.
+
+### Waits, deadlocks and raiders { #waits-deadlocks-and-raiders }
+
+- **Waiting armies call lords.** An army waiting for its siege calls the free lords nearby: up to 95% of the enemy army about the place if it stands in the open (and the hunt decides from there), or else enough to lay siege without having to lift it, never more than 1.2 times the danger.
+- **Blocked armies break the deadlock.** When two AI armies at war each wait inside a town or castle, each held back by the other, after 2 days each decides in turn: it lays siege if it is strong enough, waits 2 more days for the lords it called, or rides out to raid an enemy village within a day's ride to draw the other out.
+- **Hunt armies that raid.** An enemy army raiding a village stands still, so an AI army may ride at it by the hunt's usual rules, whatever its speed. A lone lord raiding is left to the game.
+- **Raiders are fought in the field.** When an army falls on an enemy army raiding a village, with no one else defending it yet, the raid stops and the two fight a field battle instead of a fight in the village. The same holds when you lead an army or ride in one. Lone lords keep the game's own village battle.
+- **Call lords against raiding armies.** An AI army within a day's ride of a village of its realm that an enemy army is raiding calls free lords nearby, up to 1.2 times the raiders. Only against a real army, never a lone party or a small band.
+- **Feud hosts are the realm's border.** The towns and castles of a realm's [feud hosts](factions.md) count as its own when its lords weigh a siege, while it still holds a town or castle of its own, and so do they for whether an ally can call it to a war.
+- **The Warden's Riders lead no army.** The Riders of the [Warden](royal-court.md#the-wardens-riders) join no army and raise none, so the realm's other lords raise its hosts.
 
 ### Sieges along the border { #sieges-along-the-border }
 
@@ -259,5 +293,12 @@ Smarter warlords (`PrudenceEnabled`, on by default) and its pieces:
 - `PrudenceReliefWaitEnabled`: the relief waiting out of reach.
 - `PrudenceRallyEnabled`: calling more lords.
 - `PrudenceArmyWaitEnabled`: armies waiting for their siege.
+- `PrudenceRefugeJoinEnabled`: a lord in refuge waits behind his walls before riding to an army that called him.
+- `PrudenceRefugeHoldEnabled`: staying in refuge until the danger passes.
+- `PrudenceAimKeepEnabled`, `PrudenceArmyWaitBorderEnabled`, `PrudenceArmyWaitThoughtEnabled`, `PrudenceArmyWaitCohesionEndEnabled`, `PrudenceFoodRideKeepEnabled`: [no more dithering](#no-more-dithering).
+- `PrudenceNeverDeeperEnabled`, `PrudenceDeeperHoldEnabled`, `PrudenceShutReopenEnabled`, `PrudenceShutReopenWearEnabled`: barred places.
+- `PrudenceCampSallyJoinEnabled`, `PrudenceAllySiegeSameRuleEnabled`, `GarrisonPullCutEnabled`, `HomeLandsEnabled`: sieges and garrisons.
+- `PrudenceHuntSlowerPreyEnabled`, `PrudenceHuntRuleGameChaseEnabled`: [chases](#chases).
+- `PrudenceRallyWaitEnabled`, `PrudenceArmyWaitBlockEnabled`, `PrudenceHuntRaidersEnabled`, `PrudenceRaidFieldBattleEnabled`, `PrudenceRallyRaidReliefEnabled`, `FeudHostSiegeBorderEnabled`: [waits, deadlocks and raiders](#waits-deadlocks-and-raiders).
 
 And `SiegeFrontierEnabled`: sieges deep in the enemy's land weighed as any other.
