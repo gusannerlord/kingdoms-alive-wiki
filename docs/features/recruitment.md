@@ -3,7 +3,7 @@
 In the base game, men are a resource that refills by itself: any lord, or you, can ride into any village, buy whoever is waiting and ride out again, and the village never notices. With Kingdoms Alive, soldiers come from the land and belong to it. A village's young men owe their service to the lord of that land, a thriving place sends more of them than a poor one, every man raised is missed at home, the best of them wait for their own lord, and a veteran is made on campaign, not bought at the well.
 
 !!! note "Off by default"
-    Since 2.9.0, recruitment by the land is **off** for a new install: recruitment, perks and garrisons are then the base game's, the castles have no muster masters, and conquered lands give their men as in the base game. If you played an earlier version, your setting is kept. To turn it on: **Options > Mod Options > Kingdoms Alive > Recruitment by the land**, or set `"RecruitmentEnabled": true` in `CampaignImprovements.json` (see [Settings](../settings.md)). It applies the next time you start the game.
+    Since 2.9.0, recruitment by the land is **off** for a new install: recruitment, perks and garrisons are then the base game's, the castles have no muster masters, and conquered lands give their men as in the base game. If you played an earlier version, your setting is kept. To turn it on: **Options > Mod Options > Kingdoms Alive > Troops and armies > Recruitment by the land**, or set `"RecruitmentEnabled": true` in `CampaignImprovements.json` (see [Settings](../settings.md)). It applies the next time you start the game.
 
 Turned on, the same rules hold for you, the lords of the AI and the garrisons alike.
 

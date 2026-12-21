@@ -427,5 +427,3 @@ In the [settings file](../settings.md), set to `false`:
 - `FactionsInAiRealms`: factions in the AI kingdoms;
 - `ReckoningSmallRealmEnabled`: a small realm sparing its houses in a reckoning's hearing;
 - `RealmAffairsTalkEnabled`: asking a lord what is happening in the realm; `HouseTalkEnabled`: asking a lord about his house.
-
-With Mod Configuration Menu, the warning before a feud is **Rumours and an ultimatum before a feud** and the crown's judgment **Rights judged by the crown**, under **Mod Options > Kingdoms Alive**.
