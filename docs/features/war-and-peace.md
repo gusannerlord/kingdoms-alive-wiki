@@ -104,7 +104,7 @@ The defender's goal is always to hold: **Hold {place}**, or **Hold the line** wh
 
 ### Conquests held till the peace { #conquests-held-till-the-peace }
 
-In a war between realms, a town or castle taken from the enemy stays in the hands of the crown while that war lasts. No vote shares it out, the council is not asked to take it from its holder, nobody claims it at court or by decree, it cannot be bartered away, and the button for it in the kingdom screen is greyed with the reason. Once peace is made with that enemy, or that realm is no more, what the peace gives back goes straight back (see [Towns and castles taken in the war](#what-was-taken-outside-the-goal)), and the council votes on the rest as usual. Your realm too, your own conquests included if you rule it. In a campaign saved with an earlier version, what was already open to a vote is voted on as before.
+In a war between realms, a town or castle taken from the enemy stays in the hands of the crown while that war lasts. No vote shares it out, the council is not asked to take it from its holder, nobody claims it at court or by decree, it cannot be bartered away, and the button for it in the kingdom screen is greyed with the reason. **Won back in the same war.** A town or castle a house loses by siege to that enemy, and that its realm takes back from the same enemy while the war lasts, goes back to that house within the hour, with no vote and no holding back, if the house is still in the realm under a living head (not a sellsword's nor a landed knight's): *"{Fief}, lost to the {enemy} in this war, has been won back, and goes back to the {clan}, who held it."* A place the crown was holding as a conquest when it was lost belongs to no house and is held again. Once peace is made with that enemy, or that realm is no more, what the peace gives back goes straight back (see [Towns and castles taken in the war](#what-was-taken-outside-the-goal)), and the council votes on the rest as usual. Your realm too, your own conquests included if you rule it. In a campaign saved with an earlier version, what was already open to a vote is voted on as before.
 
 ## Less piling on { #less-piling-on }
 
@@ -196,7 +196,7 @@ Two kingdoms at war hold talks every few days.
 
 1. **At each round, terms one side would put and the other would take** go at once to both councils. An AI kingdom with a council puts and takes terms by its council: what its lords would vote for, even when its ruler's own reckoning says no; a realm of a single house, by its ruler. When a council carries terms its ruler would not have chosen, he says so: *"It is not the peace I wanted, but my council will have it, and I will not stand against them."* When the ruler's last word over his houses decides it, he says that instead.
 2. Otherwise, **rounds three days apart**: in the first, each side asks the best for itself it would still take; in the second, each gives up half of what it was holding back; in the third, each makes its last offer.
-3. **No agreement**: the talks break off for 15 days, or until the war changes.
+3. **No agreement**: the talks break off for 12 days, or until the war changes. Terms refused or voted down wait 12 days too, in every war, between kingdoms and inside a realm alike, for you and the AI. While you wait, **Negotiate terms** is greyed and says how many days are left (*"Terms between you were refused recently. You can send new terms in 5 days."*); lords and envoys say the same.
 4. **A change of the war** (a front opened or closed for either side, a town or castle taken in this war that changes hands, a ruler taken captive or freed, an ally in or out, the war score moving to another tier) brings the next round the next day, without waiting the three days, and opens talks that broke off (no sooner than 3 days after they broke off).
 
 You are told when talks open and when they end, for your own wars always, and for the others' at most once a day.
@@ -289,6 +289,10 @@ Terms offered to you arrive by courier, as a notice on the map: it opens the sam
 
 **A house that holds no realm** (yours or the AI's) makes its peace with a realm on the same screen, face to face: a white peace, or gold paid once, never land or tribute. Its head decides for it, and the realm votes in its council. While the war is young the house must pay for its peace; once the war has dragged on, a white peace is possible, and a realm may pay a house to end it.
 
+### A captive does not negotiate { #a-captive-does-not-negotiate }
+
+A ruler or head of a house held captive never sets or answers terms of peace, in any war: between kingdoms, in a civil war, in a feud, or for a house with no realm. His **regent** speaks for him (see [A regent for a captive ruler](royal-court.md#a-regent-for-a-captive-ruler)); with no regent, the head of the strongest house of his side, by its council, and his own house has the last word over the vote. The same holds for you: held captive, terms sent to you are answered by your realm as the AI would answer them, by your regent or your council; your clan votes and pays as an AI ruling house would; and you are told what was signed or refused in your name, and why. Fealty and the crown can still be asked of and given to a realm whose ruler is held, and his regent or council answer. Once he is free, everything is his again at once. When the AI turns down a plain peace, it says the real reason.
+
 ### Wars inside a realm { #wars-inside-a-realm }
 
 **Fair terms in points.** Peace within a realm is priced in points of the war score, as between kingdoms, with the lead of the war score as it stands: a lesser term (an heir named, a vassal realm, the fief broken over or in dispute, a claim weakened) counts 150, a greater one (the crown laid down, a vassal freed of his lord, a weak claim given up, and in a feud a peace without a pardon) 350, the greatest (independence with all the rising holds, a firm claim given up, the charter's fullest clause, and in a civil war a peace without a pardon) 500. A sum in silver paid once counts 50, 100 or 150, and none is owed while the side ahead leads by fewer than 100 points. The AI never gives nor asks more than 50 points beyond the lead.
@@ -298,7 +302,7 @@ A [civil war](civil-war.md#peace-in-a-civil-war) and a [feud](factions.md#how-a-
 - **Who sets terms.** The head of each side (the ruler, the rebels' leader, the head of a host) sets any terms, at no cost. A lord who does not lead his side may only put a pardon (or, in a feud, a white peace) or a modest sum in silver before its council, at the game's cost of proposing a peace.
 - **Both sides vote**, each in its own council, and each leader has the last word over his own.
 - **The AI gives only what the war score has earned**, by the points above. A side well ahead that holds what the war is fought over keeps it, and silver only fills out the rest.
-- **Without a pardon**, the crown or the lord who keeps his place judges those who rose against him: as traitors in a civil war, for felony in a feud.
+- **Without a pardon**, the crown or the lord who keeps his place judges those who rose against him: as traitors in a civil war, for felony in a feud. In a civil war where the crown keeps its throne, AI rebels who would be judged hold out for a pardon: they give and take no terms without one unless the crown is crushingly ahead (500 points or more). At your table, as the crown, a peace without a pardon is greyed with that reason. An AI crown may still refuse a peace with a pardon, and the war goes on.
 
 ## Vassal realms { #vassal-realms }
 
@@ -352,6 +356,8 @@ In the [settings file](../settings.md), set any of these to `false`:
 - `WarAmbitionEnabled`: causes weighing more after a long peace.
 - `WarAfterLongPeaceEnabled`: the ruler looking for a war after a long peace; `WarLongQuietEnabled`: a realm restless after a long quiet.
 - `WarConquestHeldTillPeaceEnabled`: conquests held by the crown till the peace.
+- `WarRecoveredToOwnerEnabled`: a town or castle won back in the same war going back to its house.
+- `RebelsSeekPardonEnabled`: AI rebels holding out for a pardon.
 - `WarPrisonersLineEnabled`: the Prisoners line of the war score.
 - `PeaceNeedsOtherSideConsent`: peace between kingdoms weighed by both sides, as above, with the other side's consent.
 - `PeaceTributeOwedEnabled`: the side ahead no longer wants less of a peace that falls short of the tribute it has earned.

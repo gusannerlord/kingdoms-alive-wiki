@@ -45,7 +45,7 @@ A house that never comes to the hall, and had no good reason to stay away for mu
 In the town or castle, **Attend the assembly** takes you to the hall, which tells you who presides, what is before the court and how many days are left. From there:
 
 - **Lay a petition before the crown**, **Bring an accusation before the crown**, **Ask the crown to make good a wrong it did your house** (see [The cases](#the-cases)).
-- **Speak for a house in its case**: stand with one side of a case still to be heard. Your word counts like that of any house in the hall, if you are there when it is heard.
+- **Speak for a house in its case**: stand with one side of a case still to be heard. Your word counts like that of any house in the hall, if you are there when it is heard. Each case is listed with the two houses and its kind (petition, plea, accusation, plot charge, account, reckoning); the details are in its hint.
 - **Speak against the khan** (at a kurultai) and **Step onto the sand of the arena** (a trial by combat at a thing).
 - **Go to the lord's hall** to talk to the lords there (see [Talk in the hall](#talk-in-the-hall)).
 - **Stay at the assembly**: let the hours pass among the houses. Time runs as in the game's own wait, and **the wait stops by itself** and brings you back to the assembly when something new opens for you: the roll of the court is drawn, tomorrow's case is set and the lords can still be swayed, your own case is called, the ruler waits for you in the hall, a window of the assembly is put before you, or an option of the menu becomes usable. A line says what is new. When the assembly rises, you are back in the town or castle.

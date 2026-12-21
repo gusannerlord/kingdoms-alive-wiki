@@ -64,13 +64,15 @@ The window waits until you are free (not in a battle, a conversation or captivit
 
 ### After a bad event
 
-| Choice | Cost | Effect |
-|---|---|---|
-| *"Make amends: send X denars to {leader}."* | **2,000 denars × the other clan's tier**, paid to their leader. If you cannot afford it: **20 influence** instead (*"Make amends: spend 20 influence at court on it."*). With neither, the choice reads *"Make amends... but you have neither the gold nor the influence for it."* and does nothing. | Gets back **half** of what you lost (rounded up). |
-| *"Let it be. Words would only make it worse."* | Nothing | The relation stays where the event left it. |
-| *"Answer in kind, and make sure the whole realm hears of it."* | Nothing | You lose **another half** of the loss, and the other clan loses **10 renown**. |
+| Choice | Effect |
+|---|---|
+| *"Demand amends of {leader}: a word of regret before witnesses, and silver for the wrong."* | The other head decides, by his character. He gives way **40%** of the time, **+15%** for each level of his Honor (less if dishonourable), **+0.5%** for each point of his relation with you, **+10%** for each tier your clan stands above his (less if below), between 5% and 95%. If he gives way, he pays **2,000 denars × his clan's tier**; if he has not got it, **20 of his clan's influence** passes to yours; with neither, what denars he has, or only words. And you get back **half** of what you lost (rounded up). If he refuses, you lose **3** more. The hint shows the chance, what he would pay and where your relation would stand either way. |
+| *"Let it be. Words would only make it worse."* | The relation stays where the event left it. |
+| *"Answer in kind, and make sure the whole realm hears of it."* | You lose **another half** of the loss, and the other clan loses **10 renown**. |
 
-Example: an insult at table costs you −12 with a tier 4 clan. Making amends costs 8,000 denars and brings you back 6 points, to −6 overall. Answering back takes you to −18, and they lose 10 renown.
+Example: an insult at table costs you −12 with a tier 4 clan, the same tier as yours, whose head is honourable (Honor 1) and now stands at −12 with you. He gives way 40 + 15 − 6 = 49% of the time: then 8,000 denars come to you and you are back to −6 overall. If he refuses, you stand at −15. Answering back takes you to −18, and they lose 10 renown.
+
+**Between two clans of the AI** the wronged clan demands amends by the same rule, when the other is at least 50% likely to give way; you hear of it in your kingdom: *"The {clan} demanded amends of the {clan}, and the {clan} gave way."* (or *"...and was refused."*).
 
 ### After a good event
 
@@ -84,9 +86,9 @@ The +60 / −60 cap only limits the event itself, not your answer.
 ## Tips
 
 - Your neighbours matter most: they are picked twice as often, for better or worse.
-- Making amends with a powerful clan costs more (higher tier), but a lord with Clan Strength of 1,000 or more and a grudge against the ruler is exactly the kind who starts plots. Keep them sweet if you rule, and keep them close if you plan to plot.
+- A clan of higher tier than the offender's gets its amends more often, and an honourable head gives way more readily than a dishonourable one. A refused demand makes the quarrel a little worse.
 - Answering back is free and hurts their renown, but it makes the quarrel half as bad again.
 
 ## Turn it off
 
-In the settings file, set `ClanEventsEnabled` to `false`: no more events between clans. See [Settings](../settings.md).
+In the settings file, set `ClanEventsEnabled` to `false`: no more events between clans. `ClanEventAiAmendsEnabled` to `false`: clans of the AI do not demand amends of each other. See [Settings](../settings.md).
