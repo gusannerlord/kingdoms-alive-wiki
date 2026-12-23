@@ -1,0 +1,3390 @@
+{
+ "sources": {
+  "rogers1": {
+   "short": "Rogers I",
+   "author": "J. E. Thorold Rogers",
+   "title": "A History of Agriculture and Prices in England, vol. I",
+   "year": "1866",
+   "link": "https://archive.org/details/historyofagricul01rogeuoft",
+   "taken": "Averages of English farm accounts from 1259: animals, wool, hides, leather, salt, iron, steel, wine, oil, pepper.",
+   "page_link": "https://archive.org/details/historyofagricul01rogeuoft/page/n{n}",
+   "pages": {
+    "170": 190,
+    "361": 381,
+    "362": 382,
+    "363": 383,
+    "395": 415,
+    "402": 422,
+    "427": 447,
+    "451": 471,
+    "472": 492,
+    "473": 493,
+    "484": 504,
+    "489": 509,
+    "593": 613,
+    "632": 652,
+    "635": 655
+   }
+  },
+  "rogers2": {
+   "short": "Rogers II",
+   "author": "J. E. Thorold Rogers",
+   "title": "A History of Agriculture and Prices in England, vol. II",
+   "year": "1866",
+   "link": "https://archive.org/details/cu31924052143736",
+   "taken": "The single purchases behind his averages: clothes, shoes, saddles, tools, knives, and a page of arms with the 1308 inventory of Framlingham castle.",
+   "page_link": "https://archive.org/details/cu31924052143736/page/n{n}",
+   "pages": {
+    "532": 553,
+    "537": 558,
+    "540": 561,
+    "541": 562,
+    "559": 580,
+    "566": 587,
+    "567": 588,
+    "568": 589,
+    "569": 590,
+    "570": 591,
+    "571": 592,
+    "572": 593,
+    "573": 594,
+    "574": 595
+   }
+  },
+  "riley": {
+   "short": "Riley",
+   "author": "H. T. Riley (editor)",
+   "title": "Memorials of London and London Life in the XIIIth, XIVth and XVth Centuries",
+   "year": "1868",
+   "link": "https://archive.org/details/b2485881x",
+   "taken": "Goods valued or bought in London: knives, hoods, furred robes, battle-axes in a shop, silver plate.",
+   "page_link": "https://archive.org/details/b2485881x/page/n{n}",
+   "pages": {
+    "109": 194,
+    "199": 284,
+    "284": 369,
+    "350": 435,
+    "351": 436
+   }
+  },
+  "lysons": {
+   "short": "Windsor roll 1278",
+   "author": "S. Lysons (editor)",
+   "title": "Copy of a roll of purchases made for the tournament of Windsor Park, in the sixth year of King Edward the First, in Archaeologia, vol. XVII",
+   "year": "1814",
+   "link": "https://archive.org/details/archaeologiaormi17sociuoft",
+   "taken": "Purchases of 1278 for a royal tournament: saddles, leather armor, leather helmets, furs, padded caps.",
+   "page_link": "https://archive.org/details/archaeologiaormi17sociuoft/page/n{n}",
+   "pages": {
+    "300": 370,
+    "302": 372,
+    "305": 375,
+    "306": 376,
+    "307": 377,
+    "308": 378
+   }
+  },
+  "swinfield": {
+   "short": "Swinfield",
+   "author": "J. Webb (editor)",
+   "title": "A Roll of the Household Expenses of Richard de Swinfield, Bishop of Hereford, 1289-1290",
+   "year": "1854",
+   "link": "https://archive.org/details/arollhouseholde00webbgoog",
+   "taken": "A larder knife and a furred cap.",
+   "page_link": "https://archive.org/details/arollhouseholde00webbgoog/page/n{n}",
+   "pages": {
+    "57": 75,
+    "114": 132,
+    "184": 202
+   }
+  },
+  "richard": {
+   "short": "Richard, Artois",
+   "author": "J.-M. Richard",
+   "title": "Une petite-nièce de Saint Louis: Mahaut, comtesse d’Artois et de Bourgogne (1302-1329)",
+   "year": "1887",
+   "link": "https://archive.org/details/unepetiteniecede00rich",
+   "taken": "The accounts of the counts of Artois: war horses, saddles, helmets, a mail shirt, a noble sword, furs, gold crowns.",
+   "page_link": "https://archive.org/details/unepetiteniecede00rich/page/n{n}",
+   "pages": {
+    "123": 140,
+    "124": 141,
+    "126": 143,
+    "127": 144,
+    "128": 145,
+    "172": 189,
+    "176": 193,
+    "188": 205,
+    "225": 242,
+    "230": 247,
+    "387": 404
+   }
+  },
+  "gay1": {
+   "short": "Gay I",
+   "author": "V. Gay",
+   "title": "Glossaire archéologique du Moyen Âge et de la Renaissance, vol. I",
+   "year": "1887",
+   "link": "https://archive.org/details/glossairearcho01gayv",
+   "taken": "Dated extracts from accounts: crossbows, bolts, gauntlets, mail collars.",
+   "page_link": "https://archive.org/details/glossairearcho01gayv/page/n{n}",
+   "pages": {
+    "42": 53,
+    "282": 293,
+    "761": 772,
+    "788": 799
+   }
+  },
+  "gay2": {
+   "short": "Gay II",
+   "author": "V. Gay and H. Stein",
+   "title": "Glossaire archéologique du Moyen Âge et de la Renaissance, vol. II",
+   "year": "1928",
+   "link": "https://archive.org/details/glossairearcho02gayv",
+   "taken": "Dated extracts from accounts: shields bought in Limoges, war saddles.",
+   "page_link": "https://archive.org/details/glossairearcho02gayv/page/n{n}",
+   "pages": {
+    "2": 21,
+    "340": 359,
+    "387": 406
+   }
+  },
+  "schafer1911": {
+   "short": "Papal accounts 1316-34",
+   "author": "K. H. Schäfer (editor)",
+   "title": "Die Ausgaben der Apostolischen Kammer unter Johann XXII.",
+   "year": "1911",
+   "link": "https://archive.org/details/dieausgabendera00schgoog",
+   "taken": "The spending of the papal court from 1316 to 1334: armor, lances, crossbows, shields, silk, meat, fish, poultry, gold crowns.",
+   "page_link": "https://archive.org/details/dieausgabendera00schgoog/page/n{n}",
+   "pages": {
+    "58": 226,
+    "62": 230,
+    "63": 231,
+    "64": 232,
+    "65": 233,
+    "66": 234,
+    "70": 238,
+    "71": 239,
+    "75": 243,
+    "76": 244,
+    "81": 249,
+    "82": 250,
+    "86": 254,
+    "89": 257,
+    "91": 259,
+    "99": 267,
+    "201": 369,
+    "223": 391,
+    "233": 401,
+    "237": 405,
+    "320": 488,
+    "334": 502,
+    "340": 508,
+    "342": 510,
+    "344": 512,
+    "345": 513,
+    "346": 514,
+    "347": 515,
+    "349": 517,
+    "391": 559,
+    "430": 598,
+    "464": 632,
+    "468": 636,
+    "477": 645
+   }
+  },
+  "schafer1914": {
+   "short": "Papal accounts 1335-62",
+   "author": "K. H. Schäfer (editor)",
+   "title": "Die Ausgaben der Apostolischen Kammer unter Benedikt XII., Klemens VI. und Innocenz VI. (1335-1362)",
+   "year": "1914",
+   "link": "https://archive.org/details/dieausgabendera00churgoog",
+   "taken": "The spending of the papal court from 1335 to 1362: crossbows, plate armor, plate barding, silk, velvet, cheese, fish, meat, dates.",
+   "page_link": "https://archive.org/details/dieausgabendera00churgoog/page/n{n}",
+   "pages": {
+    "28": 49,
+    "29": 50,
+    "47": 68,
+    "53": 74,
+    "54": 75,
+    "62": 83,
+    "79": 100,
+    "86": 107,
+    "96": 117,
+    "97": 118,
+    "98": 119,
+    "100": 121,
+    "103": 124,
+    "107": 128,
+    "124": 145,
+    "142": 163,
+    "143": 164,
+    "146": 167,
+    "149": 170,
+    "150": 171,
+    "161": 182,
+    "165": 186,
+    "187": 208,
+    "188": 209,
+    "209": 230,
+    "216": 237,
+    "222": 243,
+    "244": 265,
+    "247": 268,
+    "271": 292,
+    "295": 316,
+    "305": 326,
+    "316": 337,
+    "341": 362,
+    "347": 368,
+    "368": 389,
+    "381": 402,
+    "382": 403,
+    "398": 419,
+    "405": 426,
+    "411": 432,
+    "413": 434,
+    "424": 445,
+    "427": 448,
+    "433": 454,
+    "448": 469,
+    "459": 480,
+    "465": 486,
+    "466": 487,
+    "468": 489,
+    "470": 491,
+    "474": 495,
+    "491": 512,
+    "494": 515,
+    "531": 552,
+    "540": 561,
+    "543": 564,
+    "547": 568,
+    "550": 571,
+    "561": 582,
+    "584": 605,
+    "585": 606,
+    "592": 613,
+    "617": 638,
+    "635": 656,
+    "657": 678,
+    "688": 709,
+    "708": 729,
+    "713": 734,
+    "726": 747,
+    "728": 749,
+    "731": 752,
+    "750": 771,
+    "767": 788
+   }
+  },
+  "ritter": {
+   "short": "Schäfer, Deutsche Ritter",
+   "author": "K. H. Schäfer",
+   "title": "Deutsche Ritter und Edelknechte in Italien während des 14. Jahrhunderts, vol. I",
+   "year": "1911",
+   "link": "https://archive.org/details/deutscheritterun01schuoft",
+   "taken": "Values of the horses of German knights in Italy, and war horses bought in Trier and Baden.",
+   "page_link": "https://archive.org/details/deutscheritterun01schuoft/page/n{n}",
+   "pages": {
+    "58": 78,
+    "62": 82
+   }
+  },
+  "avenel4": {
+   "short": "Avenel IV",
+   "author": "G. d’Avenel",
+   "title": "Histoire économique de la propriété, des salaires, des denrées et de tous les prix en général, vol. IV",
+   "year": "1898",
+   "link": "https://archive.org/details/histoireconomi04avenuoft",
+   "taken": "French prices of cattle, geese and herring.",
+   "page_link": "https://archive.org/details/histoireconomi04avenuoft/page/n{n}",
+   "pages": {
+    "76": 85,
+    "77": 86,
+    "280": 289,
+    "340": 349
+   }
+  },
+  "byrne": {
+   "short": "Byrne",
+   "author": "E. H. Byrne",
+   "title": "Genoese Shipping in the Twelfth and Thirteenth Centuries",
+   "year": "1930",
+   "link": "https://archive.org/details/genoeseshippingi0000euge",
+   "taken": "Sales of merchant ships in Genoa, 1252-1287.",
+   "page_link": "https://archive.org/details/genoeseshippingi0000euge/page/n{n}",
+   "pages": {
+    "22": 35,
+    "23": 36
+   }
+  },
+  "nicolas": {
+   "short": "Nicolas I",
+   "author": "N. H. Nicolas",
+   "title": "A History of the Royal Navy, vol. I",
+   "year": "1847",
+   "link": "https://archive.org/details/ahistoryroyalna00nicogoog",
+   "taken": "A galley, two barges and small ships paid for by the English Crown in 1282.",
+   "page_link": "https://archive.org/details/ahistoryroyalna00nicogoog/page/n{n}",
+   "pages": {
+    "291": 322
+   }
+  },
+  "wrottesley": {
+   "short": "Wrottesley",
+   "author": "G. Wrottesley",
+   "title": "Crécy and Calais, from the Original Records in the Public Record Office",
+   "year": "1898",
+   "link": "https://archive.org/details/CrecyAndCalais",
+   "taken": "Daily pay in the English army of 1346-47.",
+   "page_link": "https://archive.org/details/CrecyAndCalais/page/n{n}",
+   "pages": {
+    "283": 315
+   }
+  },
+  "morris": {
+   "short": "Morris",
+   "author": "J. E. Morris",
+   "title": "The Welsh Wars of Edward I",
+   "year": "1901",
+   "link": "https://archive.org/details/welshwarsofedwar00morr",
+   "taken": "Daily pay of soldiers and workmen, 1277-1295.",
+   "page_link": "https://archive.org/details/welshwarsofedwar00morr/page/n{n}",
+   "pages": {
+    "49": 64,
+    "88": 103,
+    "93": 108,
+    "107": 122,
+    "138": 153
+   }
+  },
+  "battuta": {
+   "short": "Ibn Battuta IV",
+   "author": "Ibn Battuta, translated by C. Defrémery and B. R. Sanguinetti",
+   "title": "Voyages d’Ibn Batoutah, vol. IV",
+   "year": "1858",
+   "link": "https://archive.org/details/voyagesdibnbato00sanggoog",
+   "taken": "Two riding camels bought in the Sahara in 1353.",
+   "page_link": "https://archive.org/details/voyagesdibnbato00sanggoog/page/n{n}",
+   "pages": {
+    "445": 437
+   }
+  },
+  "munch": {
+   "short": "Munch",
+   "author": "P. A. Munch (editor)",
+   "title": "Pavelige nuntiers regnskabs- og dagböger, førte under tiende-opkrævningen i Norden 1282-1334",
+   "year": "1864",
+   "link": "https://archive.org/details/paveligenuntier00nuncgoog",
+   "taken": "Walrus tusks from Greenland sold in Bergen in 1327.",
+   "page_link": "https://archive.org/details/paveligenuntier00nuncgoog/page/n{n}",
+   "pages": {
+    "25": 37,
+    "28": 40
+   }
+  },
+  "salzman": {
+   "short": "Salzman",
+   "author": "L. F. Salzman",
+   "title": "English Industries of the Middle Ages",
+   "year": "1913",
+   "link": "https://www.gutenberg.org/files/48588/48588-h/48588-h.htm",
+   "taken": "The price of silver ore in Devon in 1299 and the price of ale in Bristol in 1283.",
+   "page_urls": {
+    "56": "https://www.gutenberg.org/files/48588/48588-h/48588-h.htm#Page_56",
+    "186": "https://www.gutenberg.org/files/48588/48588-h/48588-h.htm#Page_186"
+   }
+  },
+  "richardson": {
+   "short": "Richardson",
+   "author": "R. T. Richardson",
+   "title": "The Medieval Inventories of the Tower Armouries 1320-1410 (doctoral thesis, University of York)",
+   "year": "2012",
+   "link": "https://etheses.whiterose.ac.uk/3919/",
+   "taken": "What the Tower of London paid for bows, arrows, crossbows, mail, plate, shields and barding.",
+   "page_link": "https://etheses.whiterose.ac.uk/id/eprint/3919/1/Thom_Richardson_thesis_final.pdf#page={n}",
+   "pages": {
+    "45": 45,
+    "53": 53,
+    "73": 73,
+    "74": 74,
+    "85": 85,
+    "99": 99,
+    "120": 120,
+    "123": 123,
+    "132": 132,
+    "133": 133,
+    "139": 139,
+    "140": 140,
+    "141": 141,
+    "142": 142,
+    "144": 144,
+    "145": 145,
+    "149": 149,
+    "151": 151
+   }
+  },
+  "storey": {
+   "short": "Storey",
+   "author": "R. Storey",
+   "title": "Technology and Military Policy in Medieval England, c.1250-1350 (doctoral thesis, University of Reading)",
+   "year": "2003",
+   "link": "http://virtuabis.free.fr/Technology%20and%20Military%20Policy%20in%20Medieval%20England.pdf",
+   "taken": "Average prices of arms and armor in English royal accounts of 1294-1339, and many single purchases. The page numbers are those of the linked PDF.",
+   "page_link": "http://virtuabis.free.fr/Technology%20and%20Military%20Policy%20in%20Medieval%20England.pdf#page={n}",
+   "pages": {
+    "51": 51,
+    "110": 110,
+    "112": 112,
+    "113": 113,
+    "114": 114,
+    "123": 123
+   }
+  },
+  "herbert": {
+   "short": "Herbert-Davies",
+   "author": "E. L. Herbert-Davies",
+   "title": "The Warhorse in England Under Edward I and Edward II: 1272-1327 (doctoral thesis, University of Leeds)",
+   "year": "2024",
+   "link": "https://etheses.whiterose.ac.uk/id/eprint/35279/1/The%20Warhorse%20in%20England%20Under%20Edward%20I%20and%20Edward%20II%201272-1327%20.pdf",
+   "taken": "Values and prices of war horses, coursers and rounceys in England.",
+   "page_link": "https://etheses.whiterose.ac.uk/id/eprint/35279/1/The%20Warhorse%20in%20England%20Under%20Edward%20I%20and%20Edward%20II%201272-1327%20.pdf#page={n}",
+   "pages": {
+    "43": 56,
+    "46": 59,
+    "59": 72,
+    "60": 73,
+    "61": 74,
+    "99": 112,
+    "106": 119
+   }
+  },
+  "claridge": {
+   "short": "Claridge",
+   "author": "J. Claridge",
+   "title": "The Trade of Agricultural Horses in Late Medieval England (doctoral thesis, University of East Anglia)",
+   "year": "2015",
+   "link": "https://ueaeprints.uea.ac.uk/id/eprint/58423/1/2015ClaridgeJPhd.pdf",
+   "taken": "Prices of cart horses and plow horses in English manor accounts around 1300.",
+   "page_link": "https://ueaeprints.uea.ac.uk/id/eprint/58423/1/2015ClaridgeJPhd.pdf#page={n}",
+   "pages": {
+    "204": 212,
+    "205": 213,
+    "206": 214
+   }
+  },
+  "clark": {
+   "short": "Clark 2004",
+   "author": "G. Clark",
+   "title": "The Price History of English Agriculture, 1209-1914",
+   "year": "2004",
+   "link": "http://faculty.econ.ucdavis.edu/faculty/gclark/papers/Agprice.pdf",
+   "taken": "English averages by year for cheese, butter and timber.",
+   "page_link": "http://faculty.econ.ucdavis.edu/faculty/gclark/papers/Agprice.pdf#page={n}",
+   "pages": {}
+  },
+  "gpih_clark": {
+   "short": "Clark data",
+   "author": "G. Clark, in the Global Price and Income History Group",
+   "title": "England prices and wages since 13th century (data file)",
+   "year": "2006",
+   "link": "https://gpih.ucdavis.edu/files/England_1209-1914_%28Clark%29.xls",
+   "taken": "English averages by year for wine, linen and lamp oil."
+  },
+  "gpih_london": {
+   "short": "Allen data, England",
+   "author": "R. C. Allen, in the Global Price and Income History Group",
+   "title": "London and southern England, 1259-1914 (data file)",
+   "year": "2001",
+   "link": "https://gpih.ucdavis.edu/files/Allen_London_South_Eng_1259-1914.xlsx",
+   "taken": "English averages by year for wheat, herring and charcoal."
+  },
+  "gpih_strasbourg": {
+   "short": "Allen data, Strasbourg",
+   "author": "R. C. Allen, in the Global Price and Income History Group",
+   "title": "Strasbourg, 1313-1875 (data file)",
+   "year": "2001",
+   "link": "https://gpih.ucdavis.edu/files/Allen_Strasbourg_1313-1875.xlsx",
+   "taken": "Wheat in Strasbourg."
+  },
+  "gpih_florence": {
+   "short": "Florence data",
+   "author": "C. M. de la Roncière, in the Global Price and Income History Group",
+   "title": "Florence in the 14th century (data file)",
+   "year": "1982",
+   "link": "https://gpih.ucdavis.edu/files/Italy_Florence_14thc.xls",
+   "taken": "Prices in Florence: wheat, meat, wine, oil, chicken."
+  },
+  "veale": {
+   "short": "Veale, ch. VII",
+   "author": "E. M. Veale",
+   "title": "The English Fur Trade in the Later Middle Ages, chapter VII",
+   "year": "1966",
+   "link": "https://www.british-history.ac.uk/london-record-soc/vol38/pp133-155",
+   "taken": "Squirrel skins bought for the English royal wardrobe, 1330-1345."
+  },
+  "assize": {
+   "short": "Assize of Bread and Beer",
+   "author": "Internet Medieval Sourcebook",
+   "title": "The Assize of Bread and Beer",
+   "year": "13th century",
+   "link": "https://sourcebooks.fordham.edu/source/breadbeer.asp",
+   "taken": "The legal price of ale in England."
+  },
+  "letterbook_g": {
+   "short": "London Letter-Book G",
+   "author": "R. R. Sharpe (editor)",
+   "title": "Calendar of Letter-Books of the City of London: G, 1352-1374",
+   "year": "1905",
+   "link": "https://www.british-history.ac.uk/london-letter-books/volg/pp51-67",
+   "taken": "The legal price of ale in London in 1356."
+  },
+  "friel": {
+   "short": "Friel",
+   "author": "I. Friel",
+   "title": "1295: The Year of the Galleys (Gresham College lecture)",
+   "year": "2013",
+   "link": "https://www.gresham.ac.uk/node/12706",
+   "taken": "What seven galleys built for Edward I in 1294-95 cost."
+  },
+  "exeter": {
+   "short": "Warhorse project",
+   "author": "G. Baker, Medieval Warhorse project, University of Exeter",
+   "title": "Managing England’s royal warhorses in the fourteenth century",
+   "year": "2020",
+   "link": "https://medievalwarhorse.exeter.ac.uk/2020/08/28/managing-englands-royal-warhorses-in-the-fourteenth-century/",
+   "taken": "Great horses bought in Spain for Edward III in 1334-35."
+  },
+  "schnerb": {
+   "short": "Schnerb",
+   "author": "B. Schnerb",
+   "title": "« Je vous jure en mon âme que c’est un piteux fait »: les risques du métier d’homme de guerre à la fin du Moyen Âge, in Bien dire et bien aprandre 33",
+   "year": "2018",
+   "link": "https://www.peren-revues.fr/bien-dire-et-bien-aprandre/653",
+   "taken": "Horses and mail lost or bought by men of the duchy and county of Burgundy."
+  },
+  "bailia": {
+   "short": "Aragon accounts",
+   "author": "Institución Fernando el Católico",
+   "title": "Los libros de cuentas de la bailía general de Aragón: Pedro IV (1336-1367)",
+   "year": "—",
+   "link": "https://ifc.dpz.es/recursos/publicaciones/40/29/_ebook.pdf",
+   "taken": "Two crossbows bought for a tower in Aragon, 1343-45."
+  },
+  "ferguson": {
+   "short": "Ferguson",
+   "author": "M. Ferguson",
+   "title": "The Role of Dogs in Medieval Wales (master’s thesis, University of Wales Trinity Saint David)",
+   "year": "2024",
+   "link": "https://repository.uwtsd.ac.uk/id/eprint/3326",
+   "taken": "The value of a dog in the Welsh laws."
+  },
+  "spufford": {
+   "short": "Spufford",
+   "author": "P. Spufford",
+   "title": "Handbook of Medieval Exchange (online database)",
+   "year": "1986",
+   "link": "https://memdb.libraries.rutgers.edu/spufford-currency",
+   "taken": "The exchange rates used to turn every foreign price into English pence."
+  }
+ },
+ "rows": [
+  {
+   "label": "Espada común",
+   "name": "Common sword",
+   "group": "One-handed weapons",
+   "refs": [
+    {
+     "src": "storey",
+     "pages": [
+      123
+     ]
+    }
+   ],
+   "note": "One figure: the average of 15 purchases of 1294-1339."
+  },
+  {
+   "label": "Espada de noble",
+   "name": "Noble’s sword",
+   "group": "One-handed weapons",
+   "refs": [
+    {
+     "src": "storey",
+     "pages": [
+      110
+     ]
+    },
+    {
+     "src": "richard",
+     "pages": [
+      225
+     ]
+    }
+   ],
+   "note": "Two of the three are valuations, not purchases."
+  },
+  {
+   "label": "Hacha de una mano",
+   "name": "One-handed axe",
+   "group": "One-handed weapons",
+   "refs": [
+    {
+     "src": "rogers2",
+     "pages": [
+      566,
+      567,
+      568,
+      569,
+      570,
+      571,
+      572,
+      573
+     ]
+    },
+    {
+     "src": "gay2",
+     "pages": [
+      2
+     ]
+    },
+    {
+     "src": "schafer1914",
+     "pages": [
+      150,
+      561
+     ]
+    },
+    {
+     "src": "riley",
+     "pages": [
+      284
+     ]
+    }
+   ],
+   "note": "Almost all are work axes. The ordinary price is a noble’s hunting axe of 1316, chosen over the middle price of all of them, {8}."
+  },
+  {
+   "label": "Maza de una mano",
+   "name": "Mace",
+   "group": "One-handed weapons",
+   "refs": [],
+   "basis": "No price for a plain war mace was found; set equal to the one-handed axe."
+  },
+  {
+   "label": "Daga o cuchillo",
+   "name": "Dagger or knife",
+   "group": "One-handed weapons",
+   "refs": [
+    {
+     "src": "swinfield",
+     "pages": [
+      57
+     ]
+    },
+    {
+     "src": "rogers2",
+     "pages": [
+      568,
+      569,
+      570,
+      571,
+      572
+     ]
+    },
+    {
+     "src": "riley",
+     "pages": [
+      109
+     ]
+    },
+    {
+     "src": "schafer1914",
+     "pages": [
+      150
+     ]
+    }
+   ],
+   "note": "The purchases are mostly large kitchen knives."
+  },
+  {
+   "label": "Martillo de herrero",
+   "name": "Smith’s hammer",
+   "group": "One-handed weapons",
+   "refs": [
+    {
+     "src": "rogers2",
+     "pages": [
+      573
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Martillo de madera",
+   "name": "Wooden mallet",
+   "group": "One-handed weapons",
+   "refs": [
+    {
+     "src": "rogers2",
+     "pages": [
+      567
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Azada",
+   "name": "Hoe",
+   "group": "One-handed weapons",
+   "refs": [
+    {
+     "src": "rogers2",
+     "pages": [
+      567,
+      568,
+      569,
+      570
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Espada a dos manos, base noble (a elegir)",
+   "name": "Two-handed sword",
+   "group": "Two-handed weapons and polearms",
+   "refs": [],
+   "basis": "No price was found; twice the price of a noble’s sword."
+  },
+  {
+   "label": "Hacha grande de guerra",
+   "name": "Two-handed war axe",
+   "group": "Two-handed weapons and polearms",
+   "refs": [
+    {
+     "src": "rogers2",
+     "pages": [
+      559
+     ]
+    }
+   ],
+   "basis": "Between 1 and 1.5 times a poleaxe bought in Southampton in 1385."
+  },
+  {
+   "label": "Maza de dos manos, mazo",
+   "name": "Two-handed mace",
+   "group": "Two-handed weapons and polearms",
+   "refs": [],
+   "basis": "No price was found; set equal to the two-handed war axe."
+  },
+  {
+   "label": "Lanza de guerra",
+   "name": "War spear or lance",
+   "group": "Two-handed weapons and polearms",
+   "refs": [
+    {
+     "src": "storey",
+     "pages": [
+      123
+     ]
+    },
+    {
+     "src": "schafer1911",
+     "pages": [
+      340,
+      342,
+      349
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Arma de asta corriente (bisarma)",
+   "name": "Common polearm (guisarme)",
+   "group": "Two-handed weapons and polearms",
+   "refs": [
+    {
+     "src": "storey",
+     "pages": [
+      123
+     ]
+    },
+    {
+     "src": "richardson",
+     "pages": [
+      151
+     ]
+    },
+    {
+     "src": "schafer1911",
+     "pages": [
+      344
+     ]
+    },
+    {
+     "src": "schafer1914",
+     "pages": [
+      165,
+      411
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Guadaña",
+   "name": "Scythe",
+   "group": "Two-handed weapons and polearms",
+   "refs": [
+    {
+     "src": "rogers2",
+     "pages": [
+      569,
+      570,
+      571,
+      572,
+      573
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Horca",
+   "name": "Pitchfork",
+   "group": "Two-handed weapons and polearms",
+   "refs": [
+    {
+     "src": "rogers2",
+     "pages": [
+      566,
+      567,
+      568,
+      569,
+      570,
+      571,
+      572
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Horca de hierro",
+   "name": "Iron fork",
+   "group": "Two-handed weapons and polearms",
+   "refs": [
+    {
+     "src": "rogers2",
+     "pages": [
+      571,
+      572
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Jabalina",
+   "name": "Javelin (one)",
+   "group": "Thrown weapons and slings",
+   "refs": [],
+   "basis": "Half the price of a war spear."
+  },
+  {
+   "label": "Hacha arrojadiza (pieza)",
+   "name": "Throwing axe (one)",
+   "group": "Thrown weapons and slings",
+   "refs": [],
+   "basis": "Nobody sold them under that name; priced as an ordinary work axe."
+  },
+  {
+   "label": "Cuchillo arrojadizo (pieza)",
+   "name": "Throwing knife (one)",
+   "group": "Thrown weapons and slings",
+   "refs": [],
+   "basis": "Priced as a plain kitchen knife."
+  },
+  {
+   "label": "Honda",
+   "name": "Sling",
+   "group": "Thrown weapons and slings",
+   "refs": [],
+   "basis": "A small part of the price of a crossbowman’s belt."
+  },
+  {
+   "label": "Bala de honda, piedra",
+   "name": "Sling stone (one)",
+   "group": "Thrown weapons and slings",
+   "refs": [],
+   "basis": "The day’s pay of a laborer who gathers 100."
+  },
+  {
+   "label": "Bala de honda, piedra labrada",
+   "name": "Cut sling stone (one)",
+   "group": "Thrown weapons and slings",
+   "refs": [],
+   "basis": "The day’s pay of a stonecutter who makes 40."
+  },
+  {
+   "label": "Bala de honda, plomo",
+   "name": "Lead sling bullet (one)",
+   "group": "Thrown weapons and slings",
+   "refs": [
+    {
+     "src": "rogers2",
+     "pages": [
+      532
+     ]
+    }
+   ],
+   "basis": "Two ounces of lead at the price of 1320, plus the casting."
+  },
+  {
+   "label": "Arco",
+   "name": "Plain bow",
+   "group": "Bows and crossbows",
+   "refs": [
+    {
+     "src": "storey",
+     "pages": [
+      123
+     ]
+    },
+    {
+     "src": "richardson",
+     "pages": [
+      132,
+      139,
+      140,
+      142,
+      149
+     ]
+    },
+    {
+     "src": "rogers2",
+     "pages": [
+      559
+     ]
+    }
+   ],
+   "note": "Includes prices up to 1399."
+  },
+  {
+   "label": "Arco pintado",
+   "name": "Painted bow",
+   "group": "Bows and crossbows",
+   "refs": [
+    {
+     "src": "richardson",
+     "pages": [
+      133,
+      139,
+      144,
+      145
+     ]
+    }
+   ],
+   "note": "Includes prices up to 1378."
+  },
+  {
+   "label": "Arco compuesto",
+   "name": "Composite bow",
+   "group": "Bows and crossbows",
+   "refs": [
+    {
+     "src": "richardson",
+     "pages": [
+      123
+     ]
+    }
+   ],
+   "basis": "Between 3 and 6 times a plain bow, as with the wooden and composite bows of crossbows."
+  },
+  {
+   "label": "Ballesta ligera (de un pie)",
+   "name": "Light crossbow (one foot)",
+   "group": "Bows and crossbows",
+   "refs": [
+    {
+     "src": "storey",
+     "pages": [
+      123
+     ]
+    },
+    {
+     "src": "schafer1911",
+     "pages": [
+      346
+     ]
+    },
+    {
+     "src": "schafer1914",
+     "pages": [
+      381,
+      635,
+      726,
+      728
+     ]
+    },
+    {
+     "src": "gay1",
+     "pages": [
+      42
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Ballesta de dos pies (la normal)",
+   "name": "War crossbow (two feet)",
+   "group": "Bows and crossbows",
+   "refs": [
+    {
+     "src": "storey",
+     "pages": [
+      113,
+      123
+     ]
+    },
+    {
+     "src": "schafer1914",
+     "pages": [
+      53
+     ]
+    },
+    {
+     "src": "gay1",
+     "pages": [
+      42
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Ballesta de torno o compuesta",
+   "name": "Heavy crossbow (windlass or composite)",
+   "group": "Bows and crossbows",
+   "refs": [
+    {
+     "src": "storey",
+     "pages": [
+      113
+     ]
+    },
+    {
+     "src": "schafer1914",
+     "pages": [
+      53,
+      411,
+      728,
+      750
+     ]
+    },
+    {
+     "src": "richardson",
+     "pages": [
+      120
+     ]
+    },
+    {
+     "src": "gay1",
+     "pages": [
+      42
+     ]
+    },
+    {
+     "src": "bailia"
+    },
+    {
+     "src": "rogers2",
+     "pages": [
+      559
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Haz de 24 flechas",
+   "name": "Sheaf of 24 arrows",
+   "group": "Arrows and bolts",
+   "refs": [
+    {
+     "src": "richardson",
+     "pages": [
+      132,
+      140,
+      141,
+      145,
+      149
+     ]
+    },
+    {
+     "src": "rogers2",
+     "pages": [
+      559
+     ]
+    }
+   ],
+   "note": "Prices of 1343-1399."
+  },
+  {
+   "label": "Flecha de fuego (pieza)",
+   "name": "Fire arrow (one)",
+   "group": "Arrows and bolts",
+   "refs": [
+    {
+     "src": "rogers2",
+     "pages": [
+      574
+     ]
+    }
+   ],
+   "basis": "A plain arrow plus sulphur, resin and thread."
+  },
+  {
+   "label": "Ciento de virotes corrientes",
+   "name": "100 crossbow bolts",
+   "group": "Arrows and bolts",
+   "refs": [
+    {
+     "src": "storey",
+     "pages": [
+      123
+     ]
+    },
+    {
+     "src": "schafer1911",
+     "pages": [
+      345,
+      346
+     ]
+    },
+    {
+     "src": "schafer1914",
+     "pages": [
+      381,
+      726
+     ]
+    },
+    {
+     "src": "rogers2",
+     "pages": [
+      559
+     ]
+    },
+    {
+     "src": "gay1",
+     "pages": [
+      282
+     ]
+    }
+   ],
+   "note": "Two of the prices are valuations."
+  },
+  {
+   "label": "Cota de malla / haubergeon de hierro",
+   "name": "Iron mail shirt",
+   "group": "Body armor",
+   "refs": [
+    {
+     "src": "storey",
+     "pages": [
+      112,
+      123
+     ]
+    },
+    {
+     "src": "rogers2",
+     "pages": [
+      559
+     ]
+    },
+    {
+     "src": "richard",
+     "pages": [
+      225
+     ]
+    },
+    {
+     "src": "schafer1911",
+     "pages": [
+      345,
+      347
+     ]
+    },
+    {
+     "src": "richardson",
+     "pages": [
+      45
+     ]
+    },
+    {
+     "src": "schnerb"
+    }
+   ]
+  },
+  {
+   "label": "Camisa de malla de acero (1359)",
+   "name": "Steel mail shirt",
+   "group": "Body armor",
+   "refs": [
+    {
+     "src": "richardson",
+     "pages": [
+      45
+     ]
+    }
+   ],
+   "note": "Bought by the Tower of London in 1359. Used as the best quality of mail."
+  },
+  {
+   "label": "Cota de placas",
+   "name": "Coat of plates",
+   "group": "Body armor",
+   "refs": [
+    {
+     "src": "storey",
+     "pages": [
+      123
+     ]
+    },
+    {
+     "src": "rogers2",
+     "pages": [
+      559
+     ]
+    },
+    {
+     "src": "schafer1911",
+     "pages": [
+      346
+     ]
+    },
+    {
+     "src": "schafer1914",
+     "pages": [
+      53
+     ]
+    },
+    {
+     "src": "richardson",
+     "pages": [
+      73,
+      74
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Gambesón / aketón",
+   "name": "Padded jacket (gambeson, aketon)",
+   "group": "Body armor",
+   "refs": [
+    {
+     "src": "storey",
+     "pages": [
+      113,
+      123
+     ]
+    },
+    {
+     "src": "rogers2",
+     "pages": [
+      559
+     ]
+    },
+    {
+     "src": "schafer1911",
+     "pages": [
+      345,
+      347
+     ]
+    }
+   ],
+   "note": "Some of the prices are valuations."
+  },
+  {
+   "label": "Coraza de cuero cocido",
+   "name": "Boiled leather armor",
+   "group": "Body armor",
+   "refs": [
+    {
+     "src": "lysons",
+     "pages": [
+      302
+     ]
+    }
+   ],
+   "note": "Bought for a tournament at Windsor in 1278."
+  },
+  {
+   "label": "Yelmo cerrado (noble)",
+   "name": "Closed helm of a noble",
+   "group": "Helmets and neck",
+   "refs": [
+    {
+     "src": "richard",
+     "pages": [
+      225
+     ]
+    }
+   ],
+   "note": "One helm for war, Artois, 1315."
+  },
+  {
+   "label": "Bacinete",
+   "name": "Bascinet",
+   "group": "Helmets and neck",
+   "refs": [
+    {
+     "src": "storey",
+     "pages": [
+      51,
+      113,
+      123
+     ]
+    },
+    {
+     "src": "rogers2",
+     "pages": [
+      559
+     ]
+    },
+    {
+     "src": "richard",
+     "pages": [
+      225
+     ]
+    },
+    {
+     "src": "schafer1911",
+     "pages": [
+      347
+     ]
+    },
+    {
+     "src": "richardson",
+     "pages": [
+      53
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Capiello de hierro",
+   "name": "Kettle hat",
+   "group": "Helmets and neck",
+   "refs": [
+    {
+     "src": "storey",
+     "pages": [
+      123
+     ]
+    },
+    {
+     "src": "rogers2",
+     "pages": [
+      559
+     ]
+    },
+    {
+     "src": "richard",
+     "pages": [
+      225
+     ]
+    }
+   ],
+   "note": "The dearest one found, {436,4}, was sold together with a high collar in Artois in 1315; the best kettle hats of the game use it."
+  },
+  {
+   "label": "Aventail / gorguera",
+   "name": "Mail collar (aventail, gorget)",
+   "group": "Helmets and neck",
+   "refs": [
+    {
+     "src": "storey",
+     "pages": [
+      123
+     ]
+    },
+    {
+     "src": "schafer1911",
+     "pages": [
+      345,
+      347
+     ]
+    },
+    {
+     "src": "gay1",
+     "pages": [
+      788
+     ]
+    },
+    {
+     "src": "richardson",
+     "pages": [
+      45,
+      53
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Casco de cuero",
+   "name": "Leather helmet",
+   "group": "Helmets and neck",
+   "refs": [
+    {
+     "src": "lysons",
+     "pages": [
+      300,
+      302
+     ]
+    },
+    {
+     "src": "storey",
+     "pages": [
+      51
+     ]
+    }
+   ],
+   "note": "One of the two is a claim for losses, not a purchase."
+  },
+  {
+   "label": "Casco de tela acolchada",
+   "name": "Padded cloth helmet",
+   "group": "Helmets and neck",
+   "refs": [
+    {
+     "src": "lysons",
+     "pages": [
+      308
+     ]
+    }
+   ],
+   "basis": "Two cloth hoods, one over the other. The padded caps bought in Paris in 1278 cost {11,6}."
+  },
+  {
+   "label": "Guanteletes (par)",
+   "name": "Gauntlets (pair)",
+   "group": "Arms and legs",
+   "refs": [
+    {
+     "src": "storey",
+     "pages": [
+      51,
+      114,
+      123
+     ]
+    },
+    {
+     "src": "gay1",
+     "pages": [
+      761
+     ]
+    },
+    {
+     "src": "schafer1911",
+     "pages": [
+      345,
+      346
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Brazales de cuero o tela",
+   "name": "Leather or cloth bracers (pair)",
+   "group": "Arms and legs",
+   "refs": [],
+   "basis": "Set equal to a pair of shoes: about the same leather and sewing."
+  },
+  {
+   "label": "Calzas de malla",
+   "name": "Mail leggings (pair)",
+   "group": "Arms and legs",
+   "refs": [
+    {
+     "src": "richard",
+     "pages": [
+      225
+     ]
+    }
+   ],
+   "note": "One pair, Artois, 1315."
+  },
+  {
+   "label": "Botas y grebas de placas",
+   "name": "Plate greaves with boots (pair)",
+   "group": "Arms and legs",
+   "refs": [
+    {
+     "src": "storey",
+     "pages": [
+      51,
+      123
+     ]
+    },
+    {
+     "src": "rogers2",
+     "pages": [
+      540
+     ]
+    }
+   ],
+   "note": "The sum of leg armor and boots. One leg-armor figure is a claim for losses."
+  },
+  {
+   "label": "Escudo corriente (de infante, tarja)",
+   "name": "Common shield",
+   "group": "Shields",
+   "refs": [
+    {
+     "src": "storey",
+     "pages": [
+      123
+     ]
+    },
+    {
+     "src": "rogers2",
+     "pages": [
+      559
+     ]
+    },
+    {
+     "src": "schafer1911",
+     "pages": [
+      345,
+      347
+     ]
+    },
+    {
+     "src": "gay2",
+     "pages": [
+      387
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Escudo pintado de caballero o pavés grande",
+   "name": "Painted knight’s shield or large pavise",
+   "group": "Shields",
+   "refs": [
+    {
+     "src": "richardson",
+     "pages": [
+      85
+     ]
+    }
+   ],
+   "note": "60 large targes painted with the king’s arms, 1324."
+  },
+  {
+   "label": "Barda de malla",
+   "name": "Mail barding",
+   "group": "Horse armor",
+   "refs": [
+    {
+     "src": "richardson",
+     "pages": [
+      99
+     ]
+    },
+    {
+     "src": "storey",
+     "pages": [
+      114
+     ]
+    }
+   ],
+   "note": "Both are valuations, not purchases."
+  },
+  {
+   "label": "Barda de placas",
+   "name": "Plate barding",
+   "group": "Horse armor",
+   "refs": [
+    {
+     "src": "schafer1914",
+     "pages": [
+      53
+     ]
+    }
+   ],
+   "note": "One, bought for the pope in Avignon in 1336."
+  },
+  {
+   "label": "Túnica de trabajo",
+   "name": "Work tunic",
+   "group": "Clothes",
+   "refs": [
+    {
+     "src": "rogers2",
+     "pages": [
+      541
+     ]
+    }
+   ],
+   "note": "Southampton, 1382: later than the rest, because no earlier price was found."
+  },
+  {
+   "label": "Capa o manto de lana",
+   "name": "Wool cloak",
+   "group": "Clothes",
+   "refs": [
+    {
+     "src": "rogers2",
+     "pages": [
+      540,
+      541
+     ]
+    }
+   ],
+   "note": "Oxford, 1364-1380: later than the rest."
+  },
+  {
+   "label": "Capa fina forrada de piel",
+   "name": "Fine cloak lined with fur",
+   "group": "Clothes",
+   "refs": [
+    {
+     "src": "rogers2",
+     "pages": [
+      540,
+      541
+     ]
+    }
+   ],
+   "basis": "Cloth plus a fur lining, at prices of 1358-1384."
+  },
+  {
+   "label": "Ropa de lujo",
+   "name": "Luxury clothes",
+   "group": "Clothes",
+   "refs": [
+    {
+     "src": "rogers2",
+     "pages": [
+      537
+     ]
+    },
+    {
+     "src": "schafer1911",
+     "pages": [
+      468,
+      477
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Bufanda o chal",
+   "name": "Scarf or shawl",
+   "group": "Clothes",
+   "refs": [
+    {
+     "src": "rogers2",
+     "pages": [
+      537
+     ]
+    }
+   ],
+   "basis": "Two ells of cloth."
+  },
+  {
+   "label": "Calzas de tela",
+   "name": "Cloth hose (pair)",
+   "group": "Clothes",
+   "refs": [
+    {
+     "src": "rogers2",
+     "pages": [
+      540
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Gorro, sombrero o capucha de paño",
+   "name": "Cloth cap, hat or hood",
+   "group": "Hats and shoes",
+   "refs": [
+    {
+     "src": "rogers2",
+     "pages": [
+      537
+     ]
+    },
+    {
+     "src": "schafer1911",
+     "pages": [
+      223
+     ]
+    },
+    {
+     "src": "lysons",
+     "pages": [
+      308
+     ]
+    },
+    {
+     "src": "richard",
+     "pages": [
+      387
+     ]
+    },
+    {
+     "src": "riley",
+     "pages": [
+      199
+     ]
+    }
+   ],
+   "note": "The best is a lined beaver hat, London, 1323."
+  },
+  {
+   "label": "Capucha o gorro forrado de piel",
+   "name": "Hood or cap lined with fur",
+   "group": "Hats and shoes",
+   "refs": [
+    {
+     "src": "rogers2",
+     "pages": [
+      537
+     ]
+    },
+    {
+     "src": "swinfield",
+     "pages": [
+      114
+     ]
+    },
+    {
+     "src": "schafer1914",
+     "pages": [
+      244
+     ]
+    },
+    {
+     "src": "lysons",
+     "pages": [
+      305,
+      306
+     ]
+    }
+   ],
+   "note": "The ordinary price is a real purchase of 1288, a little above the middle price, {66,2}."
+  },
+  {
+   "label": "Cofia de lino",
+   "name": "Linen coif",
+   "group": "Hats and shoes",
+   "refs": [
+    {
+     "src": "rogers2",
+     "pages": [
+      537
+     ]
+    }
+   ],
+   "basis": "Half an ell of linen plus the sewing."
+  },
+  {
+   "label": "Turbante",
+   "name": "Turban",
+   "group": "Hats and shoes",
+   "refs": [
+    {
+     "src": "rogers2",
+     "pages": [
+      537
+     ]
+    }
+   ],
+   "basis": "Five ells of Flemish linen."
+  },
+  {
+   "label": "Zapatos",
+   "name": "Shoes (pair)",
+   "group": "Hats and shoes",
+   "refs": [
+    {
+     "src": "rogers2",
+     "pages": [
+      540
+     ]
+    }
+   ],
+   "note": "Oxford, 1356."
+  },
+  {
+   "label": "Botas",
+   "name": "Boots (pair)",
+   "group": "Hats and shoes",
+   "refs": [
+    {
+     "src": "rogers2",
+     "pages": [
+      540
+     ]
+    }
+   ],
+   "note": "Oxford, 1356 and 1358."
+  },
+  {
+   "label": "Guantes de tela o cuero",
+   "name": "Cloth or leather gloves (pair)",
+   "group": "Hats and shoes",
+   "refs": [
+    {
+     "src": "rogers2",
+     "pages": [
+      540
+     ]
+    }
+   ],
+   "note": "Oxford, 1358."
+  },
+  {
+   "label": "Ropa de piel",
+   "name": "Fur clothes",
+   "group": "Furs and jewelry",
+   "refs": [
+    {
+     "src": "lysons",
+     "pages": [
+      306
+     ]
+    },
+    {
+     "src": "richard",
+     "pages": [
+      172,
+      176,
+      188
+     ]
+    },
+    {
+     "src": "riley",
+     "pages": [
+      199
+     ]
+    }
+   ],
+   "note": "One of the accounts is a valuation."
+  },
+  {
+   "label": "Piel de lobo",
+   "name": "Wolf skin",
+   "group": "Furs and jewelry",
+   "refs": [
+    {
+     "src": "swinfield",
+     "pages": [
+      184
+     ]
+    }
+   ],
+   "basis": "Set equal to a lambskin lining for one garment."
+  },
+  {
+   "label": "Piel de oso",
+   "name": "Bear skin",
+   "group": "Furs and jewelry",
+   "refs": [],
+   "basis": "Set equal to the cheapest whole fur garment found."
+  },
+  {
+   "label": "Piel de leopardo",
+   "name": "Leopard skin",
+   "group": "Furs and jewelry",
+   "refs": [],
+   "basis": "Set equal to a lining of vair, a luxury fur."
+  },
+  {
+   "label": "Corona o diadema de oro",
+   "name": "Gold crown or circlet",
+   "group": "Furs and jewelry",
+   "refs": [
+    {
+     "src": "richard",
+     "pages": [
+      230
+     ]
+    },
+    {
+     "src": "schafer1911",
+     "pages": [
+      86,
+      391,
+      430,
+      464,
+      468,
+      477
+     ]
+    }
+   ],
+   "note": "The ordinary price is a real purchase of 1325, a little above the middle price, {3.037}."
+  },
+  {
+   "label": "Destrier o gran caballo de guerra",
+   "name": "Destrier or great war horse",
+   "group": "War and riding horses",
+   "refs": [
+    {
+     "src": "herbert",
+     "pages": [
+      43,
+      46,
+      59,
+      99,
+      106
+     ]
+    },
+    {
+     "src": "exeter"
+    },
+    {
+     "src": "richard",
+     "pages": [
+      123,
+      124
+     ]
+    },
+    {
+     "src": "ritter",
+     "pages": [
+      62
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Corcel, todos los de la ventana (a elegir; ver la conclusión)",
+   "name": "Courser",
+   "group": "War and riding horses",
+   "refs": [
+    {
+     "src": "herbert",
+     "pages": [
+      59,
+      106
+     ]
+    },
+    {
+     "src": "richard",
+     "pages": [
+      123,
+      124
+     ]
+    },
+    {
+     "src": "schnerb"
+    }
+   ]
+  },
+  {
+   "label": "Palafrén",
+   "name": "Palfrey",
+   "group": "War and riding horses",
+   "refs": [
+    {
+     "src": "richard",
+     "pages": [
+      123,
+      124
+     ]
+    }
+   ],
+   "note": "No horse of the game uses this price yet."
+  },
+  {
+   "label": "Rocín",
+   "name": "Rouncey",
+   "group": "War and riding horses",
+   "refs": [
+    {
+     "src": "herbert",
+     "pages": [
+      60,
+      61
+     ]
+    },
+    {
+     "src": "richard",
+     "pages": [
+      123,
+      124
+     ]
+    },
+    {
+     "src": "ritter",
+     "pages": [
+      58
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Camello de montar",
+   "name": "Riding camel",
+   "group": "War and riding horses",
+   "refs": [
+    {
+     "src": "battuta",
+     "pages": [
+      445
+     ]
+    }
+   ],
+   "note": "Two bought together in the Sahara in 1353. The exchange rate is uncertain."
+  },
+  {
+   "label": "Camello de guerra",
+   "name": "War camel",
+   "group": "War and riding horses",
+   "refs": [],
+   "basis": "Two riding camels."
+  },
+  {
+   "label": "Mula",
+   "name": "Mule",
+   "group": "Mules, camels and work horses",
+   "refs": [
+    {
+     "src": "ritter",
+     "pages": [
+      58
+     ]
+    },
+    {
+     "src": "richard",
+     "pages": [
+      123
+     ]
+    }
+   ],
+   "note": "One of the two is a valuation."
+  },
+  {
+   "label": "Caballo de carga o de bagaje",
+   "name": "Pack horse",
+   "group": "Mules, camels and work horses",
+   "refs": [
+    {
+     "src": "richard",
+     "pages": [
+      124
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Camello de carga",
+   "name": "Pack camel",
+   "group": "Mules, camels and work horses",
+   "refs": [],
+   "basis": "Set equal to a mule."
+  },
+  {
+   "label": "Caballo de carro",
+   "name": "Cart horse",
+   "group": "Mules, camels and work horses",
+   "refs": [
+    {
+     "src": "claridge",
+     "pages": [
+      204,
+      205,
+      206
+     ]
+    },
+    {
+     "src": "richard",
+     "pages": [
+      124
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Stott (labranza)",
+   "name": "Stott (plow horse)",
+   "group": "Mules, camels and work horses",
+   "refs": [
+    {
+     "src": "claridge",
+     "pages": [
+      204,
+      205,
+      206
+     ]
+    }
+   ],
+   "note": "No animal of the game uses this price."
+  },
+  {
+   "label": "Affer (labranza)",
+   "name": "Affer (plow horse)",
+   "group": "Mules, camels and work horses",
+   "refs": [
+    {
+     "src": "claridge",
+     "pages": [
+      204,
+      205,
+      206
+     ]
+    }
+   ],
+   "note": "No animal of the game uses this price."
+  },
+  {
+   "label": "Silla de montar con arreos",
+   "name": "Saddle with bridle and straps",
+   "group": "Saddles",
+   "refs": [
+    {
+     "src": "rogers2",
+     "pages": [
+      566,
+      568,
+      572,
+      573
+     ]
+    },
+    {
+     "src": "lysons",
+     "pages": [
+      306,
+      307
+     ]
+    },
+    {
+     "src": "richard",
+     "pages": [
+      126,
+      127,
+      128
+     ]
+    },
+    {
+     "src": "gay2",
+     "pages": [
+      340
+     ]
+    },
+    {
+     "src": "schafer1911",
+     "pages": [
+      340
+     ]
+    },
+    {
+     "src": "schafer1914",
+     "pages": [
+      459
+     ]
+    }
+   ],
+   "note": "Saddle and bridle were bought apart and are added together here."
+  },
+  {
+   "label": "Silla de camello o de carga",
+   "name": "Camel or pack saddle",
+   "group": "Saddles",
+   "refs": [
+    {
+     "src": "lysons",
+     "pages": [
+      307
+     ]
+    },
+    {
+     "src": "rogers2",
+     "pages": [
+      568
+     ]
+    }
+   ],
+   "basis": "A pack saddle of 1278 plus a bridle of 1300."
+  }
+ ],
+ "goods": [
+  {
+   "label": "Grain",
+   "name": "Grain",
+   "page": "food",
+   "group": "Food",
+   "unit": "10 kg of wheat",
+   "refs": [
+    {
+     "src": "gpih_london"
+    },
+    {
+     "src": "gpih_strasbourg"
+    },
+    {
+     "src": "gpih_florence"
+    }
+   ]
+  },
+  {
+   "label": "Meat",
+   "name": "Meat",
+   "page": "food",
+   "group": "Food",
+   "unit": "10 kg",
+   "refs": [
+    {
+     "src": "gpih_florence"
+    },
+    {
+     "src": "schafer1911",
+     "pages": [
+      62,
+      63,
+      64,
+      76,
+      81,
+      89,
+      91
+     ]
+    },
+    {
+     "src": "schafer1914",
+     "pages": [
+      98,
+      124,
+      143,
+      187,
+      209,
+      368,
+      398
+     ]
+    }
+   ],
+   "note": "Fresh meat in Florence, bacon and salt meat in Avignon. No English price."
+  },
+  {
+   "label": "Fish",
+   "name": "Fish",
+   "page": "food",
+   "group": "Food",
+   "unit": "10 kg of salted herring, about 100 fish",
+   "refs": [
+    {
+     "src": "gpih_london"
+    },
+    {
+     "src": "avenel4",
+     "pages": [
+      340
+     ]
+    },
+    {
+     "src": "schafer1911",
+     "pages": [
+      66
+     ]
+    },
+    {
+     "src": "schafer1914",
+     "pages": [
+      79,
+      96,
+      142,
+      161,
+      271,
+      368,
+      424,
+      465,
+      543,
+      585,
+      713
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Cheese",
+   "name": "Cheese",
+   "page": "food",
+   "group": "Food",
+   "unit": "10 kg",
+   "refs": [
+    {
+     "src": "clark"
+    },
+    {
+     "src": "schafer1911",
+     "pages": [
+      89
+     ]
+    },
+    {
+     "src": "schafer1914",
+     "pages": [
+      103,
+      188,
+      466,
+      470,
+      491,
+      531,
+      592,
+      617,
+      657,
+      708
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Butter",
+   "name": "Butter",
+   "page": "food",
+   "group": "Food",
+   "unit": "10 kg",
+   "refs": [
+    {
+     "src": "clark"
+    }
+   ],
+   "note": "England only."
+  },
+  {
+   "label": "Grapes",
+   "name": "Grapes",
+   "page": "food",
+   "group": "Food",
+   "unit": "10 kg",
+   "refs": [],
+   "basis": "Worked out from the price of wine."
+  },
+  {
+   "label": "Olives",
+   "name": "Olives",
+   "page": "food",
+   "group": "Food",
+   "unit": "10 kg",
+   "refs": [],
+   "basis": "Worked out from the price of oil."
+  },
+  {
+   "label": "Date Fruit",
+   "name": "Date Fruit",
+   "page": "food",
+   "group": "Food",
+   "unit": "10 kg",
+   "refs": [
+    {
+     "src": "schafer1914",
+     "pages": [
+      216,
+      247,
+      305,
+      341,
+      405,
+      427,
+      448,
+      474
+     ]
+    },
+    {
+     "src": "rogers1",
+     "pages": [
+      632
+     ]
+    }
+   ],
+   "note": "Imported fruit."
+  },
+  {
+   "label": "Salt",
+   "name": "Salt",
+   "page": "food",
+   "group": "Food",
+   "unit": "10 kg",
+   "refs": [
+    {
+     "src": "rogers1",
+     "pages": [
+      484
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Oil",
+   "name": "Oil",
+   "page": "food",
+   "group": "Food",
+   "unit": "10 kg",
+   "refs": [
+    {
+     "src": "rogers1",
+     "pages": [
+      635
+     ]
+    },
+    {
+     "src": "gpih_florence"
+    }
+   ],
+   "note": "Olive oil: imported in England, local in Florence."
+  },
+  {
+   "label": "Beer",
+   "name": "Beer",
+   "page": "food",
+   "group": "Drink",
+   "unit": "10 litres of the best ale",
+   "refs": [
+    {
+     "src": "assize"
+    },
+    {
+     "src": "salzman",
+     "pages": [
+      186
+     ]
+    },
+    {
+     "src": "letterbook_g"
+    }
+   ],
+   "note": "Legal prices, not purchases."
+  },
+  {
+   "label": "Wine",
+   "name": "Wine",
+   "page": "food",
+   "group": "Drink",
+   "unit": "10 litres",
+   "refs": [
+    {
+     "src": "gpih_clark"
+    },
+    {
+     "src": "gpih_florence"
+    },
+    {
+     "src": "rogers1",
+     "pages": [
+      635
+     ]
+    }
+   ],
+   "note": "Imported in England, local in Florence."
+  },
+  {
+   "label": "Wool",
+   "name": "Wool",
+   "page": "trade",
+   "group": "Cloth and fibers",
+   "unit": "10 kg",
+   "refs": [
+    {
+     "src": "rogers1",
+     "pages": [
+      395
+     ]
+    }
+   ],
+   "note": "The better of the two kinds in the accounts."
+  },
+  {
+   "label": "Flax",
+   "name": "Flax",
+   "page": "trade",
+   "group": "Cloth and fibers",
+   "unit": "10 kg",
+   "refs": [
+    {
+     "src": "rogers1",
+     "pages": [
+      427
+     ]
+    }
+   ],
+   "note": "One weak figure, worked out from a single account."
+  },
+  {
+   "label": "Linen",
+   "name": "Linen",
+   "page": "trade",
+   "group": "Cloth and fibers",
+   "unit": "10 kg of cloth, about 50 ells",
+   "refs": [
+    {
+     "src": "gpih_clark"
+    },
+    {
+     "src": "schafer1911",
+     "pages": [
+      201,
+      233,
+      237
+     ]
+    },
+    {
+     "src": "schafer1914",
+     "pages": [
+      100
+     ]
+    }
+   ],
+   "note": "The weight of an ell of linen is assumed."
+  },
+  {
+   "label": "Felt",
+   "name": "Felt",
+   "page": "trade",
+   "group": "Cloth and fibers",
+   "unit": "10 kg",
+   "refs": [
+    {
+     "src": "rogers1",
+     "pages": [
+      593
+     ]
+    }
+   ],
+   "basis": "No price was found; the price of second-quality wool cloth by weight."
+  },
+  {
+   "label": "Raw Silk (`cotton`)",
+   "name": "Raw Silk",
+   "page": "trade",
+   "group": "Cloth and fibers",
+   "unit": "10 kg of silk thread",
+   "refs": [
+    {
+     "src": "schafer1911",
+     "pages": [
+      320,
+      334
+     ]
+    },
+    {
+     "src": "schafer1914",
+     "pages": [
+      54,
+      86,
+      146,
+      316,
+      382,
+      413,
+      433,
+      468,
+      540,
+      550,
+      688,
+      731
+     ]
+    }
+   ],
+   "note": "Bought for the cords of the pope’s seals, 1318-1358."
+  },
+  {
+   "label": "Velvet",
+   "name": "Velvet",
+   "page": "trade",
+   "group": "Cloth and fibers",
+   "unit": "10 kg, about 55 metres",
+   "refs": [
+    {
+     "src": "schafer1914",
+     "pages": [
+      547
+     ]
+    }
+   ],
+   "note": "One purchase of 1353. The weight is assumed."
+  },
+  {
+   "label": "Hides",
+   "name": "Hides",
+   "page": "trade",
+   "group": "Leather, fur and ivory",
+   "unit": "10 kg of dry ox hides",
+   "refs": [
+    {
+     "src": "rogers1",
+     "pages": [
+      451
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Leather",
+   "name": "Leather",
+   "page": "trade",
+   "group": "Leather, fur and ivory",
+   "unit": "10 kg of tanned ox hide",
+   "refs": [
+    {
+     "src": "rogers1",
+     "pages": [
+      402,
+      451
+     ]
+    }
+   ],
+   "note": "The hide plus the cost of tanning in 1341 and 1350."
+  },
+  {
+   "label": "Fur",
+   "name": "Fur",
+   "page": "trade",
+   "group": "Leather, fur and ivory",
+   "unit": "10 kg, about 562 squirrel skins",
+   "refs": [
+    {
+     "src": "veale"
+    }
+   ]
+  },
+  {
+   "label": "Walrus Tusk",
+   "name": "Walrus Tusk",
+   "page": "trade",
+   "group": "Leather, fur and ivory",
+   "unit": "10 kg",
+   "refs": [
+    {
+     "src": "munch",
+     "pages": [
+      25,
+      28
+     ]
+    }
+   ],
+   "note": "One sale, Bergen, 1327."
+  },
+  {
+   "label": "Whale Oil",
+   "name": "Whale Oil",
+   "page": "trade",
+   "group": "Leather, fur and ivory",
+   "unit": "10 kg",
+   "refs": [
+    {
+     "src": "gpih_clark"
+    }
+   ],
+   "basis": "No price was found; the price of English lamp oil."
+  },
+  {
+   "label": "Iron Ore",
+   "name": "Iron Ore",
+   "page": "trade",
+   "group": "Metals",
+   "unit": "10 kg",
+   "refs": [],
+   "basis": "Worked out from the price of iron."
+  },
+  {
+   "label": "Crude Iron",
+   "name": "Crude Iron",
+   "page": "trade",
+   "group": "Metals",
+   "unit": "one ingot of 0.5 kg",
+   "refs": [],
+   "basis": "Worked out from the price of iron."
+  },
+  {
+   "label": "Wrought Iron",
+   "name": "Wrought Iron",
+   "page": "trade",
+   "group": "Metals",
+   "unit": "one ingot of 0.5 kg",
+   "refs": [
+    {
+     "src": "rogers1",
+     "pages": [
+      170,
+      472,
+      484
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Iron (`iron_a`)",
+   "name": "Iron",
+   "page": "trade",
+   "group": "Metals",
+   "unit": "one ingot of 0.5 kg",
+   "refs": [
+    {
+     "src": "rogers1",
+     "pages": [
+      484
+     ]
+    },
+    {
+     "src": "schafer1914",
+     "pages": [
+      107,
+      149,
+      222,
+      347
+     ]
+    }
+   ],
+   "note": "Bar iron."
+  },
+  {
+   "label": "Steel",
+   "name": "Steel",
+   "page": "trade",
+   "group": "Metals",
+   "unit": "one ingot of 0.5 kg",
+   "refs": [
+    {
+     "src": "rogers1",
+     "pages": [
+      473
+     ]
+    }
+   ],
+   "note": "Steel bought at Cuxham, 1302-1333."
+  },
+  {
+   "label": "Fine Steel",
+   "name": "Fine Steel",
+   "page": "trade",
+   "group": "Metals",
+   "unit": "one ingot of 0.5 kg",
+   "refs": [],
+   "basis": "1.5 times the price of steel."
+  },
+  {
+   "label": "Thamaskene Steel",
+   "name": "Thamaskene Steel",
+   "page": "trade",
+   "group": "Metals",
+   "unit": "one ingot of 0.5 kg",
+   "refs": [],
+   "basis": "No price was found; set at one shilling a pound."
+  },
+  {
+   "label": "Silver Ore",
+   "name": "Silver Ore",
+   "page": "trade",
+   "group": "Metals",
+   "unit": "10 kg of ore",
+   "refs": [
+    {
+     "src": "salzman",
+     "pages": [
+      56
+     ]
+    }
+   ],
+   "note": "One contract, Devon, 1299. The weight of a load is assumed."
+  },
+  {
+   "label": "Jewelry",
+   "name": "Jewelry",
+   "page": "trade",
+   "group": "Metals",
+   "unit": "10 kg of worked, gilded silver",
+   "refs": [
+    {
+     "src": "riley",
+     "pages": [
+      350,
+      351
+     ]
+    }
+   ],
+   "note": "Plate bought for the Prince of Wales, 1371."
+  },
+  {
+   "label": "Tools",
+   "name": "Tools",
+   "page": "trade",
+   "group": "Metals",
+   "unit": "10 kg, about 8 tools",
+   "refs": [
+    {
+     "src": "rogers1"
+    },
+    {
+     "src": "schafer1914",
+     "pages": [
+      150,
+      561,
+      726
+     ]
+    }
+   ],
+   "note": "The weight of a tool is assumed."
+  },
+  {
+   "label": "Hardwood",
+   "name": "Hardwood",
+   "page": "trade",
+   "group": "Wood, clay and spice",
+   "unit": "10 kg of oak",
+   "refs": [
+    {
+     "src": "clark"
+    }
+   ]
+  },
+  {
+   "label": "Planks",
+   "name": "Planks",
+   "page": "trade",
+   "group": "Wood, clay and spice",
+   "unit": "10 kg",
+   "refs": [
+    {
+     "src": "rogers1",
+     "pages": [
+      489
+     ]
+    }
+   ],
+   "note": "One purchase, Clare, 1309, of the best kind of board."
+  },
+  {
+   "label": "Charcoal",
+   "name": "Charcoal",
+   "page": "trade",
+   "group": "Wood, clay and spice",
+   "unit": "5 kg",
+   "refs": [
+    {
+     "src": "gpih_london"
+    }
+   ]
+  },
+  {
+   "label": "Pottery",
+   "name": "Pottery",
+   "page": "trade",
+   "group": "Wood, clay and spice",
+   "unit": "10 kg, about 20 pieces",
+   "refs": [],
+   "basis": "No price was found."
+  },
+  {
+   "label": "Clay",
+   "name": "Clay",
+   "page": "trade",
+   "group": "Wood, clay and spice",
+   "unit": "10 kg",
+   "refs": [],
+   "basis": "From a modern summary, not from an account."
+  },
+  {
+   "label": "Spice",
+   "name": "Spice",
+   "page": "trade",
+   "group": "Wood, clay and spice",
+   "unit": "10 kg of pepper",
+   "refs": [
+    {
+     "src": "rogers1",
+     "pages": [
+      635
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Cow",
+   "name": "Cow",
+   "page": "trade",
+   "group": "Livestock",
+   "unit": "one animal",
+   "refs": [
+    {
+     "src": "rogers1",
+     "pages": [
+      361
+     ]
+    },
+    {
+     "src": "avenel4",
+     "pages": [
+      76,
+      77
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Sheep",
+   "name": "Sheep",
+   "page": "trade",
+   "group": "Livestock",
+   "unit": "one animal",
+   "refs": [
+    {
+     "src": "rogers1",
+     "pages": [
+      362
+     ]
+    },
+    {
+     "src": "schafer1911",
+     "pages": [
+      71,
+      75,
+      76,
+      82
+     ]
+    },
+    {
+     "src": "schafer1914",
+     "pages": [
+      28,
+      62,
+      79,
+      96,
+      187,
+      767
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Hog",
+   "name": "Hog",
+   "page": "trade",
+   "group": "Livestock",
+   "unit": "one animal",
+   "refs": [
+    {
+     "src": "rogers1",
+     "pages": [
+      362
+     ]
+    },
+    {
+     "src": "schafer1911",
+     "pages": [
+      58,
+      65,
+      70,
+      76,
+      81
+     ]
+    },
+    {
+     "src": "schafer1914",
+     "pages": [
+      29,
+      47,
+      62,
+      187,
+      295,
+      494,
+      584,
+      713
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Goose",
+   "name": "Goose",
+   "page": "trade",
+   "group": "Livestock",
+   "unit": "one animal",
+   "refs": [
+    {
+     "src": "rogers1",
+     "pages": [
+      363
+     ]
+    },
+    {
+     "src": "schafer1911",
+     "pages": [
+      76
+     ]
+    },
+    {
+     "src": "schafer1914",
+     "pages": [
+      97,
+      124,
+      187
+     ]
+    },
+    {
+     "src": "avenel4",
+     "pages": [
+      280
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Chicken",
+   "name": "Chicken",
+   "page": "trade",
+   "group": "Livestock",
+   "unit": "one animal",
+   "refs": [
+    {
+     "src": "rogers1",
+     "pages": [
+      363
+     ]
+    },
+    {
+     "src": "gpih_florence"
+    },
+    {
+     "src": "schafer1911",
+     "pages": [
+      64,
+      76,
+      89,
+      99
+     ]
+    },
+    {
+     "src": "schafer1914",
+     "pages": [
+      96,
+      124,
+      142,
+      187
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Cat",
+   "name": "Cat",
+   "page": "trade",
+   "group": "Livestock",
+   "unit": "one animal",
+   "refs": []
+  },
+  {
+   "label": "Dog",
+   "name": "Dog",
+   "page": "trade",
+   "group": "Livestock",
+   "unit": "one animal",
+   "refs": [
+    {
+     "src": "ferguson"
+    }
+   ],
+   "basis": "The value the Welsh laws set for an ordinary dog; read in a modern study."
+  }
+ ],
+ "ships": [
+  {
+   "match": "nave mercante grande",
+   "name": "Large merchant ship",
+   "refs": [
+    {
+     "src": "byrne",
+     "pages": [
+      22,
+      23
+     ]
+    }
+   ],
+   "note": "Ships sold in Genoa, 1252-1287."
+  },
+  {
+   "match": "galera, coste total del proyecto",
+   "name": "War galley",
+   "refs": [
+    {
+     "src": "friel"
+    }
+   ],
+   "note": "Built for Edward I in 1294-95. The cost includes the barges built with each galley."
+  },
+  {
+   "match": "galera pequeña",
+   "name": "Small galley",
+   "refs": [
+    {
+     "src": "nicolas",
+     "pages": [
+      291
+     ]
+    }
+   ],
+   "note": "One galley, England, 1282."
+  },
+  {
+   "match": "Barco: *barge*",
+   "name": "Barge",
+   "refs": [
+    {
+     "src": "nicolas",
+     "pages": [
+      291
+     ]
+    }
+   ],
+   "note": "England, 1282: two new barges for one sum."
+  },
+  {
+   "match": "Barco pequeño",
+   "name": "Small ship",
+   "refs": [
+    {
+     "src": "nicolas",
+     "pages": [
+      291
+     ]
+    }
+   ],
+   "note": "England, 1282: ships of {£4-13}."
+  }
+ ],
+ "wages": [
+  {
+   "who": "Earl",
+   "pence": 80,
+   "refs": [
+    {
+     "src": "wrottesley",
+     "pages": [
+      283
+     ]
+    }
+   ],
+   "check": "(80 d)"
+  },
+  {
+   "who": "Banneret",
+   "pence": 48,
+   "refs": [
+    {
+     "src": "wrottesley",
+     "pages": [
+      283
+     ]
+    }
+   ],
+   "check": "(48 d)"
+  },
+  {
+   "who": "Knight",
+   "pence": 24,
+   "refs": [
+    {
+     "src": "wrottesley",
+     "pages": [
+      283
+     ]
+    },
+    {
+     "src": "morris",
+     "pages": [
+      49
+     ]
+    }
+   ],
+   "check": "(24 d)"
+  },
+  {
+   "who": "Squire or man-at-arms",
+   "pence": 12,
+   "refs": [
+    {
+     "src": "wrottesley",
+     "pages": [
+      283
+     ]
+    }
+   ],
+   "check": "**12 d**"
+  },
+  {
+   "who": "Mounted archer",
+   "pence": 6,
+   "refs": [
+    {
+     "src": "wrottesley",
+     "pages": [
+      283
+     ]
+    }
+   ],
+   "check": "**6 d**"
+  },
+  {
+   "who": "Crossbowman on foot (at least)",
+   "pence": 3,
+   "refs": [
+    {
+     "src": "morris",
+     "pages": [
+      88
+     ]
+    }
+   ],
+   "check": "3 d como poco"
+  },
+  {
+   "who": "Archer on foot, 1346",
+   "pence": 3,
+   "refs": [
+    {
+     "src": "wrottesley",
+     "pages": [
+      283
+     ]
+    }
+   ],
+   "check": "**3 d** (1346)"
+  },
+  {
+   "who": "Sailor",
+   "pence": 3,
+   "refs": [
+    {
+     "src": "morris",
+     "pages": [
+      107
+     ]
+    }
+   ],
+   "check": "**3 d**; maestre"
+  },
+  {
+   "who": "Levied foot soldier",
+   "pence": 2,
+   "refs": [
+    {
+     "src": "wrottesley",
+     "pages": [
+      283
+     ]
+    },
+    {
+     "src": "morris",
+     "pages": [
+      93
+     ]
+    }
+   ],
+   "check": "**2 d**; su vintenar"
+  },
+  {
+   "who": "Unskilled laborer",
+   "pence": 2,
+   "refs": [
+    {
+     "src": "morris",
+     "pages": [
+      88,
+      138
+     ]
+    }
+   ],
+   "check": "2 d (\"como el infante"
+  }
+ ],
+ "hold": [
+  {
+   "row": "Túnica de trabajo",
+   "pence": [
+    "24.00",
+    "25.41"
+   ]
+  },
+  {
+   "row": "Calzas de tela",
+   "pence": [
+    "13.44"
+   ]
+  },
+  {
+   "row": "Aventail / gorguera",
+   "names": [
+    "Reinforced Harness with Cape",
+    "Pauldrons with Cape",
+    "Legionary Cape",
+    "Caped Leather Harness"
+   ],
+   "pence": [
+    "19.22"
+   ]
+  },
+  {
+   "row": "Aventail / gorguera",
+   "names": [
+    "Ornate Pauldrons with Cape"
+   ],
+   "pence": [
+    "50.10"
+   ]
+  },
+  {
+   "row": "Túnica de trabajo",
+   "names": [
+    "Highland Tartan with Chest Plate"
+   ],
+   "pence": [
+    "25.41"
+   ]
+  },
+  {
+   "row": "Capiello de hierro",
+   "pence": [
+    "596.40"
+   ]
+  },
+  {
+   "names": [
+    "Leather Tabard over Mail",
+    "Rough Fur over Mail"
+   ],
+   "pence": [
+    "880.00"
+   ]
+  },
+  {
+   "names": [
+    "Infantryman Gambeson over Leather Jacket"
+   ],
+   "pence": [
+    "40.76"
+   ]
+  },
+  {
+   "names": [
+    "Luxury Lamellar Vest over Leather"
+   ],
+   "pence": [
+    "167.00"
+   ]
+  },
+  {
+   "names": [
+    "Raider Fur Helmet"
+   ],
+   "pence": [
+    "16.00"
+   ]
+  },
+  {
+   "names": [
+    "Cat"
+   ],
+   "pence": [
+    "4.00"
+   ],
+   "reason": "no work can be cited for it"
+  }
+ ]
+}

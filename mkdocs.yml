@@ -92,5 +92,17 @@ nav:
       - Recruitment by the land: features/recruitment.md
       - Fast mode families: features/fast-mode.md
       - Other changes: features/other-changes.md
+  - Realistic Feudal Life:
+      - About the mod: realistic-feudal-life/index.md
+      - Ultra Realism Mode:
+          - Overview: realistic-feudal-life/ultra-realism/index.md
+          - Weapons: realistic-feudal-life/ultra-realism/weapons.md
+          - Armor: realistic-feudal-life/ultra-realism/armor.md
+          - Clothing and jewelry: realistic-feudal-life/ultra-realism/clothing.md
+          - Horses and tack: realistic-feudal-life/ultra-realism/horses.md
+          - Food and drink: realistic-feudal-life/ultra-realism/food.md
+          - Raw materials and trade goods: realistic-feudal-life/ultra-realism/trade-goods.md
+          - Ships: realistic-feudal-life/ultra-realism/ships.md
+          - Sources: realistic-feudal-life/ultra-realism/sources.md
   - Settings: settings.md
   - FAQ, bugs and roadmap: faq.md
