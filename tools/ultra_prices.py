@@ -187,21 +187,24 @@ def split_how(how, labels):
 
 def way_en(way):
     """What the price of the item is taken from. Returns (words, is an estimate)."""
-    base, _, stack = way.partition(' × ') if re.search(r' × \d+/\d+$', way) and not way.startswith('nivel 4 × 2,5') \
-        else (way, '', '')
-    if way.startswith('nivel 4 × 2,5'):
-        base, m = 'nivel 4 × 2,5', re.search(r'\) × (\d+/\d+)$', way)
-        stack = m[1] if m else ''
+    m = re.search(r' × (\d+/\d+)$', way)
+    base, stack = (way[:m.start()], m[1]) if m else (way, '')
+    if base.startswith('por regla: '):
+        if '× 1,257 por nivel' not in base:
+            die(f'unknown way to price an item: {way!r}')
+        base = 'por regla'
     n = stack.split('/')[0]
     tail = f', {n} pieces' if n and n != '1' else ''
     for start, words, est in (
             ('nivel 4 × 2,5', '2.5 times the ordinary price', True),
             ('nivel 4 de la fuente', 'ordinary', False),
+            ('nivel 5-6 de la fuente, menos la gorguera', 'best, less the collar', True),
             ('nivel 5-6 de la fuente', 'best', False),
             ('lo mejor: fila', 'best', False),
             ('cifra más alta de la fila', 'best', False),
             ('escalón entre el nivel 1 y el 4', None, False),
-            ('una sola cifra', 'only price', False),
+            ('la única compra', 'the only purchase', False),
+            ('por regla', 'stepped up for the tier', True),
             ('estimación escrita', 'ordinary', True),
             ('regla sobre la fila «Lanza de guerra»', 'half a war spear', True),
             ('regla sobre la fila «Espada»', 'twice a one-handed sword', True)):
@@ -273,18 +276,11 @@ def row_table(D, B, rows):
     return out
 
 
-def held(j, row, r):
-    for h in j['hold']:
-        if ('row' not in h or h['row'] == row) and ('names' not in h or r['name'] in h['names']) and r['pence'] in h['pence']:
-            return True
-    return False
-
-
 def items_of(D, j):
     """Every sold item with its page, its rows and the words for its price."""
     names = {r['label']: r for r in j['rows']}
     order = {r['label']: i for i, r in enumerate(j['rows'])}
-    out, kept = {}, []
+    out = {}
     for r in D['items']:
         if r['kind'] in ('goods', 'ship'):
             continue
@@ -292,9 +288,6 @@ def items_of(D, j):
         for lab, _ in parts:
             if lab not in names:
                 die(f'{r["name"]}: row {lab!r} is not in ultra_sources.json')
-        if held(j, parts[0][0], r):
-            kept.append(r)
-            continue
         words, est = [], False
         for lab, way in parts:
             row = D['rows'][lab]
@@ -306,7 +299,7 @@ def items_of(D, j):
         page = GROUP_PAGE[names[parts[0][0]]['group']]
         key = (r['name'], r['level'], r['pence'], ' + '.join(words), est)
         out.setdefault(page, {}).setdefault(r['type'], {})[key] = order[parts[0][0]]
-    return out, kept
+    return out
 
 
 def item_blocks(blocks):
@@ -336,13 +329,14 @@ def equipment_page(D, B, j, page, blocks):
     out += ['## Items in the game', '',
             'The price each item will have. *Priced as* says which historical price it uses. '
             + ('Arrows, bolts and thrown weapons are priced by the whole stack. ' if page == 'weapons' else '')
-            + 'Items that merchants do not sell are left out.', '']
+            + 'Where only one purchase exists, the lowest tier uses its price and each better tier is stepped up from it, about a quarter more for each tier. '
+            'Those steps are an estimate. Items that merchants do not sell are left out.', '']
     return out + item_blocks(blocks.get(page, {}))
 
 
 def goods_rows(D, j):
     by = {r['name']: r for r in D['items'] if r['kind'] == 'goods'}
-    done, kept, out = set(), [], []
+    done, out = set(), []
     for g in j['goods']:
         c = D['goods'].get(g['label']) or die(f'goods row {g["label"]!r} is not in the data')
         r = by.get(g['name'])
@@ -352,15 +346,12 @@ def goods_rows(D, j):
         p = num(c[3])
         if p != Decimal(r['pence']):
             die(f'{g["name"]}: {p} in the table, {r["pence"]} in the list')
-        if held(j, None, r):
-            kept.append(r)
-            continue
         n = count(c[4]) or None
         est = r['state'].startswith('estimación')
         out.append((g, p, n, c[5], est))
     if set(by) - done:
         die(f'goods without a row: {sorted(set(by) - done)}')
-    return out, kept
+    return out
 
 
 COUNTRY = {'Italia': 'Italy', 'Francia': 'France', 'Inglaterra': 'England'}
@@ -372,6 +363,8 @@ def goods_page(D, B, j, page, key, rows):
         'Each price is for the amount one unit has in the game. *Dearest country* is the middle price where the goods cost most, '
         'when prices from several countries were found or only one country has prices. ' + FOOT_EST
         + ' [How the prices were found](index.md#how-the-prices-were-found).', '']
+    if key == 'trade':
+        out += ['Chickens and geese are priced per bird.', '']
     for g in OrderedDict.fromkeys(x[0]['group'] for x in rows if x[0]['page'] == key):
         out += [f'## {g}', '', '| Goods | Amount | Price | Dearest country | Found in | Sources |', '|---|---|---|---|---|---|']
         for x, p, n, dear, est in rows:
@@ -455,11 +448,13 @@ def overview(D, B, j):
             '- Foreign money is turned into English silver pence with the exchange rate of the time '
             f'({B.refs([dict(src="spufford")])}).',
             '- **Ordinary** is the middle price of the accounts found: half are lower and half are higher. A payer who bought many times in ten years counts once.',
-            '- **Cheap** and **best** are real purchases: the lowest and the highest price of ordinary quality. Luxury pieces made for kings are left out. A few of the figures are averages of many purchases, given by a modern study.',
+            '- **Cheap** and **best** are real purchases: the lowest and the highest price of ordinary quality. Most luxury pieces made for kings are left out. A few of the figures are averages of many purchases, given by a modern study.',
             '- **Estimate** means that no purchase of that object was found, or that the game item needs a price the accounts do not give. The page says what the estimate is based on.',
             '- Some figures come from modern studies that read the accounts, not from the accounts themselves. The sources show which.',
             '- Which historical object each game item stands for is our choice. Better items use better prices: the lowest tier uses the cheap price, '
-            'the middle tiers go up to the ordinary price, and the highest tiers use the best one.', '']
+            'the middle tiers go up to the ordinary price, and the highest tiers use the best one.',
+            '- Where only one purchase exists, better tiers are stepped up from it, about a quarter more for each tier. That is an estimate.',
+            '- Chickens and geese are priced per bird.', '']
     return out
 
 
@@ -480,8 +475,8 @@ def build(D, j):
     for r in j['rows']:
         if r['label'] not in D['rows']:
             die(f'row {r["label"]!r} is not in the data')
-    blocks, kept = items_of(D, j)
-    grows, k2 = goods_rows(D, j)
+    blocks = items_of(D, j)
+    grows = goods_rows(D, j)
     P = OrderedDict([('index', overview(D, B, j))])
     for p in ('weapons', 'armor', 'clothing', 'horses'):
         P[p] = equipment_page(D, B, j, p, blocks)
@@ -492,7 +487,7 @@ def build(D, j):
     for k in B.src:
         if k not in B.used:
             print('note: source never used:', k)
-    return {k: '\n'.join(v).rstrip('\n') + '\n' for k, v in P.items()}, B, kept + k2
+    return {k: '\n'.join(v).rstrip('\n') + '\n' for k, v in P.items()}, B
 
 
 # ---------- the check: read the pages back and compare with the data, by another road ----------
@@ -505,7 +500,7 @@ def same(shown, real, what):
         die(f'{what}: page says {shown}, data say {real}')
 
 
-def check(D, j, pages, kept):
+def check(D, j, pages):
     n = Counter()
     data_dir = {}
     # item list, straight from the lines of the file
@@ -562,11 +557,13 @@ def check(D, j, pages, kept):
                             same(re.match(PRICE, c[i]).group(), r[k], f'{name}, {k}')
                     n['kinds'] += 1
     left = {(esc(r['name']), r['level'] or DASH, Decimal(r['pence'])) for r in D['items']} - seen
-    left -= {(esc(r['name']), r['level'] or DASH, Decimal(r['pence'])) for r in kept}
     if left:
         die(f'{len(left)} items of the data are not on the pages: {sorted(left)[:5]}')
     spanish = re.compile(r'\b(fuente|fila|ronda|nivel|estimaci|por regla|armas-|\.md:|\.tsv)\b')
     for page, text in pages.items():
+        plain = re.sub(r'\]\([^)]*\)|&\w+;|&#\d+;', '', text)
+        if ';' in plain:
+            die(f'{page}: a ";" near {plain[max(0, plain.index(";") - 60):plain.index(";")]!r}')
         m = spanish.search(text)
         if m:
             die(f'{page}: internal word {m.group()!r}')
@@ -579,7 +576,7 @@ def main():
         sys.exit(__doc__)
     j = json.loads((HERE / 'ultra_sources.json').read_text(encoding='utf-8'))
     D = load(Path(args[0]))
-    pages, B, kept = build(D, j)
+    pages, B = build(D, j)
     if '--check' in sys.argv:
         for k, t in pages.items():
             if (OUT / f'{k}.md').read_text(encoding='utf-8') != t:
@@ -589,10 +586,9 @@ def main():
         for k, t in pages.items():
             (OUT / f'{k}.md').write_text(t, encoding='utf-8')
     disk = {k: (OUT / f'{k}.md').read_text(encoding='utf-8') for k in pages}
-    n = check(D, j, disk, kept)
+    n = check(D, j, disk)
     print('checked against the data:', ', '.join(f'{v} {k}' for k, v in n.items()))
     print(f'links: {sum(B.links.values())} in all, {len(B.links)} different, {len(B.exact)} of them to the exact page')
-    print(f'left out until the data settle them: {len(kept)}:', ', '.join(sorted({f"{r["name"]} ({r["pence"]})" for r in kept})))
     if '--links' in sys.argv:
         print('\n'.join(B.links))
 

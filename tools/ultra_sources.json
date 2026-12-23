@@ -670,7 +670,7 @@
    "name": "Mace",
    "group": "One-handed weapons",
    "refs": [],
-   "basis": "No price for a plain war mace was found; set equal to the one-handed axe."
+   "basis": "No price for a plain war mace was found. Set equal to the one-handed axe."
   },
   {
    "label": "Daga o cuchillo",
@@ -755,7 +755,7 @@
    "name": "Two-handed sword",
    "group": "Two-handed weapons and polearms",
    "refs": [],
-   "basis": "No price was found; twice the price of a noble’s sword."
+   "basis": "No price was found. Twice the price of a noble’s sword."
   },
   {
    "label": "Hacha grande de guerra",
@@ -776,7 +776,7 @@
    "name": "Two-handed mace",
    "group": "Two-handed weapons and polearms",
    "refs": [],
-   "basis": "No price was found; set equal to the two-handed war axe."
+   "basis": "No price was found. Set equal to the two-handed war axe."
   },
   {
    "label": "Lanza de guerra",
@@ -893,7 +893,7 @@
    "name": "Throwing axe (one)",
    "group": "Thrown weapons and slings",
    "refs": [],
-   "basis": "Nobody sold them under that name; priced as an ordinary work axe."
+   "basis": "Nobody sold them under that name. Priced as an ordinary work axe."
   },
   {
    "label": "Cuchillo arrojadizo (pieza)",
@@ -1271,7 +1271,8 @@
       74
      ]
     }
-   ]
+   ],
+   "note": "The best is a velvet coat with gilt rivets, bought by the Tower of London in 1353-60."
   },
   {
    "label": "Gambesón / aketón",
@@ -1392,7 +1393,7 @@
      ]
     }
    ],
-   "note": "The dearest one found, {436,4}, was sold together with a high collar in Artois in 1315; the best kettle hats of the game use it."
+   "note": "The dearest one found, {436,4}, was sold together with a high collar in Artois in 1315. The best kettle hats of the game use it, less the collar when they have none."
   },
   {
    "label": "Aventail / gorguera",
@@ -2545,11 +2546,11 @@
     {
      "src": "rogers1",
      "pages": [
-      593
+      395
      ]
     }
    ],
-   "basis": "No price was found; the price of second-quality wool cloth by weight."
+   "basis": "No price was found. The best wool plus the days of work needed to make felt of it."
   },
   {
    "label": "Raw Silk (`cotton`)",
@@ -2673,7 +2674,7 @@
      "src": "gpih_clark"
     }
    ],
-   "basis": "No price was found; the price of English lamp oil."
+   "basis": "No price was found. The price of English lamp oil."
   },
   {
    "label": "Iron Ore",
@@ -2767,7 +2768,7 @@
    "group": "Metals",
    "unit": "one ingot of 0.5 kg",
    "refs": [],
-   "basis": "No price was found; set at one shilling a pound."
+   "basis": "No price was found. Set at one shilling a pound."
   },
   {
    "label": "Silver Ore",
@@ -2901,7 +2902,7 @@
    "name": "Cow",
    "page": "trade",
    "group": "Livestock",
-   "unit": "one animal",
+   "unit": "one ox",
    "refs": [
     {
      "src": "rogers1",
@@ -2916,7 +2917,8 @@
       77
      ]
     }
-   ]
+   ],
+   "note": "A cow of the game gives the meat and hides of a large animal, so it is priced as an ox, the better kind. The sources are purchases of oxen in England and Paris."
   },
   {
    "label": "Sheep",
@@ -2996,7 +2998,7 @@
    "name": "Goose",
    "page": "trade",
    "group": "Livestock",
-   "unit": "one animal",
+   "unit": "one bird",
    "refs": [
     {
      "src": "rogers1",
@@ -3024,14 +3026,15 @@
       280
      ]
     }
-   ]
+   ],
+   "note": "The price is for each bird, not for a pair or a lot."
   },
   {
    "label": "Chicken",
    "name": "Chicken",
    "page": "trade",
    "group": "Livestock",
-   "unit": "one animal",
+   "unit": "one bird",
    "refs": [
     {
      "src": "rogers1",
@@ -3060,7 +3063,8 @@
       187
      ]
     }
-   ]
+   ],
+   "note": "The price is for each bird, not for a pair or a lot."
   },
   {
    "label": "Cat",
@@ -3068,7 +3072,8 @@
    "page": "trade",
    "group": "Livestock",
    "unit": "one animal",
-   "refs": []
+   "refs": [],
+   "basis": "The value the Welsh laws set for a grown cat, known only from modern summaries."
   },
   {
    "label": "Dog",
@@ -3081,7 +3086,7 @@
      "src": "ferguson"
     }
    ],
-   "basis": "The value the Welsh laws set for an ordinary dog; read in a modern study."
+   "basis": "The value the Welsh laws set for an ordinary dog. Read in a modern study."
   }
  ],
  "ships": [
@@ -3286,105 +3291,11 @@
     {
      "src": "morris",
      "pages": [
-      88,
       138
      ]
     }
    ],
    "check": "2 d (\"como el infante"
-  }
- ],
- "hold": [
-  {
-   "row": "Túnica de trabajo",
-   "pence": [
-    "24.00",
-    "25.41"
-   ]
-  },
-  {
-   "row": "Calzas de tela",
-   "pence": [
-    "13.44"
-   ]
-  },
-  {
-   "row": "Aventail / gorguera",
-   "names": [
-    "Reinforced Harness with Cape",
-    "Pauldrons with Cape",
-    "Legionary Cape",
-    "Caped Leather Harness"
-   ],
-   "pence": [
-    "19.22"
-   ]
-  },
-  {
-   "row": "Aventail / gorguera",
-   "names": [
-    "Ornate Pauldrons with Cape"
-   ],
-   "pence": [
-    "50.10"
-   ]
-  },
-  {
-   "row": "Túnica de trabajo",
-   "names": [
-    "Highland Tartan with Chest Plate"
-   ],
-   "pence": [
-    "25.41"
-   ]
-  },
-  {
-   "row": "Capiello de hierro",
-   "pence": [
-    "596.40"
-   ]
-  },
-  {
-   "names": [
-    "Leather Tabard over Mail",
-    "Rough Fur over Mail"
-   ],
-   "pence": [
-    "880.00"
-   ]
-  },
-  {
-   "names": [
-    "Infantryman Gambeson over Leather Jacket"
-   ],
-   "pence": [
-    "40.76"
-   ]
-  },
-  {
-   "names": [
-    "Luxury Lamellar Vest over Leather"
-   ],
-   "pence": [
-    "167.00"
-   ]
-  },
-  {
-   "names": [
-    "Raider Fur Helmet"
-   ],
-   "pence": [
-    "16.00"
-   ]
-  },
-  {
-   "names": [
-    "Cat"
-   ],
-   "pence": [
-    "4.00"
-   ],
-   "reason": "no work can be cited for it"
   }
  ]
 }

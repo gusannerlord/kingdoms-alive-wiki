@@ -42,7 +42,7 @@ What people earned in a day, in England:
 | Archer on foot, 1346 | 3d | Wrottesley, p. [283](https://archive.org/details/CrecyAndCalais/page/n315) |
 | Sailor | 3d | Morris, p. [107](https://archive.org/details/welshwarsofedwar00morr/page/n122) |
 | Levied foot soldier | 2d | Wrottesley, p. [283](https://archive.org/details/CrecyAndCalais/page/n315)<br>Morris, p. [93](https://archive.org/details/welshwarsofedwar00morr/page/n108) |
-| Unskilled laborer | 2d | Morris, p. [88](https://archive.org/details/welshwarsofedwar00morr/page/n103), [138](https://archive.org/details/welshwarsofedwar00morr/page/n153) |
+| Unskilled laborer | 2d | Morris, p. [138](https://archive.org/details/welshwarsofedwar00morr/page/n153) |
 
 How many days each had to serve to pay for these, at the ordinary price:
 
@@ -59,7 +59,9 @@ How many days each had to serve to pay for these, at the ordinary price:
 - The prices come from accounts of 1250 to 1360: what kings, bishops, colleges, nobles and the papal court wrote down when they bought something. Most are from England, France and the papal court in Avignon, with a few from Italy, Germany, Spain and Norway. Where nothing was found in those years, a slightly later price is used and the page says so.
 - Foreign money is turned into English silver pence with the exchange rate of the time ([Spufford](https://memdb.libraries.rutgers.edu/spufford-currency)).
 - **Ordinary** is the middle price of the accounts found: half are lower and half are higher. A payer who bought many times in ten years counts once.
-- **Cheap** and **best** are real purchases: the lowest and the highest price of ordinary quality. Luxury pieces made for kings are left out. A few of the figures are averages of many purchases, given by a modern study.
+- **Cheap** and **best** are real purchases: the lowest and the highest price of ordinary quality. Most luxury pieces made for kings are left out. A few of the figures are averages of many purchases, given by a modern study.
 - **Estimate** means that no purchase of that object was found, or that the game item needs a price the accounts do not give. The page says what the estimate is based on.
 - Some figures come from modern studies that read the accounts, not from the accounts themselves. The sources show which.
 - Which historical object each game item stands for is our choice. Better items use better prices: the lowest tier uses the cheap price, the middle tiers go up to the ordinary price, and the highest tiers use the best one.
+- Where only one purchase exists, better tiers are stepped up from it, about a quarter more for each tier. That is an estimate.
+- Chickens and geese are priced per bird.

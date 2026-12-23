@@ -40,7 +40,7 @@ What horses, mules, camels and saddles cost between 1250 and 1360, and the price
 
 ## Items in the game
 
-The price each item will have. *Priced as* says which historical price it uses. Items that merchants do not sell are left out.
+The price each item will have. *Priced as* says which historical price it uses. Where only one purchase exists, the lowest tier uses its price and each better tier is stepped up from it, about a quarter more for each tier. Those steps are an estimate. Items that merchants do not sell are left out.
 
 ??? note "Horses and pack animals (27)"
 
@@ -66,12 +66,12 @@ The price each item will have. *Priced as* says which historical price it uses. 
     | Steppe Horse | 1 | £5 | Rouncey: ordinary |
     | Sturgian Native | 1 | £5 | Rouncey: ordinary |
     | Battanian Hobby | 2 | £5 | Rouncey: ordinary |
-    | Camel | 1 | £3 13s 9d | Riding camel: only price |
-    | War Camel | 3 | £7 7s 7d *(estimate)* | War camel: only price |
+    | Camel | 1 | £3 13s 9d | Riding camel: ordinary |
+    | War Camel | 3 | £7 7s 7d *(estimate)* | War camel: ordinary |
     | Mule | 1 | £3 5s 4d | Mule: ordinary |
     | Saddle Horse | 1 | £3 2d | Pack horse: ordinary |
     | Sumpter Horse | 1 | £3 2d | Pack horse: ordinary |
-    | Pack Camel | 1 | £3 5s 4d *(estimate)* | Pack camel: only price |
+    | Pack Camel | 1 | £3 5s 4d *(estimate)* | Pack camel: ordinary |
     | Work Horse | 1 | 18s | Cart horse: ordinary |
 
 ??? note "Horse harnesses (14)"
@@ -91,4 +91,4 @@ The price each item will have. *Priced as* says which historical price it uses. 
     | Steppe Saddle | 1 | 8s 7d | Saddle with bridle and straps: between cheap and ordinary |
     | Striped Leather Harness | 1 | 8s 7d | Saddle with bridle and straps: between cheap and ordinary |
     | Rough Cavalry Saddle | 2 | 10s 5d | Saddle with bridle and straps: between cheap and ordinary |
-    | Camel Saddle | 1 | 11s 3d *(estimate)* | Camel or pack saddle: only price |
+    | Camel Saddle | 1 | 11s 3d *(estimate)* | Camel or pack saddle: ordinary |

@@ -16,7 +16,7 @@ What swords, axes, spears, bows and crossbows cost between 1250 and 1360, and th
 | **Common sword**<br><small>One figure: the average of 15 purchases of 1294-1339.</small> | — | 3s 5d | — | 1 price, 1 account | Storey, p. [123](http://virtuabis.free.fr/Technology%20and%20Military%20Policy%20in%20Medieval%20England.pdf#page=123) |
 | **Noble’s sword**<br><small>Two of the three are valuations, not purchases.</small> | — | 15s 1d | — | 3 prices, 2 accounts | Storey, p. [110](http://virtuabis.free.fr/Technology%20and%20Military%20Policy%20in%20Medieval%20England.pdf#page=110)<br>Richard, Artois, p. [225](https://archive.org/details/unepetiteniecede00rich/page/n242) |
 | **One-handed axe**<br><small>Almost all are work axes. The ordinary price is a noble’s hunting axe of 1316, chosen over the middle price of all of them, 8d.</small> | 8d | 1s 5d | 3s | 17 prices, 16 accounts | Rogers II, p. [566](https://archive.org/details/cu31924052143736/page/n587), [567](https://archive.org/details/cu31924052143736/page/n588), [568](https://archive.org/details/cu31924052143736/page/n589), [569](https://archive.org/details/cu31924052143736/page/n590), [570](https://archive.org/details/cu31924052143736/page/n591), [571](https://archive.org/details/cu31924052143736/page/n592), [572](https://archive.org/details/cu31924052143736/page/n593), [573](https://archive.org/details/cu31924052143736/page/n594)<br>Gay II, p. [2](https://archive.org/details/glossairearcho02gayv/page/n21)<br>Papal accounts 1335-62, p. [150](https://archive.org/details/dieausgabendera00churgoog/page/n171), [561](https://archive.org/details/dieausgabendera00churgoog/page/n582)<br>Riley, p. [284](https://archive.org/details/b2485881x/page/n369) |
-| **Mace**<br><small>Estimate. No price for a plain war mace was found; set equal to the one-handed axe.</small> | — | 1s 5d *(estimate)* | — | — | — |
+| **Mace**<br><small>Estimate. No price for a plain war mace was found. Set equal to the one-handed axe.</small> | — | 1s 5d *(estimate)* | — | — | — |
 | **Dagger or knife**<br><small>The purchases are mostly large kitchen knives.</small> | 2d | 7.5d | 2s 7d | 11 prices, 10 accounts | Swinfield, p. [57](https://archive.org/details/arollhouseholde00webbgoog/page/n75)<br>Rogers II, p. [568](https://archive.org/details/cu31924052143736/page/n589), [569](https://archive.org/details/cu31924052143736/page/n590), [570](https://archive.org/details/cu31924052143736/page/n591), [571](https://archive.org/details/cu31924052143736/page/n592), [572](https://archive.org/details/cu31924052143736/page/n593)<br>Riley, p. [109](https://archive.org/details/b2485881x/page/n194)<br>Papal accounts 1335-62, p. [150](https://archive.org/details/dieausgabendera00churgoog/page/n171) |
 | **Smith’s hammer** | — | 6d | — | 1 price, 1 account | Rogers II, p. [573](https://archive.org/details/cu31924052143736/page/n594) |
 | **Wooden mallet** | — | 1.7d | — | 1 price, 1 account | Rogers II, p. [567](https://archive.org/details/cu31924052143736/page/n588) |
@@ -26,9 +26,9 @@ What swords, axes, spears, bows and crossbows cost between 1250 and 1360, and th
 
 | Kind | Cheap | Ordinary | Best | Found in | Sources |
 |---|---|---|---|---|---|
-| **Two-handed sword**<br><small>Estimate. No price was found; twice the price of a noble’s sword.</small> | — | £1 10s 2d *(estimate)* | — | — | — |
+| **Two-handed sword**<br><small>Estimate. No price was found. Twice the price of a noble’s sword.</small> | — | £1 10s 2d *(estimate)* | — | — | — |
 | **Two-handed war axe**<br><small>Estimate. Between 1 and 1.5 times a poleaxe bought in Southampton in 1385.</small> | — | 2s 11d *(estimate)* | — | — | Rogers II, p. [559](https://archive.org/details/cu31924052143736/page/n580) |
-| **Two-handed mace**<br><small>Estimate. No price was found; set equal to the two-handed war axe.</small> | — | 2s 11d *(estimate)* | — | — | — |
+| **Two-handed mace**<br><small>Estimate. No price was found. Set equal to the two-handed war axe.</small> | — | 2s 11d *(estimate)* | — | — | — |
 | **War spear or lance** | — | 1s 4d | — | 4 prices, 3 accounts | Storey, p. [123](http://virtuabis.free.fr/Technology%20and%20Military%20Policy%20in%20Medieval%20England.pdf#page=123)<br>Papal accounts 1316-34, p. [340](https://archive.org/details/dieausgabendera00schgoog/page/n508), [342](https://archive.org/details/dieausgabendera00schgoog/page/n510), [349](https://archive.org/details/dieausgabendera00schgoog/page/n517) |
 | **Common polearm (guisarme)** | 6d | 1s 11d | 4s 6d | 5 prices, 4 accounts | Storey, p. [123](http://virtuabis.free.fr/Technology%20and%20Military%20Policy%20in%20Medieval%20England.pdf#page=123)<br>Richardson, p. [151](https://etheses.whiterose.ac.uk/id/eprint/3919/1/Thom_Richardson_thesis_final.pdf#page=151)<br>Papal accounts 1316-34, p. [344](https://archive.org/details/dieausgabendera00schgoog/page/n512)<br>Papal accounts 1335-62, p. [165](https://archive.org/details/dieausgabendera00churgoog/page/n186), [411](https://archive.org/details/dieausgabendera00churgoog/page/n432) |
 | **Scythe** | 6d | 1s 2d | 3s 4d | 11 prices, 8 accounts | Rogers II, p. [569](https://archive.org/details/cu31924052143736/page/n590), [570](https://archive.org/details/cu31924052143736/page/n591), [571](https://archive.org/details/cu31924052143736/page/n592), [572](https://archive.org/details/cu31924052143736/page/n593), [573](https://archive.org/details/cu31924052143736/page/n594) |
@@ -40,7 +40,7 @@ What swords, axes, spears, bows and crossbows cost between 1250 and 1360, and th
 | Kind | Cheap | Ordinary | Best | Found in | Sources |
 |---|---|---|---|---|---|
 | **Javelin (one)**<br><small>Estimate. Half the price of a war spear.</small> | — | 8.1d *(estimate)* | — | — | — |
-| **Throwing axe (one)**<br><small>Estimate. Nobody sold them under that name; priced as an ordinary work axe.</small> | — | 8d *(estimate)* | — | — | — |
+| **Throwing axe (one)**<br><small>Estimate. Nobody sold them under that name. Priced as an ordinary work axe.</small> | — | 8d *(estimate)* | — | — | — |
 | **Throwing knife (one)**<br><small>Estimate. Priced as a plain kitchen knife.</small> | — | 3d *(estimate)* | — | — | — |
 | **Sling**<br><small>Estimate. A small part of the price of a crossbowman’s belt.</small> | — | 2d *(estimate)* | — | — | — |
 | **Sling stone (one)**<br><small>Estimate. The day’s pay of a laborer who gathers 100.</small> | — | 0.02d *(estimate)* | — | — | — |
@@ -52,7 +52,7 @@ What swords, axes, spears, bows and crossbows cost between 1250 and 1360, and th
 | Kind | Cheap | Ordinary | Best | Found in | Sources |
 |---|---|---|---|---|---|
 | **Plain bow**<br><small>Includes prices up to 1399.</small> | 7d | 1s | 1s 5d | 8 prices, 7 accounts | Storey, p. [123](http://virtuabis.free.fr/Technology%20and%20Military%20Policy%20in%20Medieval%20England.pdf#page=123)<br>Richardson, p. [132](https://etheses.whiterose.ac.uk/id/eprint/3919/1/Thom_Richardson_thesis_final.pdf#page=132), [139](https://etheses.whiterose.ac.uk/id/eprint/3919/1/Thom_Richardson_thesis_final.pdf#page=139), [140](https://etheses.whiterose.ac.uk/id/eprint/3919/1/Thom_Richardson_thesis_final.pdf#page=140), [142](https://etheses.whiterose.ac.uk/id/eprint/3919/1/Thom_Richardson_thesis_final.pdf#page=142), [149](https://etheses.whiterose.ac.uk/id/eprint/3919/1/Thom_Richardson_thesis_final.pdf#page=149)<br>Rogers II, p. [559](https://archive.org/details/cu31924052143736/page/n580) |
-| **Painted bow**<br><small>Includes prices up to 1378.</small> | — | 2s 5d | — | 5 prices, 3 accounts | Richardson, p. [133](https://etheses.whiterose.ac.uk/id/eprint/3919/1/Thom_Richardson_thesis_final.pdf#page=133), [139](https://etheses.whiterose.ac.uk/id/eprint/3919/1/Thom_Richardson_thesis_final.pdf#page=139), [144](https://etheses.whiterose.ac.uk/id/eprint/3919/1/Thom_Richardson_thesis_final.pdf#page=144), [145](https://etheses.whiterose.ac.uk/id/eprint/3919/1/Thom_Richardson_thesis_final.pdf#page=145) |
+| **Painted bow**<br><small>Includes prices up to 1378.</small> | 2s | 2s 5d | — | 5 prices, 3 accounts | Richardson, p. [133](https://etheses.whiterose.ac.uk/id/eprint/3919/1/Thom_Richardson_thesis_final.pdf#page=133), [139](https://etheses.whiterose.ac.uk/id/eprint/3919/1/Thom_Richardson_thesis_final.pdf#page=139), [144](https://etheses.whiterose.ac.uk/id/eprint/3919/1/Thom_Richardson_thesis_final.pdf#page=144), [145](https://etheses.whiterose.ac.uk/id/eprint/3919/1/Thom_Richardson_thesis_final.pdf#page=145) |
 | **Composite bow**<br><small>Estimate. Between 3 and 6 times a plain bow, as with the wooden and composite bows of crossbows.</small> | — | 4s 6d *(estimate)* | — | — | Richardson, p. [123](https://etheses.whiterose.ac.uk/id/eprint/3919/1/Thom_Richardson_thesis_final.pdf#page=123) |
 | **Light crossbow (one foot)** | 1s 3d | 2s 10d | 3s 7d | 9 prices, 6 accounts | Storey, p. [123](http://virtuabis.free.fr/Technology%20and%20Military%20Policy%20in%20Medieval%20England.pdf#page=123)<br>Papal accounts 1316-34, p. [346](https://archive.org/details/dieausgabendera00schgoog/page/n514)<br>Papal accounts 1335-62, p. [381](https://archive.org/details/dieausgabendera00churgoog/page/n402), [635](https://archive.org/details/dieausgabendera00churgoog/page/n656), [726](https://archive.org/details/dieausgabendera00churgoog/page/n747), [728](https://archive.org/details/dieausgabendera00churgoog/page/n749)<br>Gay I, p. [42](https://archive.org/details/glossairearcho01gayv/page/n53) |
 | **War crossbow (two feet)** | 1s 2d | 3s 9d | 5s | 8 prices, 4 accounts | Storey, p. [113](http://virtuabis.free.fr/Technology%20and%20Military%20Policy%20in%20Medieval%20England.pdf#page=113), [123](http://virtuabis.free.fr/Technology%20and%20Military%20Policy%20in%20Medieval%20England.pdf#page=123)<br>Papal accounts 1335-62, p. [53](https://archive.org/details/dieausgabendera00churgoog/page/n74)<br>Gay I, p. [42](https://archive.org/details/glossairearcho01gayv/page/n53) |
@@ -68,7 +68,7 @@ What swords, axes, spears, bows and crossbows cost between 1250 and 1360, and th
 
 ## Items in the game
 
-The price each item will have. *Priced as* says which historical price it uses. Arrows, bolts and thrown weapons are priced by the whole stack. Items that merchants do not sell are left out.
+The price each item will have. *Priced as* says which historical price it uses. Arrows, bolts and thrown weapons are priced by the whole stack. Where only one purchase exists, the lowest tier uses its price and each better tier is stepped up from it, about a quarter more for each tier. Those steps are an estimate. Items that merchants do not sell are left out.
 
 ??? note "One-handed weapons (133)"
 
@@ -204,8 +204,8 @@ The price each item will have. *Priced as* says which historical price it uses. 
     | Highland Dagger | 3 | 4.8d | Dagger or knife: between cheap and ordinary |
     | Seax | 3 | 4.8d | Dagger or knife: between cheap and ordinary |
     | Broad Skaen | 4 | 7.5d | Dagger or knife: ordinary |
-    | Blacksmith Hammer | 1 | 6d | Smith’s hammer: only price |
-    | Wooden Hammer | 1 | 1.7d | Wooden mallet: only price |
+    | Blacksmith Hammer | 1 | 6d | Smith’s hammer: the only purchase |
+    | Wooden Hammer | 1 | 1.7d | Wooden mallet: the only purchase |
     | Sickle | 1 | 2d | Hoe: between cheap and ordinary |
 
 ??? note "Two-handed weapons (44)"
@@ -328,7 +328,7 @@ The price each item will have. *Priced as* says which historical price it uses. 
     | Voulge | 6 | 4s 6d | Common polearm (guisarme): best |
     | Scythe | 1 | 6d | Scythe: between cheap and ordinary |
     | Pitchfork | 1 | 1d | Pitchfork: between cheap and ordinary |
-    | Iron Pitchfork | 1 | 4d | Iron fork: only price |
+    | Iron Pitchfork | 1 | 4d | Iron fork: the only purchase |
 
 ??? note "Thrown weapons (27)"
 
@@ -374,8 +374,8 @@ The price each item will have. *Priced as* says which historical price it uses. 
 
     | Item | Tier | Price | Priced as |
     |---|---|---|---|
-    | Stone Sling Bullets | 1 | 0.36d *(estimate)* | Sling stone (one): only price, 18 pieces |
-    | Chiseled Sling Bullets | 3 | 1.6d *(estimate)* | Cut sling stone (one): only price, 16 pieces |
+    | Stone Sling Bullets | 1 | 0.36d *(estimate)* | Sling stone (one): ordinary, 18 pieces |
+    | Chiseled Sling Bullets | 3 | 1.6d *(estimate)* | Cut sling stone (one): ordinary, 16 pieces |
     | Lead Sling Bullets | 4 | 2.1d *(estimate)* | Lead sling bullet (one): ordinary, 15 pieces |
 
 ??? note "Bows (19)"
@@ -431,7 +431,7 @@ The price each item will have. *Priced as* says which historical price it uses. 
     | Piercing Arrows | 4 | 1s 4d | Sheaf of 24 arrows: ordinary, 23 pieces |
     | Stacked Bodkin Arrows | 4 | 1s 10d | Sheaf of 24 arrows: ordinary, 32 pieces |
     | Stacked Steppe Arrows | 4 | 2s 1d | Sheaf of 24 arrows: ordinary, 36 pieces |
-    | Burning Arrows | 2 | 4s *(estimate)* | Fire arrow (one): only price, 27 pieces |
+    | Burning Arrows | 2 | 5s 1d *(estimate)* | Fire arrow (one): stepped up for the tier, 27 pieces |
 
 ??? note "Bolts (5)"
 
