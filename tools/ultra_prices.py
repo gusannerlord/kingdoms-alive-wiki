@@ -198,7 +198,7 @@ def way_en(way):
     for start, words, est in (
             ('nivel 4 × 2,5', '2.5 times the ordinary price', True),
             ('nivel 4 de la fuente', 'ordinary', False),
-            ('nivel 5-6 de la fuente, menos la gorguera', 'best, less the collar', True),
+            ('nivel 5-6 de la fuente, menos', 'best, less an ordinary collar', True),
             ('nivel 5-6 de la fuente', 'best', False),
             ('lo mejor: fila', 'best', False),
             ('cifra más alta de la fila', 'best', False),
@@ -209,6 +209,8 @@ def way_en(way):
             ('regla sobre la fila «Lanza de guerra»', 'half a war spear', True),
             ('regla sobre la fila «Espada»', 'twice a one-handed sword', True)):
         if base.startswith(start):
+            if start == 'nivel 5-6 de la fuente' and base != start:
+                break
             return words, est, tail
     die(f'unknown way to price an item: {way!r}')
 
