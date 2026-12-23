@@ -2,8 +2,8 @@
 
 What raw materials, trade goods and livestock cost between 1250 and 1360, by the weight the goods have in the game.
 
-!!! warning "In development"
-    Ultra Realism Mode cannot be played yet. The figures on this page may still change.
+!!! warning "Coming soon"
+    Ultra Realism Mode will be available soon as a separate module for Realistic Feudal Life. It cannot be played yet. The figures on this page may still change.
 
 Each price is for the amount one unit has in the game. *Dearest country* is the middle price where the goods cost most, when prices from several countries were found or only one country has prices. An *estimate* is a price worked out from other prices, because no purchase of that object was found. [How the prices were found](index.md#how-the-prices-were-found).
 

@@ -2,8 +2,8 @@
 
 What armor, helmets, shields and horse armor cost between 1250 and 1360, and the price of every piece in the game.
 
-!!! warning "In development"
-    Ultra Realism Mode cannot be played yet. The figures on this page may still change.
+!!! warning "Coming soon"
+    Ultra Realism Mode will be available soon as a separate module for Realistic Feudal Life. It cannot be played yet. The figures on this page may still change.
 
 *Cheap* and *best* are the lowest and highest ordinary purchases found, *ordinary* is the middle price, or the only one. A dash means there are too few prices to tell. An *estimate* is a price worked out from other prices, because no purchase of that object was found. [How the prices were found](index.md#how-the-prices-were-found).
 

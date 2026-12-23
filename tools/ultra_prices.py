@@ -239,7 +239,7 @@ BLOCKS = OrderedDict([
     ('Crossbow', 'Crossbows'), ('Arrows', 'Arrows'), ('Bolts', 'Bolts'), ('BodyArmor', 'Body armor'),
     ('HeadArmor', 'Head armor'), ('Cape', 'Shoulder armor'), ('HandArmor', 'Arm armor'), ('LegArmor', 'Leg armor'),
     ('Shield', 'Shields'), ('Horse', 'Horses and pack animals'), ('HorseHarness', 'Horse harnesses')])
-WARN = ('!!! warning "In development"\n    Ultra Realism Mode cannot be played yet. The figures on this page may still change.\n')
+WARN = ('!!! warning "Coming soon"\n    Ultra Realism Mode will be available soon as a separate module for Realistic Feudal Life. It cannot be played yet. The figures on this page may still change.\n')
 FOOT_EST = 'An *estimate* is a price worked out from other prices, because no purchase of that object was found.'
 
 
@@ -415,8 +415,8 @@ def ships_page(D, B, j):
 def overview(D, B, j):
     pay = {}
     out = ['# Ultra Realism Mode', '',
-           'A planned mode of Realistic Feudal Life in which everything costs what it cost in the Middle Ages, in pounds, shillings and pence.', '',
-           '!!! warning "In development"\n    This mode cannot be played yet. The figures on these pages may still change before it comes out.\n',
+           'A mode for Realistic Feudal Life in which everything costs what it cost in the Middle Ages, in pounds, shillings and pence. It will be available soon as a separate module.', '',
+           '!!! warning "Coming soon"\n    Ultra Realism Mode will be available soon as a separate module for Realistic Feudal Life. It cannot be played yet. The figures on these pages may still change before it comes out.\n',
            '## What the mode will be', '',
            'Weapons, armor, horses, food, goods and ships will have the prices found in accounts of the years 1250 to 1360. '
            'The usual prices of the game will not be used.', '',

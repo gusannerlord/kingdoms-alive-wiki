@@ -2,8 +2,8 @@
 
 What ships cost in the 13th century, and the price of every ship in the game.
 
-!!! warning "In development"
-    Ultra Realism Mode cannot be played yet. The figures on this page may still change.
+!!! warning "Coming soon"
+    Ultra Realism Mode will be available soon as a separate module for Realistic Feudal Life. It cannot be played yet. The figures on this page may still change.
 
 Few prices of ships are known. Most ships of the game use the price of the nearest kind. [How the prices were found](index.md#how-the-prices-were-found).
 

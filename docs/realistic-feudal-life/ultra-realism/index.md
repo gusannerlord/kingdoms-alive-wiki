@@ -1,9 +1,9 @@
 # Ultra Realism Mode
 
-A planned mode of Realistic Feudal Life in which everything costs what it cost in the Middle Ages, in pounds, shillings and pence.
+A mode for Realistic Feudal Life in which everything costs what it cost in the Middle Ages, in pounds, shillings and pence. It will be available soon as a separate module.
 
-!!! warning "In development"
-    This mode cannot be played yet. The figures on these pages may still change before it comes out.
+!!! warning "Coming soon"
+    Ultra Realism Mode will be available soon as a separate module for Realistic Feudal Life. It cannot be played yet. The figures on these pages may still change before it comes out.
 
 ## What the mode will be
 

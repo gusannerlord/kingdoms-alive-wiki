@@ -2,8 +2,8 @@
 
 Every work used for the prices, and what was taken from it. On the price pages, the page numbers open the scanned book at that page.
 
-!!! warning "In development"
-    Ultra Realism Mode cannot be played yet. The figures on this page may still change.
+!!! warning "Coming soon"
+    Ultra Realism Mode will be available soon as a separate module for Realistic Feudal Life. It cannot be played yet. The figures on this page may still change.
 
 | Work | Year | What was taken from it |
 |---|---|---|
