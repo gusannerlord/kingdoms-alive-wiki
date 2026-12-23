@@ -1,6 +1,6 @@
 # Sources
 
-Every work used for the prices, and what was taken from it. On the price pages, the page numbers open the scanned book at that page.
+Every work used for the prices and the wages, and what was taken from it. On the price pages, the page numbers open the scanned book at that page.
 
 !!! warning "Coming soon"
     Ultra Realism Mode will be available soon as a separate module for Realistic Feudal Life. It cannot be played yet. The figures on this page may still change.
@@ -23,8 +23,9 @@ Every work used for the prices, and what was taken from it. On the price pages, 
 | **Gay II**<br>V. Gay and H. Stein, [*Glossaire archéologique du Moyen Âge et de la Renaissance, vol. II*](https://archive.org/details/glossairearcho02gayv) | 1928 | Dated extracts from accounts: shields bought in Limoges, war saddles. |
 | **Herbert-Davies**<br>E. L. Herbert-Davies, [*The Warhorse in England Under Edward I and Edward II: 1272-1327 (doctoral thesis, University of Leeds)*](https://etheses.whiterose.ac.uk/id/eprint/35279/1/The%20Warhorse%20in%20England%20Under%20Edward%20I%20and%20Edward%20II%201272-1327%20.pdf) | 2024 | Values and prices of war horses, coursers and rounceys in England. |
 | **Ibn Battuta IV**<br>Ibn Battuta, translated by C. Defrémery and B. R. Sanguinetti, [*Voyages d’Ibn Batoutah, vol. IV*](https://archive.org/details/voyagesdibnbato00sanggoog) | 1858 | Two riding camels bought in the Sahara in 1353. |
+| **Ingamells**<br>R. L. Ingamells, [*The Household Knights of Edward I, vol. II (doctoral thesis, Durham University)*](https://etheses.durham.ac.uk/id/eprint/1509) | 1992 | What a knight of the king’s household was paid for a year, and for a day of service. |
 | **London Letter-Book G**<br>R. R. Sharpe (editor), [*Calendar of Letter-Books of the City of London: G, 1352-1374*](https://www.british-history.ac.uk/london-letter-books/volg/pp51-67) | 1905 | The legal price of ale in London in 1356. |
-| **Morris**<br>J. E. Morris, [*The Welsh Wars of Edward I*](https://archive.org/details/welshwarsofedwar00morr) | 1901 | Daily pay of soldiers and workmen, 1277-1295. |
+| **Morris**<br>J. E. Morris, [*The Welsh Wars of Edward I*](https://archive.org/details/welshwarsofedwar00morr) | 1901 | Daily pay of soldiers and workmen, 1277-1295, and the rules of feudal service and of the levy. |
 | **Munch**<br>P. A. Munch (editor), [*Pavelige nuntiers regnskabs- og dagböger, førte under tiende-opkrævningen i Norden 1282-1334*](https://archive.org/details/paveligenuntier00nuncgoog) | 1864 | Walrus tusks from Greenland sold in Bergen in 1327. |
 | **Nicolas I**<br>N. H. Nicolas, [*A History of the Royal Navy, vol. I*](https://archive.org/details/ahistoryroyalna00nicogoog) | 1847 | A galley, two barges and small ships paid for by the English Crown in 1282. |
 | **Papal accounts 1316-34**<br>K. H. Schäfer (editor), [*Die Ausgaben der Apostolischen Kammer unter Johann XXII.*](https://archive.org/details/dieausgabendera00schgoog) | 1911 | The spending of the papal court from 1316 to 1334: armor, lances, crossbows, shields, silk, meat, fish, poultry, gold crowns. |
@@ -41,6 +42,7 @@ Every work used for the prices, and what was taken from it. On the price pages, 
 | **Storey**<br>R. Storey, [*Technology and Military Policy in Medieval England, c.1250-1350 (doctoral thesis, University of Reading)*](http://virtuabis.free.fr/Technology%20and%20Military%20Policy%20in%20Medieval%20England.pdf) | 2003 | Average prices of arms and armor in English royal accounts of 1294-1339, and many single purchases. The page numbers are those of the linked PDF. |
 | **Swinfield**<br>J. Webb (editor), [*A Roll of the Household Expenses of Richard de Swinfield, Bishop of Hereford, 1289-1290*](https://archive.org/details/arollhouseholde00webbgoog) | 1854 | A larder knife and a furred cap. |
 | **Veale, ch. VII**<br>E. M. Veale, [*The English Fur Trade in the Later Middle Ages, chapter VII*](https://www.british-history.ac.uk/london-record-soc/vol38/pp133-155) | 1966 | Squirrel skins bought for the English royal wardrobe, 1330-1345. |
+| **Walker**<br>S. Walker, [*Profit and Loss in the Hundred Years War: the Subcontracts of Sir John Strother, 1374*](https://deremilitari.org/2014/08/profit-and-loss-in-the-hundred-years-war-the-subcontracts-of-sir-john-strother-1374/) | 1985 | The war bonus paid for each man-at-arms, and the usual daily pay in 1374. |
 | **Warhorse project**<br>G. Baker, Medieval Warhorse project, University of Exeter, [*Managing England’s royal warhorses in the fourteenth century*](https://medievalwarhorse.exeter.ac.uk/2020/08/28/managing-englands-royal-warhorses-in-the-fourteenth-century/) | 2020 | Great horses bought in Spain for Edward III in 1334-35. |
 | **Windsor roll 1278**<br>S. Lysons (editor), [*Copy of a roll of purchases made for the tournament of Windsor Park, in the sixth year of King Edward the First, in Archaeologia, vol. XVII*](https://archive.org/details/archaeologiaormi17sociuoft) | 1814 | Purchases of 1278 for a royal tournament: saddles, leather armor, leather helmets, furs, padded caps. |
 | **Wrottesley**<br>G. Wrottesley, [*Crécy and Calais, from the Original Records in the Public Record Office*](https://archive.org/details/CrecyAndCalais) | 1898 | Daily pay in the English army of 1346-47. |

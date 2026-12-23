@@ -423,7 +423,8 @@ def overview(D, B, j):
            '## The price lists', '']
     for p, (t, intro) in PAGES.items():
         out.append(f'- [{t}]({p}.md)')
-    out += ['- [Sources](sources.md): every work used, with links', '',
+    out += ['- [Wages](wages.md): what soldiers earned, and the pay of every troop',
+            '- [Sources](sources.md): every work used, with links', '',
             '## How to read the prices', '',
             '- **d** is a penny, **s** is a shilling, **£** is a pound.',
             '- 12 pence make 1 shilling. 20 shillings make 1 pound. A pound is 240 pence.',
@@ -436,7 +437,8 @@ def overview(D, B, j):
             die(f'wage of {w["who"]}: {w["check"]!r} is not in the data')
         pay[w['who']] = w['pence']
         out.append(f'| {w["who"]} | {money(w["pence"])} | {B.refs(w["refs"])} |')
-    out += ['', 'How many days each had to serve to pay for these, at the ordinary price:', '',
+    out += ['', 'More of them, and what each troop will be paid in the mode: [Wages](wages.md).', '',
+            'How many days each had to serve to pay for these, at the ordinary price:', '',
             '| | Price | Archer on foot | Squire or man-at-arms | Knight |', '|---|---|---|---|---|']
     who = ['Archer on foot, 1346', 'Squire or man-at-arms', 'Knight']
     for lab in ('Espada común', 'Bacinete', 'Cota de malla / haubergeon de hierro', 'Rocín', 'Destrier o gran caballo de guerra'):
@@ -460,8 +462,69 @@ def overview(D, B, j):
     return out
 
 
+# Troops shown as examples: name, line, tier. Their tier and horse were read from the game's own files.
+TROOPS = [('Vlandian Recruit', 'foot', 1), ('Imperial Archer', 'foot', 2), ('Vlandian Spearman', 'foot', 3), ('Vlandian Swordsman', 'foot', 4),
+          ('Vlandian Sergeant', 'foot', 5), ('Khuzait Tribal Warrior', 'mounted', 2), ('Vlandian Light Cavalry', 'mounted', 3),
+          ('Vlandian Cavalry', 'mounted', 4), ('Khuzait Heavy Horse Archer', 'mounted', 5), ('Vlandian Squire', 'noble', 2),
+          ('Vlandian Gallant', 'noble', 3), ('Vlandian Knight', 'noble', 4), ('Vlandian Champion', 'noble', 5), ('Vlandian Banner Knight', 'noble', 6),
+          ('Battanian Fian Champion', 'noble', 6)]
+# Tiers whose pay was found in the accounts for that kind of soldier: the others are estimates.
+FOUND = {'foot': (1, 2, 3, 4), 'mounted': (2, 4), 'noble': (3, 4)}
+NONE = {('foot', 6), ('mounted', 1), ('mounted', 6), ('noble', 1)}  # the game has no such troop
+PEACE, BONUS = Decimal('0.33'), Decimal(100 * 160) / 30 / (Decimal('365.25') / 4)  # 100 marks a quarter for 30 men-at-arms
+DAY = Decimal('365.25') / 84  # real days in a day of the campaign map
+
+
+def tier_pay(D):
+    rows = table(D['text']['sueldos'], '| Nivel | **A pie** d/día real |', 'sueldos')
+    return {int(n): dict(foot=num(c[1]), mounted=num(c[3]), noble=num(c[5])) for n, c in rows.items() if 1 <= int(n) <= 6}
+
+
+def bonus(line, tier):
+    """Men-at-arms: noble troops from tier 3, mounted common troops from tier 4."""
+    return BONUS if tier >= {'noble': 3, 'mounted': 4}.get(line, 9) else D0
+
+
+def wages_page(D, B, j):
+    T = tier_pay(D)
+    fig = lambda line, t: DASH if (line, t) in NONE else money(T[t][line]) + ('' if t in FOUND[line] else ' *(estimate)*')
+    out = ['# Wages', '', 'What soldiers earned in a day between 1277 and 1374, and what troops will be paid in the mode.', '', WARN,
+           'All pay on this page is for one real day, unless it says otherwise. [How to read the prices](index.md#how-to-read-the-prices).', '',
+           '## Historical pay', '', '| Who | Pay for a day | Sources |', '|---|---|---|']
+    for w in sorted(j['wages'] + j['wages_more'], key=lambda w: -w['pence']):
+        if w['check'] not in D['text']['sueldos'].replace('**1 s 6 d (18 d)**', '1 s 6 d (18 d)'):
+            die(f'wage of {w["who"]}: {w["check"]!r} is not in the data')
+        out.append(f'| {w["who"]} | {money(w["pence"])} | {B.refs(w["refs"])} |')
+    out += ['', '## Troops in the game', '', 'Pay for a day, by tier:', '',
+            '| Tier | Common troops on foot | Common troops on horseback | Noble troops |', '|---|---|---|---|']
+    out += [f'| {t} | {fig("foot", t)} | {fig("mounted", t)} | {fig("noble", t)} |' for t in T]
+    out += ['', '- **Noble troops** are those of the noble line of each culture, such as Vlandian Squire to Vlandian Banner Knight. A tier 4 noble troop is paid as a knight, and a tier 3 one as a squire. The tier 2 ones, Vlandian Squire among them, are young men still in training and are paid as mounted archers.',
+            '- Common troops follow the pay of real soldiers: levied foot, archers, crossbowmen, armored foot. A horse doubles the pay, as it did for archers and for men in armor.',
+            '- *Estimate* means that no pay was found for that kind of soldier, and the figure is a step between those that were found, or above them. A dash means that the game has no such troop. '
+            'A tier 6 noble troop gets one and a half times the pay of a knight, less than a banneret.', '',
+            '## Peace and war', '', '| Troops | In a party, in peace | In a party, at war | In a garrison |', '|---|---|---|---|',
+            '| Common troops on foot | Full pay | Full pay | Full pay |',
+            f'| Common troops on horseback | Full pay | Full pay, and {money(BONUS)} more from tier 4 | Full pay |',
+            f'| Noble troops | A third of the pay | Full pay, and {money(BONUS)} more from tier 3 | Full pay |',
+            '', '- **Waiting.** A party at war that waits inside a town or castle of its kingdom is paid as in peace that day.',
+            f'- **A third in peace.** A knight of the household of Edward I who was not drawing daily pay got 18 marks (£12) a year in fees and robes, a third of what 2s a day would make ({B.refs([dict(src="ingamells", pages=[124])])}).',
+            f'- **The war bonus.** For each 30 men-at-arms, 100 marks (£66 13s 4d) every three months, on top of their daily pay ({B.refs([dict(src="walker")])}). In the mode it is the same for a knight and for a squire.',
+            f'- **The levy** costs nothing at home and is paid from the day it leaves. Under Edward I men served unpaid in their own county, and were paid as soon as they left it ({B.refs([dict(src="morris", pages=[94])])}).',
+            f'- **Knights who owe service for their land** cost nothing at home or on the walls of their fief, and serve 40 real days a year for free, about 9 days on the campaign map. '
+            f'After that they are paid as other noble troops ({B.refs([dict(src="morris", pages=[47, 55])])}).',
+            '- **Companions and family** in your parties are paid as noble troops, by their level: from level 16 as a squire, from level 21 as a knight, and never less than a tier 2 noble troop.',
+            '', '## Some troops, in peace and at war', '',
+            'A year in the mode has 84 days, so a day on the campaign map stands for a little over four real days. The last two columns are what you will pay each day on the campaign map. All figures are rounded down.', '',
+            '| Troop | Tier | Real day, peace | Real day, war | Campaign day, peace | Campaign day, war |', '|---|---|---|---|---|---|']
+    for n, line, t in TROOPS:
+        full = T[t][line]
+        peace, war = full * (PEACE if line == 'noble' else 1), full + bonus(line, t)
+        out.append(f'| {n} | {t} | {money(peace)} | {money(war)} | {money(peace * DAY)} | {money(war * DAY)} |')
+    return out + ['']
+
+
 def sources_page(B):
-    out = ['# Sources', '', 'Every work used for the prices, and what was taken from it. '
+    out = ['# Sources', '', 'Every work used for the prices and the wages, and what was taken from it. '
            'On the price pages, the page numbers open the scanned book at that page.', '', WARN,
            '| Work | Year | What was taken from it |', '|---|---|---|']
     for k, s in sorted(B.src.items(), key=lambda kv: kv[1]['short'].lower()):
@@ -485,6 +548,7 @@ def build(D, j):
     P['food'] = goods_page(D, B, j, 'food', 'food', grows)
     P['trade-goods'] = goods_page(D, B, j, 'trade-goods', 'trade', grows)
     P['ships'] = ships_page(D, B, j)
+    P['wages'] = wages_page(D, B, j)
     P['sources'] = sources_page(B)
     for k in B.src:
         if k not in B.used:
@@ -515,6 +579,19 @@ def check(D, j, pages):
     final = raw[raw.index('| Objeto del juego | Peso del juego |'):].split('\n')
     for page, text in pages.items():
         if page in ('index', 'sources'):
+            continue
+        if page == 'wages':
+            rows = [cells(l) for l in raw.split('\n') if re.match(r'\| [1-6] \| [\d,]+ ', l) and l.count('|') == 10]
+            shown = [cells(l) for l in text.split('\n') if re.match(r'\| [1-6] \|', l)]
+            if len(rows) != 6 or len(shown) != 6:
+                die('wages: tiers')
+            for s, r in zip(shown, rows):
+                for i, k in ((1, 1), (2, 3), (3, 5)):
+                    if s[i] == DASH:
+                        n['empty'] += 1
+                        continue
+                    same(re.match(PRICE, s[i]).group(), Decimal(re.match(r'[\d,]+', r[k]).group().replace(',', '.')), f'wages, tier {s[0]}')
+                    n['tier wages'] += 1
             continue
         for line in text.split('\n'):
             l = line.strip()

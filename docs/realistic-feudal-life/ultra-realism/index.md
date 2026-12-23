@@ -18,6 +18,7 @@ Weapons, armor, horses, food, goods and ships will have the prices found in acco
 - [Food and Drink](food.md)
 - [Raw Materials and Trade Goods](trade-goods.md)
 - [Ships](ships.md)
+- [Wages](wages.md): what soldiers earned, and the pay of every troop
 - [Sources](sources.md): every work used, with links
 
 ## How to read the prices
@@ -35,14 +36,16 @@ What people earned in a day, in England:
 |---|---|---|
 | Earl | 6s 8d | Wrottesley, p. [283](https://archive.org/details/CrecyAndCalais/page/n315) |
 | Banneret | 4s | Wrottesley, p. [283](https://archive.org/details/CrecyAndCalais/page/n315) |
-| Knight | 2s | Wrottesley, p. [283](https://archive.org/details/CrecyAndCalais/page/n315)<br>Morris, p. [49](https://archive.org/details/welshwarsofedwar00morr/page/n64) |
-| Squire or man-at-arms | 1s | Wrottesley, p. [283](https://archive.org/details/CrecyAndCalais/page/n315) |
-| Mounted archer | 6d | Wrottesley, p. [283](https://archive.org/details/CrecyAndCalais/page/n315) |
+| Knight | 2s | Wrottesley, p. [283](https://archive.org/details/CrecyAndCalais/page/n315)<br>Morris, p. [49](https://archive.org/details/welshwarsofedwar00morr/page/n64)<br>[Walker](https://deremilitari.org/2014/08/profit-and-loss-in-the-hundred-years-war-the-subcontracts-of-sir-john-strother-1374/) |
+| Squire or man-at-arms | 1s | Wrottesley, p. [283](https://archive.org/details/CrecyAndCalais/page/n315)<br>[Walker](https://deremilitari.org/2014/08/profit-and-loss-in-the-hundred-years-war-the-subcontracts-of-sir-john-strother-1374/) |
+| Mounted archer | 6d | Wrottesley, p. [283](https://archive.org/details/CrecyAndCalais/page/n315)<br>[Walker](https://deremilitari.org/2014/08/profit-and-loss-in-the-hundred-years-war-the-subcontracts-of-sir-john-strother-1374/) |
 | Crossbowman on foot (at least) | 3d | Morris, p. [88](https://archive.org/details/welshwarsofedwar00morr/page/n103) |
 | Archer on foot, 1346 | 3d | Wrottesley, p. [283](https://archive.org/details/CrecyAndCalais/page/n315) |
 | Sailor | 3d | Morris, p. [107](https://archive.org/details/welshwarsofedwar00morr/page/n122) |
 | Levied foot soldier | 2d | Wrottesley, p. [283](https://archive.org/details/CrecyAndCalais/page/n315)<br>Morris, p. [93](https://archive.org/details/welshwarsofedwar00morr/page/n108) |
 | Unskilled laborer | 2d | Morris, p. [138](https://archive.org/details/welshwarsofedwar00morr/page/n153) |
+
+More of them, and what each troop will be paid in the mode: [Wages](wages.md).
 
 How many days each had to serve to pay for these, at the ordinary price:
 

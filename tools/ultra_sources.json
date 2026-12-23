@@ -350,14 +350,18 @@
    "title": "The Welsh Wars of Edward I",
    "year": "1901",
    "link": "https://archive.org/details/welshwarsofedwar00morr",
-   "taken": "Daily pay of soldiers and workmen, 1277-1295.",
+   "taken": "Daily pay of soldiers and workmen, 1277-1295, and the rules of feudal service and of the levy.",
    "page_link": "https://archive.org/details/welshwarsofedwar00morr/page/n{n}",
    "pages": {
     "49": 64,
     "88": 103,
     "93": 108,
     "107": 122,
-    "138": 153
+    "138": 153,
+    "47": 62,
+    "87": 102,
+    "94": 109,
+    "55": 70
    }
   },
   "battuta": {
@@ -588,6 +592,25 @@
    "year": "1986",
    "link": "https://memdb.libraries.rutgers.edu/spufford-currency",
    "taken": "The exchange rates used to turn every foreign price into English pence."
+  },
+  "ingamells": {
+   "short": "Ingamells",
+   "author": "R. L. Ingamells",
+   "title": "The Household Knights of Edward I, vol. II (doctoral thesis, Durham University)",
+   "year": "1992",
+   "link": "https://etheses.durham.ac.uk/id/eprint/1509",
+   "taken": "What a knight of the king’s household was paid for a year, and for a day of service.",
+   "page_urls": {
+    "124": "https://etheses.durham.ac.uk/id/eprint/1509/1/1509_v1.pdf#page=126"
+   }
+  },
+  "walker": {
+   "short": "Walker",
+   "author": "S. Walker",
+   "title": "Profit and Loss in the Hundred Years War: the Subcontracts of Sir John Strother, 1374",
+   "year": "1985",
+   "link": "https://deremilitari.org/2014/08/profit-and-loss-in-the-hundred-years-war-the-subcontracts-of-sir-john-strother-1374/",
+   "taken": "The war bonus paid for each man-at-arms, and the usual daily pay in 1374."
   }
  },
  "rows": [
@@ -3196,6 +3219,9 @@
      "pages": [
       49
      ]
+    },
+    {
+     "src": "walker"
     }
    ],
    "check": "(24 d)"
@@ -3209,6 +3235,9 @@
      "pages": [
       283
      ]
+    },
+    {
+     "src": "walker"
     }
    ],
    "check": "**12 d**"
@@ -3222,6 +3251,9 @@
      "pages": [
       283
      ]
+    },
+    {
+     "src": "walker"
     }
    ],
    "check": "**6 d**"
@@ -3296,6 +3328,86 @@
     }
    ],
    "check": "2 d (\"como el infante"
+  }
+ ],
+ "wages_more": [
+  {
+   "who": "Mounted crossbowman from Gascony, often",
+   "pence": 18,
+   "refs": [
+    {
+     "src": "morris",
+     "pages": [
+      87
+     ]
+    }
+   ],
+   "check": "1 s 6 d (18 d)"
+  },
+  {
+   "who": "Crossbowman on foot, often",
+   "pence": 4,
+   "refs": [
+    {
+     "src": "morris",
+     "pages": [
+      88
+     ]
+    }
+   ],
+   "check": "a menudo 4 d"
+  },
+  {
+   "who": "Leader of twenty crossbowmen",
+   "pence": 6,
+   "refs": [
+    {
+     "src": "morris",
+     "pages": [
+      88
+     ]
+    }
+   ],
+   "check": "su vintenar 6 d"
+  },
+  {
+   "who": "Leader of twenty levied foot",
+   "pence": 4,
+   "refs": [
+    {
+     "src": "morris",
+     "pages": [
+      93
+     ]
+    }
+   ],
+   "check": "su vintenar 4 d"
+  },
+  {
+   "who": "Foot soldier in armor",
+   "pence": 6,
+   "refs": [
+    {
+     "src": "wrottesley",
+     "pages": [
+      283
+     ]
+    }
+   ],
+   "check": "(infante con armadura; alemanes, de Henao y Lorena) | **6 d**"
+  },
+  {
+   "who": "Light horseman (hobelar)",
+   "pence": 6,
+   "refs": [
+    {
+     "src": "wrottesley",
+     "pages": [
+      283
+     ]
+    }
+   ],
+   "check": "(jinete ligero) | **6 d**"
   }
  ]
 }
