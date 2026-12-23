@@ -294,7 +294,7 @@ def items_of(D, j):
             w, e, tail = way_en(way)
             est = est or e or row['est']
             if w is None:
-                w = 'between cheap and ordinary' if row['lo'] else 'below ordinary'
+                w = 'below ordinary' if not row['lo'] else 'cheap' if r['level'] == '1' else 'between cheap and ordinary'
             words.append(f'{names[lab]["name"]}: {w}{tail}')
         page = GROUP_PAGE[names[parts[0][0]]['group']]
         key = (r['name'], r['level'], r['pence'], ' + '.join(words), est)

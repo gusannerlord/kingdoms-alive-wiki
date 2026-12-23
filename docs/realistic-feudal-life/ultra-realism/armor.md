@@ -106,7 +106,7 @@ The price each item will have. *Priced as* says which historical price it uses. 
     | Southern Reinforced Mail Armor | 6 | £3 13s 4d | Iron mail shirt: best |
     | Stitched Leather over Mail | 6 | £4 10d *(estimate)* | Iron mail shirt: best + Boiled leather armor: 2.5 times the ordinary price |
     | Southern Mail Shirt with Brass Plates | 6 | £5 13s 4d | Iron mail shirt: best + Coat of plates: best |
-    | Raider Bronze Clothing | 1 | 9s | Coat of plates: between cheap and ordinary |
+    | Raider Bronze Clothing | 1 | 9s | Coat of plates: cheap |
     | Raider Iron Clothing | 2 | 10s 4d | Coat of plates: between cheap and ordinary |
     | Highland Tartan with Chest Plate | 2 | 12s 7d | Coat of plates: between cheap and ordinary + Work tunic: between cheap and ordinary |
     | Bronze Scale Vest | 3 | 12s | Coat of plates: between cheap and ordinary |
@@ -155,8 +155,8 @@ The price each item will have. *Priced as* says which historical price it uses. 
     | Highland Scale Armor over Mail Armor | 6 | £5 13s 4d | Coat of plates: best + Iron mail shirt: best |
     | Mastercrafted Southern Scale over Chain Hauberk | 6 | £5 13s 4d | Coat of plates: best + Iron mail shirt: best |
     | Mastercrafted Southern Scale over Chain Mail | 6 | £5 13s 4d | Coat of plates: best + Iron mail shirt: best |
-    | Sleeveless Enveloped Padded Garments | 1 | 2s 4d | Padded jacket (gambeson, aketon): between cheap and ordinary |
-    | Torn Padded Garments | 1 | 2s 4d | Padded jacket (gambeson, aketon): between cheap and ordinary |
+    | Sleeveless Enveloped Padded Garments | 1 | 2s 4d | Padded jacket (gambeson, aketon): cheap |
+    | Torn Padded Garments | 1 | 2s 4d | Padded jacket (gambeson, aketon): cheap |
     | Aketon | 2 | 3s 4d | Padded jacket (gambeson, aketon): between cheap and ordinary |
     | Auxiliary Armor | 2 | 3s 4d | Padded jacket (gambeson, aketon): between cheap and ordinary |
     | Cheap Paddings | 2 | 3s 4d | Padded jacket (gambeson, aketon): between cheap and ordinary |
@@ -197,9 +197,9 @@ The price each item will have. *Priced as* says which historical price it uses. 
     | Villager Leather Tunic | 1 | 3s | Boiled leather armor: the only purchase |
     | Wildling Armor | 1 | 3s | Boiled leather armor: the only purchase |
     | Woodland Cloth Armor | 1 | 3s | Boiled leather armor: the only purchase |
-    | Leather Armor over Heavy Cloth | 1 | 5s 1d | Boiled leather armor: the only purchase + Work tunic: between cheap and ordinary |
-    | Leather Coat over Cloth | 1 | 5s 1d | Boiled leather armor: the only purchase + Work tunic: between cheap and ordinary |
-    | Tunic with Leather Vest | 1 | 5s 1d | Boiled leather armor: the only purchase + Work tunic: between cheap and ordinary |
+    | Leather Armor over Heavy Cloth | 1 | 5s 1d | Boiled leather armor: the only purchase + Work tunic: cheap |
+    | Leather Coat over Cloth | 1 | 5s 1d | Boiled leather armor: the only purchase + Work tunic: cheap |
+    | Tunic with Leather Vest | 1 | 5s 1d | Boiled leather armor: the only purchase + Work tunic: cheap |
     | Belted Leather Cuirass | 2 | 3s 9d *(estimate)* | Boiled leather armor: stepped up for the tier |
     | Blackened Armor | 2 | 3s 9d *(estimate)* | Boiled leather armor: stepped up for the tier |
     | Corsair Cloth Armor | 2 | 3s 9d *(estimate)* | Boiled leather armor: stepped up for the tier |
@@ -414,9 +414,9 @@ The price each item will have. *Priced as* says which historical price it uses. 
     | Mail Coif with Helmet Padding | 2 | 1s 7d | Mail collar (aventail, gorget): between cheap and ordinary |
     | Open Mail Coif | 2 | 1s 7d | Mail collar (aventail, gorget): between cheap and ordinary |
     | Open Mail Coif with Band | 2 | 1s 7d | Mail collar (aventail, gorget): between cheap and ordinary |
-    | Leather Studded Helm | 1 | 1s 4d | Leather helmet: between cheap and ordinary |
-    | Leather Studded Helm over Headcloth | 1 | 1s 4d | Leather helmet: between cheap and ordinary |
-    | Leather Studded Helm over Thinhide | 1 | 1s 4d | Leather helmet: between cheap and ordinary |
+    | Leather Studded Helm | 1 | 1s 4d | Leather helmet: cheap |
+    | Leather Studded Helm over Headcloth | 1 | 1s 4d | Leather helmet: cheap |
+    | Leather Studded Helm over Thinhide | 1 | 1s 4d | Leather helmet: cheap |
     | Leather Studded Helm over Roughscale | 3 | 4s 6d | Leather helmet: between cheap and ordinary + Mail collar (aventail, gorget): between cheap and ordinary |
     | Corsair Feathered Helmet | 1 | 11.6d *(estimate)* | Padded cloth helmet: below ordinary |
     | Corsair Helmet | 1 | 11.6d *(estimate)* | Padded cloth helmet: below ordinary |
@@ -433,28 +433,28 @@ The price each item will have. *Priced as* says which historical price it uses. 
 
     | Item | Tier | Price | Priced as |
     |---|---|---|---|
-    | Bolted Leather Strips | 1 | 11.9d | Mail collar (aventail, gorget): between cheap and ordinary |
-    | Bronze Lamellar Shoulder Guards | 1 | 11.9d | Mail collar (aventail, gorget): between cheap and ordinary |
-    | Bronze Pauldrons | 1 | 11.9d | Mail collar (aventail, gorget): between cheap and ordinary |
-    | Bronze Scale Pauldrons | 1 | 11.9d | Mail collar (aventail, gorget): between cheap and ordinary |
-    | Cured Leather Pauldrons | 1 | 11.9d | Mail collar (aventail, gorget): between cheap and ordinary |
-    | Cured Leather Shoulder Pieces | 1 | 11.9d | Mail collar (aventail, gorget): between cheap and ordinary |
-    | Decorated Lamellar Leather Shoulder Guards | 1 | 11.9d | Mail collar (aventail, gorget): between cheap and ordinary |
-    | Lamellar Pauldrons | 1 | 11.9d | Mail collar (aventail, gorget): between cheap and ordinary |
-    | Lamellar Shoulder Guards | 1 | 11.9d | Mail collar (aventail, gorget): between cheap and ordinary |
-    | Leather Shoulder Guard | 1 | 11.9d | Mail collar (aventail, gorget): between cheap and ordinary |
-    | Legionary Padded Straps | 1 | 11.9d | Mail collar (aventail, gorget): between cheap and ordinary |
-    | Legionary Studded Harness | 1 | 11.9d | Mail collar (aventail, gorget): between cheap and ordinary |
-    | Mail Shoulder Pieces | 1 | 11.9d | Mail collar (aventail, gorget): between cheap and ordinary |
-    | Reinforced Leather Pauldrons | 1 | 11.9d | Mail collar (aventail, gorget): between cheap and ordinary |
-    | Reinforced Studded Neckguard | 1 | 11.9d | Mail collar (aventail, gorget): between cheap and ordinary |
-    | Reinforced Suede Shoulder Guards | 1 | 11.9d | Mail collar (aventail, gorget): between cheap and ordinary |
-    | Scale Pauldrons | 1 | 11.9d | Mail collar (aventail, gorget): between cheap and ordinary |
-    | Shoulder Harness | 1 | 11.9d | Mail collar (aventail, gorget): between cheap and ordinary |
-    | Stitched Leather Shoulders | 1 | 11.9d | Mail collar (aventail, gorget): between cheap and ordinary |
-    | Tartan Shoulder Harness | 1 | 11.9d | Mail collar (aventail, gorget): between cheap and ordinary |
-    | Woven Leather Shoulders | 1 | 11.9d | Mail collar (aventail, gorget): between cheap and ordinary |
-    | Woven Shoulder Pad | 1 | 11.9d | Mail collar (aventail, gorget): between cheap and ordinary |
+    | Bolted Leather Strips | 1 | 11.9d | Mail collar (aventail, gorget): cheap |
+    | Bronze Lamellar Shoulder Guards | 1 | 11.9d | Mail collar (aventail, gorget): cheap |
+    | Bronze Pauldrons | 1 | 11.9d | Mail collar (aventail, gorget): cheap |
+    | Bronze Scale Pauldrons | 1 | 11.9d | Mail collar (aventail, gorget): cheap |
+    | Cured Leather Pauldrons | 1 | 11.9d | Mail collar (aventail, gorget): cheap |
+    | Cured Leather Shoulder Pieces | 1 | 11.9d | Mail collar (aventail, gorget): cheap |
+    | Decorated Lamellar Leather Shoulder Guards | 1 | 11.9d | Mail collar (aventail, gorget): cheap |
+    | Lamellar Pauldrons | 1 | 11.9d | Mail collar (aventail, gorget): cheap |
+    | Lamellar Shoulder Guards | 1 | 11.9d | Mail collar (aventail, gorget): cheap |
+    | Leather Shoulder Guard | 1 | 11.9d | Mail collar (aventail, gorget): cheap |
+    | Legionary Padded Straps | 1 | 11.9d | Mail collar (aventail, gorget): cheap |
+    | Legionary Studded Harness | 1 | 11.9d | Mail collar (aventail, gorget): cheap |
+    | Mail Shoulder Pieces | 1 | 11.9d | Mail collar (aventail, gorget): cheap |
+    | Reinforced Leather Pauldrons | 1 | 11.9d | Mail collar (aventail, gorget): cheap |
+    | Reinforced Studded Neckguard | 1 | 11.9d | Mail collar (aventail, gorget): cheap |
+    | Reinforced Suede Shoulder Guards | 1 | 11.9d | Mail collar (aventail, gorget): cheap |
+    | Scale Pauldrons | 1 | 11.9d | Mail collar (aventail, gorget): cheap |
+    | Shoulder Harness | 1 | 11.9d | Mail collar (aventail, gorget): cheap |
+    | Stitched Leather Shoulders | 1 | 11.9d | Mail collar (aventail, gorget): cheap |
+    | Tartan Shoulder Harness | 1 | 11.9d | Mail collar (aventail, gorget): cheap |
+    | Woven Leather Shoulders | 1 | 11.9d | Mail collar (aventail, gorget): cheap |
+    | Woven Shoulder Pad | 1 | 11.9d | Mail collar (aventail, gorget): cheap |
     | Bronze Lamellar Shoulder Pieces | 2 | 1s 7d | Mail collar (aventail, gorget): between cheap and ordinary |
     | Bronze Plate Pauldrons | 2 | 1s 7d | Mail collar (aventail, gorget): between cheap and ordinary |
     | Chainmail Shoulder Guards | 2 | 1s 7d | Mail collar (aventail, gorget): between cheap and ordinary |
@@ -572,11 +572,11 @@ The price each item will have. *Priced as* says which historical price it uses. 
 
     | Item | Tier | Price | Priced as |
     |---|---|---|---|
-    | Adarga | 1 | 6d | Common shield: between cheap and ordinary |
-    | Makeshift Kite Shield | 1 | 6d | Common shield: between cheap and ordinary |
-    | Simple Horseman Kite Shield | 1 | 6d | Common shield: between cheap and ordinary |
-    | Simple Large Round Shield | 1 | 6d | Common shield: between cheap and ordinary |
-    | Wooden Kite Shield | 1 | 6d | Common shield: between cheap and ordinary |
+    | Adarga | 1 | 6d | Common shield: cheap |
+    | Makeshift Kite Shield | 1 | 6d | Common shield: cheap |
+    | Simple Horseman Kite Shield | 1 | 6d | Common shield: cheap |
+    | Simple Large Round Shield | 1 | 6d | Common shield: cheap |
+    | Wooden Kite Shield | 1 | 6d | Common shield: cheap |
     | Desert Round Shield | 2 | 9.4d | Common shield: between cheap and ordinary |
     | Heater Shield with Cutout | 2 | 9.4d | Common shield: between cheap and ordinary |
     | Horseman Kite Shield | 2 | 9.4d | Common shield: between cheap and ordinary |

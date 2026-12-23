@@ -135,10 +135,10 @@ The price each item will have. *Priced as* says which historical price it uses. 
     | Wide Fullered Broad Arming Sword | 5 | £1 1s 2d | Common sword: best |
     | Huscarl Runed Sword | 6 | £1 1s 2d | Common sword: best |
     | Thamaskene Steel Kaskara | 6 | £1 1s 2d | Common sword: best |
-    | Hatchet | 1 | 8d | One-handed axe: between cheap and ordinary |
-    | Nord Work Hatchet | 1 | 8d | One-handed axe: between cheap and ordinary |
-    | Pickaxe | 1 | 8d | One-handed axe: between cheap and ordinary |
-    | Splitter Axe | 1 | 8d | One-handed axe: between cheap and ordinary |
+    | Hatchet | 1 | 8d | One-handed axe: cheap |
+    | Nord Work Hatchet | 1 | 8d | One-handed axe: cheap |
+    | Pickaxe | 1 | 8d | One-handed axe: cheap |
+    | Splitter Axe | 1 | 8d | One-handed axe: cheap |
     | Bamboo Handled Ascia Axe | 2 | 10.4d | One-handed axe: between cheap and ordinary |
     | Bamboo Handled Axe | 2 | 10.4d | One-handed axe: between cheap and ordinary |
     | Drengr Axe | 2 | 10.4d | One-handed axe: between cheap and ordinary |
@@ -196,8 +196,8 @@ The price each item will have. *Priced as* says which historical price it uses. 
     | Light Royal Mace | 5 | 3s *(estimate)* | Mace: best |
     | Pernach | 5 | 3s *(estimate)* | Mace: best |
     | Steel Mace | 5 | 3s *(estimate)* | Mace: best |
-    | Golden Claw | 1 | 2d | Dagger or knife: between cheap and ordinary |
-    | Jambiya | 1 | 2d | Dagger or knife: between cheap and ordinary |
+    | Golden Claw | 1 | 2d | Dagger or knife: cheap |
+    | Jambiya | 1 | 2d | Dagger or knife: cheap |
     | Knife | 2 | 3.1d | Dagger or knife: between cheap and ordinary |
     | Pugio | 2 | 3.1d | Dagger or knife: between cheap and ordinary |
     | Sica | 2 | 3.1d | Dagger or knife: between cheap and ordinary |
@@ -206,7 +206,7 @@ The price each item will have. *Priced as* says which historical price it uses. 
     | Broad Skaen | 4 | 7.5d | Dagger or knife: ordinary |
     | Blacksmith Hammer | 1 | 6d | Smith’s hammer: the only purchase |
     | Wooden Hammer | 1 | 1.7d | Wooden mallet: the only purchase |
-    | Sickle | 1 | 2d | Hoe: between cheap and ordinary |
+    | Sickle | 1 | 2d | Hoe: cheap |
 
 ??? note "Two-handed weapons (44)"
 
@@ -313,7 +313,7 @@ The price each item will have. *Priced as* says which historical price it uses. 
     | Horse Guard Spear | 5 | 3s 4d *(estimate)* | War spear or lance: 2.5 times the ordinary price |
     | Huscarl Spear | 5 | 3s 4d *(estimate)* | War spear or lance: 2.5 times the ordinary price |
     | Triangular Throwing Spear | 6 | 3s 4d *(estimate)* | War spear or lance: 2.5 times the ordinary price |
-    | Military Fork | 1 | 6d | Common polearm (guisarme): between cheap and ordinary |
+    | Military Fork | 1 | 6d | Common polearm (guisarme): cheap |
     | Notched Military Fork | 2 | 9.4d | Common polearm (guisarme): between cheap and ordinary |
     | Billhook | 5 | 4s 6d | Common polearm (guisarme): best |
     | Polesword | 5 | 4s 6d | Common polearm (guisarme): best |
@@ -326,8 +326,8 @@ The price each item will have. *Priced as* says which historical price it uses. 
     | Ulfhednar Atgeir | 6 | 4s 6d | Common polearm (guisarme): best |
     | Vargr Atgeir | 6 | 4s 6d | Common polearm (guisarme): best |
     | Voulge | 6 | 4s 6d | Common polearm (guisarme): best |
-    | Scythe | 1 | 6d | Scythe: between cheap and ordinary |
-    | Pitchfork | 1 | 1d | Pitchfork: between cheap and ordinary |
+    | Scythe | 1 | 6d | Scythe: cheap |
+    | Pitchfork | 1 | 1d | Pitchfork: cheap |
     | Iron Pitchfork | 1 | 4d | Iron fork: the only purchase |
 
 ??? note "Thrown weapons (27)"
@@ -382,9 +382,9 @@ The price each item will have. *Priced as* says which historical price it uses. 
 
     | Item | Tier | Price | Priced as |
     |---|---|---|---|
-    | Hunting Bow | 1 | 7d | Plain bow: between cheap and ordinary |
-    | Mountain Hunting Bow | 1 | 7d | Plain bow: between cheap and ordinary |
-    | Ranger Bow | 1 | 7d | Plain bow: between cheap and ordinary |
+    | Hunting Bow | 1 | 7d | Plain bow: cheap |
+    | Mountain Hunting Bow | 1 | 7d | Plain bow: cheap |
+    | Ranger Bow | 1 | 7d | Plain bow: cheap |
     | Longbow | 2 | 8.3d | Plain bow: between cheap and ordinary |
     | Sturgian Shortbow | 2 | 8.3d | Plain bow: between cheap and ordinary |
     | Lowland Longbow | 3 | 10d | Plain bow: between cheap and ordinary |
@@ -420,8 +420,8 @@ The price each item will have. *Priced as* says which historical price it uses. 
 
     | Item | Tier | Price | Priced as |
     |---|---|---|---|
-    | Barbed Arrows | 1 | 8.3d | Sheaf of 24 arrows: between cheap and ordinary, 20 pieces |
-    | Arrows | 1 | 11.2d | Sheaf of 24 arrows: between cheap and ordinary, 27 pieces |
+    | Barbed Arrows | 1 | 8.3d | Sheaf of 24 arrows: cheap, 20 pieces |
+    | Arrows | 1 | 11.2d | Sheaf of 24 arrows: cheap, 27 pieces |
     | Whisper Arrows | 2 | 9.9d | Sheaf of 24 arrows: between cheap and ordinary, 20 pieces |
     | Steppe Arrows | 2 | 11.9d | Sheaf of 24 arrows: between cheap and ordinary |
     | Lowland Arrows | 2 | 1s | Sheaf of 24 arrows: between cheap and ordinary, 25 pieces |
@@ -437,7 +437,7 @@ The price each item will have. *Priced as* says which historical price it uses. 
 
     | Item | Tier | Price | Priced as |
     |---|---|---|---|
-    | Light Quarrels | 1 | 3.1d | 100 crossbow bolts: between cheap and ordinary, 18 pieces |
+    | Light Quarrels | 1 | 3.1d | 100 crossbow bolts: cheap, 18 pieces |
     | Light Bolts | 2 | 3.7d | 100 crossbow bolts: between cheap and ordinary, 20 pieces |
     | Heavy Quarrels | 3 | 3.6d | 100 crossbow bolts: between cheap and ordinary, 18 pieces |
     | Bolts | 4 | 3.8d | 100 crossbow bolts: ordinary, 18 pieces |

@@ -78,17 +78,17 @@ The price each item will have. *Priced as* says which historical price it uses. 
 
     | Item | Tier | Price | Priced as |
     |---|---|---|---|
-    | Battania Horse Harness | 1 | 8s 7d | Saddle with bridle and straps: between cheap and ordinary |
-    | Bedouin Cloth Saddle | 1 | 8s 7d | Saddle with bridle and straps: between cheap and ordinary |
-    | Bedouin Common Saddle | 1 | 8s 7d | Saddle with bridle and straps: between cheap and ordinary |
-    | Imperial Riding Harness | 1 | 8s 7d | Saddle with bridle and straps: between cheap and ordinary |
-    | Light Harness | 1 | 8s 7d | Saddle with bridle and straps: between cheap and ordinary |
-    | Light Saddle | 1 | 8s 7d | Saddle with bridle and straps: between cheap and ordinary |
-    | Rugged Bedouin Saddle | 1 | 8s 7d | Saddle with bridle and straps: between cheap and ordinary |
-    | Rugged Fur Saddle | 1 | 8s 7d | Saddle with bridle and straps: between cheap and ordinary |
-    | Rugged Saddle | 1 | 8s 7d | Saddle with bridle and straps: between cheap and ordinary |
-    | Steppe Fur Harness | 1 | 8s 7d | Saddle with bridle and straps: between cheap and ordinary |
-    | Steppe Saddle | 1 | 8s 7d | Saddle with bridle and straps: between cheap and ordinary |
-    | Striped Leather Harness | 1 | 8s 7d | Saddle with bridle and straps: between cheap and ordinary |
+    | Battania Horse Harness | 1 | 8s 7d | Saddle with bridle and straps: cheap |
+    | Bedouin Cloth Saddle | 1 | 8s 7d | Saddle with bridle and straps: cheap |
+    | Bedouin Common Saddle | 1 | 8s 7d | Saddle with bridle and straps: cheap |
+    | Imperial Riding Harness | 1 | 8s 7d | Saddle with bridle and straps: cheap |
+    | Light Harness | 1 | 8s 7d | Saddle with bridle and straps: cheap |
+    | Light Saddle | 1 | 8s 7d | Saddle with bridle and straps: cheap |
+    | Rugged Bedouin Saddle | 1 | 8s 7d | Saddle with bridle and straps: cheap |
+    | Rugged Fur Saddle | 1 | 8s 7d | Saddle with bridle and straps: cheap |
+    | Rugged Saddle | 1 | 8s 7d | Saddle with bridle and straps: cheap |
+    | Steppe Fur Harness | 1 | 8s 7d | Saddle with bridle and straps: cheap |
+    | Steppe Saddle | 1 | 8s 7d | Saddle with bridle and straps: cheap |
+    | Striped Leather Harness | 1 | 8s 7d | Saddle with bridle and straps: cheap |
     | Rough Cavalry Saddle | 2 | 10s 5d | Saddle with bridle and straps: between cheap and ordinary |
     | Camel Saddle | 1 | 11s 3d *(estimate)* | Camel or pack saddle: ordinary |

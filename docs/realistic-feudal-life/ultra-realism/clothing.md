@@ -50,106 +50,106 @@ The price each item will have. *Priced as* says which historical price it uses. 
 
     | Item | Tier | Price | Priced as |
     |---|---|---|---|
-    | Aproned Dress | 1 | 2s 1d | Work tunic: between cheap and ordinary |
-    | Aproned Feminine Coat | 1 | 2s 1d | Work tunic: between cheap and ordinary |
-    | Baggy Trunks | 1 | 2s 1d | Work tunic: between cheap and ordinary |
-    | Beggar Robe | 1 | 2s 1d | Work tunic: between cheap and ordinary |
-    | Belted Tunic | 1 | 2s 1d | Work tunic: between cheap and ordinary |
-    | Burlap Tunic | 1 | 2s 1d | Work tunic: between cheap and ordinary |
-    | Burlap Waistcoat | 1 | 2s 1d | Work tunic: between cheap and ordinary |
-    | Cheap Colored Clothes | 1 | 2s 1d | Work tunic: between cheap and ordinary |
-    | Cloth Apron | 1 | 2s 1d | Work tunic: between cheap and ordinary |
-    | Cold Weather Dress | 1 | 2s 1d | Work tunic: between cheap and ordinary |
-    | Colored Bisht | 1 | 2s 1d | Work tunic: between cheap and ordinary |
-    | Colored Kaftan | 1 | 2s 1d | Work tunic: between cheap and ordinary |
-    | Commoner Clothes | 1 | 2s 1d | Work tunic: between cheap and ordinary |
-    | Commoner Shirt | 1 | 2s 1d | Work tunic: between cheap and ordinary |
-    | Commoner Tunic | 1 | 2s 1d | Work tunic: between cheap and ordinary |
-    | Corseted Dress | 1 | 2s 1d | Work tunic: between cheap and ordinary |
-    | Cut Dress with Pouch | 1 | 2s 1d | Work tunic: between cheap and ordinary |
-    | Decorated Thick Tunic | 1 | 2s 1d | Work tunic: between cheap and ordinary |
-    | Dress | 1 | 2s 1d | Work tunic: between cheap and ordinary |
-    | Envelope Dress | 1 | 2s 1d | Work tunic: between cheap and ordinary |
-    | Feminine Kaftan | 1 | 2s 1d | Work tunic: between cheap and ordinary |
-    | Frilled Dress | 1 | 2s 1d | Work tunic: between cheap and ordinary |
-    | Half Apron | 1 | 2s 1d | Work tunic: between cheap and ordinary |
-    | Heavy Tunic | 1 | 2s 1d | Work tunic: between cheap and ordinary |
-    | Hemp Tunic | 1 | 2s 1d | Work tunic: between cheap and ordinary |
-    | Highland Long Tartan | 1 | 2s 1d | Work tunic: between cheap and ordinary |
-    | Highland Tartan | 1 | 2s 1d | Work tunic: between cheap and ordinary |
-    | Kaftan with Leather Belt | 1 | 2s 1d | Work tunic: between cheap and ordinary |
-    | Kaftan with Waistband | 1 | 2s 1d | Work tunic: between cheap and ordinary |
-    | Laced Dress | 1 | 2s 1d | Work tunic: between cheap and ordinary |
-    | Layered Robe | 1 | 2s 1d | Work tunic: between cheap and ordinary |
-    | Light Tunic | 1 | 2s 1d | Work tunic: between cheap and ordinary |
-    | Long Hemp Tunic | 1 | 2s 1d | Work tunic: between cheap and ordinary |
-    | Long Simple Robe | 1 | 2s 1d | Work tunic: between cheap and ordinary |
-    | Long Tunic | 1 | 2s 1d | Work tunic: between cheap and ordinary |
-    | Long Woolen Tunic | 1 | 2s 1d | Work tunic: between cheap and ordinary |
-    | Military Tunic | 1 | 2s 1d | Work tunic: between cheap and ordinary |
-    | Nordic Dress | 1 | 2s 1d | Work tunic: between cheap and ordinary |
-    | Nordic Plaid Dress | 1 | 2s 1d | Work tunic: between cheap and ordinary |
-    | Nordic Woolen Tunic | 1 | 2s 1d | Work tunic: between cheap and ordinary |
-    | Northern Knotwork Tunic | 1 | 2s 1d | Work tunic: between cheap and ordinary |
-    | Old Linen Tunic | 1 | 2s 1d | Work tunic: between cheap and ordinary |
-    | Patched Long Dress | 1 | 2s 1d | Work tunic: between cheap and ordinary |
-    | Plaid Dress | 1 | 2s 1d | Work tunic: between cheap and ordinary |
-    | Plain Dress | 1 | 2s 1d | Work tunic: between cheap and ordinary |
-    | Ragged Robes | 1 | 2s 1d | Work tunic: between cheap and ordinary |
-    | Raider Clothes | 1 | 2s 1d | Work tunic: between cheap and ordinary |
-    | Red Dress | 1 | 2s 1d | Work tunic: between cheap and ordinary |
-    | Reinforced Thick Tunic | 1 | 2s 1d | Work tunic: between cheap and ordinary |
-    | Roughcloth Shortcoat | 1 | 2s 1d | Work tunic: between cheap and ordinary |
-    | Sackcloth Tunic | 1 | 2s 1d | Work tunic: between cheap and ordinary |
-    | Scholar Robe | 1 | 2s 1d | Work tunic: between cheap and ordinary |
-    | Short Tunic | 1 | 2s 1d | Work tunic: between cheap and ordinary |
-    | Simple Cloth Tunic | 1 | 2s 1d | Work tunic: between cheap and ordinary |
-    | Simple Kaftan | 1 | 2s 1d | Work tunic: between cheap and ordinary |
-    | Simple Peasant Robe | 1 | 2s 1d | Work tunic: between cheap and ordinary |
-    | Sleeved Heavy Tunic | 1 | 2s 1d | Work tunic: between cheap and ordinary |
-    | Steppe Robe | 1 | 2s 1d | Work tunic: between cheap and ordinary |
-    | Striped Coat | 1 | 2s 1d | Work tunic: between cheap and ordinary |
-    | Tailored Dress | 1 | 2s 1d | Work tunic: between cheap and ordinary |
-    | Tartan Dress | 1 | 2s 1d | Work tunic: between cheap and ordinary |
-    | Tartan Toga | 1 | 2s 1d | Work tunic: between cheap and ordinary |
-    | Tartan Tunic | 1 | 2s 1d | Work tunic: between cheap and ordinary |
-    | Tassled Robes | 1 | 2s 1d | Work tunic: between cheap and ordinary |
-    | Tattered Rags | 1 | 2s 1d | Work tunic: between cheap and ordinary |
-    | Thawb | 1 | 2s 1d | Work tunic: between cheap and ordinary |
-    | Thick Sleeved Robe | 1 | 2s 1d | Work tunic: between cheap and ordinary |
-    | Tied Cloth Tunic | 1 | 2s 1d | Work tunic: between cheap and ordinary |
-    | Toga | 1 | 2s 1d | Work tunic: between cheap and ordinary |
-    | Torn Robe | 1 | 2s 1d | Work tunic: between cheap and ordinary |
-    | Tunic with Rolled Cloth | 1 | 2s 1d | Work tunic: between cheap and ordinary |
-    | Tunic with Shoulder Pads | 1 | 2s 1d | Work tunic: between cheap and ordinary |
-    | Varyag Tunic | 1 | 2s 1d | Work tunic: between cheap and ordinary |
-    | Villager Short Dress | 1 | 2s 1d | Work tunic: between cheap and ordinary |
-    | Villager Thick Dress | 1 | 2s 1d | Work tunic: between cheap and ordinary |
-    | Woodland Commoner Dress | 1 | 2s 1d | Work tunic: between cheap and ordinary |
-    | Highland Kilt over Tartan Trousers | 1 | 3s 2d | Work tunic: between cheap and ordinary + Cloth hose (pair): between cheap and ordinary |
+    | Aproned Dress | 1 | 2s 1d | Work tunic: cheap |
+    | Aproned Feminine Coat | 1 | 2s 1d | Work tunic: cheap |
+    | Baggy Trunks | 1 | 2s 1d | Work tunic: cheap |
+    | Beggar Robe | 1 | 2s 1d | Work tunic: cheap |
+    | Belted Tunic | 1 | 2s 1d | Work tunic: cheap |
+    | Burlap Tunic | 1 | 2s 1d | Work tunic: cheap |
+    | Burlap Waistcoat | 1 | 2s 1d | Work tunic: cheap |
+    | Cheap Colored Clothes | 1 | 2s 1d | Work tunic: cheap |
+    | Cloth Apron | 1 | 2s 1d | Work tunic: cheap |
+    | Cold Weather Dress | 1 | 2s 1d | Work tunic: cheap |
+    | Colored Bisht | 1 | 2s 1d | Work tunic: cheap |
+    | Colored Kaftan | 1 | 2s 1d | Work tunic: cheap |
+    | Commoner Clothes | 1 | 2s 1d | Work tunic: cheap |
+    | Commoner Shirt | 1 | 2s 1d | Work tunic: cheap |
+    | Commoner Tunic | 1 | 2s 1d | Work tunic: cheap |
+    | Corseted Dress | 1 | 2s 1d | Work tunic: cheap |
+    | Cut Dress with Pouch | 1 | 2s 1d | Work tunic: cheap |
+    | Decorated Thick Tunic | 1 | 2s 1d | Work tunic: cheap |
+    | Dress | 1 | 2s 1d | Work tunic: cheap |
+    | Envelope Dress | 1 | 2s 1d | Work tunic: cheap |
+    | Feminine Kaftan | 1 | 2s 1d | Work tunic: cheap |
+    | Frilled Dress | 1 | 2s 1d | Work tunic: cheap |
+    | Half Apron | 1 | 2s 1d | Work tunic: cheap |
+    | Heavy Tunic | 1 | 2s 1d | Work tunic: cheap |
+    | Hemp Tunic | 1 | 2s 1d | Work tunic: cheap |
+    | Highland Long Tartan | 1 | 2s 1d | Work tunic: cheap |
+    | Highland Tartan | 1 | 2s 1d | Work tunic: cheap |
+    | Kaftan with Leather Belt | 1 | 2s 1d | Work tunic: cheap |
+    | Kaftan with Waistband | 1 | 2s 1d | Work tunic: cheap |
+    | Laced Dress | 1 | 2s 1d | Work tunic: cheap |
+    | Layered Robe | 1 | 2s 1d | Work tunic: cheap |
+    | Light Tunic | 1 | 2s 1d | Work tunic: cheap |
+    | Long Hemp Tunic | 1 | 2s 1d | Work tunic: cheap |
+    | Long Simple Robe | 1 | 2s 1d | Work tunic: cheap |
+    | Long Tunic | 1 | 2s 1d | Work tunic: cheap |
+    | Long Woolen Tunic | 1 | 2s 1d | Work tunic: cheap |
+    | Military Tunic | 1 | 2s 1d | Work tunic: cheap |
+    | Nordic Dress | 1 | 2s 1d | Work tunic: cheap |
+    | Nordic Plaid Dress | 1 | 2s 1d | Work tunic: cheap |
+    | Nordic Woolen Tunic | 1 | 2s 1d | Work tunic: cheap |
+    | Northern Knotwork Tunic | 1 | 2s 1d | Work tunic: cheap |
+    | Old Linen Tunic | 1 | 2s 1d | Work tunic: cheap |
+    | Patched Long Dress | 1 | 2s 1d | Work tunic: cheap |
+    | Plaid Dress | 1 | 2s 1d | Work tunic: cheap |
+    | Plain Dress | 1 | 2s 1d | Work tunic: cheap |
+    | Ragged Robes | 1 | 2s 1d | Work tunic: cheap |
+    | Raider Clothes | 1 | 2s 1d | Work tunic: cheap |
+    | Red Dress | 1 | 2s 1d | Work tunic: cheap |
+    | Reinforced Thick Tunic | 1 | 2s 1d | Work tunic: cheap |
+    | Roughcloth Shortcoat | 1 | 2s 1d | Work tunic: cheap |
+    | Sackcloth Tunic | 1 | 2s 1d | Work tunic: cheap |
+    | Scholar Robe | 1 | 2s 1d | Work tunic: cheap |
+    | Short Tunic | 1 | 2s 1d | Work tunic: cheap |
+    | Simple Cloth Tunic | 1 | 2s 1d | Work tunic: cheap |
+    | Simple Kaftan | 1 | 2s 1d | Work tunic: cheap |
+    | Simple Peasant Robe | 1 | 2s 1d | Work tunic: cheap |
+    | Sleeved Heavy Tunic | 1 | 2s 1d | Work tunic: cheap |
+    | Steppe Robe | 1 | 2s 1d | Work tunic: cheap |
+    | Striped Coat | 1 | 2s 1d | Work tunic: cheap |
+    | Tailored Dress | 1 | 2s 1d | Work tunic: cheap |
+    | Tartan Dress | 1 | 2s 1d | Work tunic: cheap |
+    | Tartan Toga | 1 | 2s 1d | Work tunic: cheap |
+    | Tartan Tunic | 1 | 2s 1d | Work tunic: cheap |
+    | Tassled Robes | 1 | 2s 1d | Work tunic: cheap |
+    | Tattered Rags | 1 | 2s 1d | Work tunic: cheap |
+    | Thawb | 1 | 2s 1d | Work tunic: cheap |
+    | Thick Sleeved Robe | 1 | 2s 1d | Work tunic: cheap |
+    | Tied Cloth Tunic | 1 | 2s 1d | Work tunic: cheap |
+    | Toga | 1 | 2s 1d | Work tunic: cheap |
+    | Torn Robe | 1 | 2s 1d | Work tunic: cheap |
+    | Tunic with Rolled Cloth | 1 | 2s 1d | Work tunic: cheap |
+    | Tunic with Shoulder Pads | 1 | 2s 1d | Work tunic: cheap |
+    | Varyag Tunic | 1 | 2s 1d | Work tunic: cheap |
+    | Villager Short Dress | 1 | 2s 1d | Work tunic: cheap |
+    | Villager Thick Dress | 1 | 2s 1d | Work tunic: cheap |
+    | Woodland Commoner Dress | 1 | 2s 1d | Work tunic: cheap |
+    | Highland Kilt over Tartan Trousers | 1 | 3s 2d | Work tunic: cheap + Cloth hose (pair): cheap |
     | Woodland Garments | 2 | 2s 2d | Work tunic: between cheap and ordinary |
-    | Ladies Dress | 1 | £1 9s 4d | Luxury clothes: between cheap and ordinary |
-    | Luxury Coat | 1 | £1 9s 4d | Luxury clothes: between cheap and ordinary |
-    | Luxury Kaftan | 1 | £1 9s 4d | Luxury clothes: between cheap and ordinary |
-    | Luxury Kaftan with Waistband | 1 | £1 9s 4d | Luxury clothes: between cheap and ordinary |
-    | Luxury Thick Coat | 1 | £1 9s 4d | Luxury clothes: between cheap and ordinary |
-    | Luxury Tunic | 1 | £1 9s 4d | Luxury clothes: between cheap and ordinary |
-    | Rich Dress | 1 | £1 9s 4d | Luxury clothes: between cheap and ordinary |
-    | Rich Tunic | 1 | £1 9s 4d | Luxury clothes: between cheap and ordinary |
-    | Silk Kaftan | 1 | £1 9s 4d | Luxury clothes: between cheap and ordinary |
-    | Silken Noble Dress | 1 | £1 9s 4d | Luxury clothes: between cheap and ordinary |
-    | Townsman Luxury Coat | 1 | £1 9s 4d | Luxury clothes: between cheap and ordinary |
+    | Ladies Dress | 1 | £1 9s 4d | Luxury clothes: cheap |
+    | Luxury Coat | 1 | £1 9s 4d | Luxury clothes: cheap |
+    | Luxury Kaftan | 1 | £1 9s 4d | Luxury clothes: cheap |
+    | Luxury Kaftan with Waistband | 1 | £1 9s 4d | Luxury clothes: cheap |
+    | Luxury Thick Coat | 1 | £1 9s 4d | Luxury clothes: cheap |
+    | Luxury Tunic | 1 | £1 9s 4d | Luxury clothes: cheap |
+    | Rich Dress | 1 | £1 9s 4d | Luxury clothes: cheap |
+    | Rich Tunic | 1 | £1 9s 4d | Luxury clothes: cheap |
+    | Silk Kaftan | 1 | £1 9s 4d | Luxury clothes: cheap |
+    | Silken Noble Dress | 1 | £1 9s 4d | Luxury clothes: cheap |
+    | Townsman Luxury Coat | 1 | £1 9s 4d | Luxury clothes: cheap |
     | Nordic Luxury Tunic | 2 | £1 14s 11d | Luxury clothes: between cheap and ordinary |
-    | Dress with Fur | 1 | 8s 8d | Fur clothes: between cheap and ordinary |
-    | Fur Trimmed Short Tunic | 1 | 8s 8d | Fur clothes: between cheap and ordinary |
-    | Fur Trimmed Tunic | 1 | 8s 8d | Fur clothes: between cheap and ordinary |
-    | Kaunakes | 1 | 8s 8d | Fur clothes: between cheap and ordinary |
-    | Merchant Fur Coat | 1 | 8s 8d | Fur clothes: between cheap and ordinary |
-    | Old Fur Armor | 1 | 8s 8d | Fur clothes: between cheap and ordinary |
-    | Old Fur Coat | 1 | 8s 8d | Fur clothes: between cheap and ordinary |
-    | Sleeveless Studded Fur Armor | 1 | 8s 8d | Fur clothes: between cheap and ordinary |
-    | Fur Waistcoat over Tunic | 1 | 10s 9d | Fur clothes: between cheap and ordinary + Work tunic: between cheap and ordinary |
-    | Kaunakes with Tunic | 1 | 10s 9d | Fur clothes: between cheap and ordinary + Work tunic: between cheap and ordinary |
+    | Dress with Fur | 1 | 8s 8d | Fur clothes: cheap |
+    | Fur Trimmed Short Tunic | 1 | 8s 8d | Fur clothes: cheap |
+    | Fur Trimmed Tunic | 1 | 8s 8d | Fur clothes: cheap |
+    | Kaunakes | 1 | 8s 8d | Fur clothes: cheap |
+    | Merchant Fur Coat | 1 | 8s 8d | Fur clothes: cheap |
+    | Old Fur Armor | 1 | 8s 8d | Fur clothes: cheap |
+    | Old Fur Coat | 1 | 8s 8d | Fur clothes: cheap |
+    | Sleeveless Studded Fur Armor | 1 | 8s 8d | Fur clothes: cheap |
+    | Fur Waistcoat over Tunic | 1 | 10s 9d | Fur clothes: cheap + Work tunic: cheap |
+    | Kaunakes with Tunic | 1 | 10s 9d | Fur clothes: cheap + Work tunic: cheap |
     | Boarskin Leather Coat | 2 | 11s 5d | Fur clothes: between cheap and ordinary |
     | Crude Hide Armor | 2 | 11s 5d | Fur clothes: between cheap and ordinary |
     | Fur Armor | 2 | 11s 5d | Fur clothes: between cheap and ordinary |
@@ -182,31 +182,31 @@ The price each item will have. *Priced as* says which historical price it uses. 
     | Tied Head Wrapping | 1 | 7d *(estimate)* | Scarf or shawl: below ordinary |
     | Tight Head Scarf | 1 | 7d *(estimate)* | Scarf or shawl: below ordinary |
     | Wrapped Headcloth | 1 | 7d *(estimate)* | Scarf or shawl: below ordinary |
-    | Bandit Leather Hood | 1 | 5d | Cloth cap, hat or hood: between cheap and ordinary |
-    | Blackened Hood | 1 | 5d | Cloth cap, hat or hood: between cheap and ordinary |
-    | Cap with Neck Flap | 1 | 5d | Cloth cap, hat or hood: between cheap and ordinary |
-    | Cloth Hood | 1 | 5d | Cloth cap, hat or hood: between cheap and ordinary |
-    | Decorated Nomad Cap | 1 | 5d | Cloth cap, hat or hood: between cheap and ordinary |
-    | Hide Cap | 1 | 5d | Cloth cap, hat or hood: between cheap and ordinary |
-    | Leather Cap | 1 | 5d | Cloth cap, hat or hood: between cheap and ordinary |
-    | Leather Coif | 1 | 5d | Cloth cap, hat or hood: between cheap and ordinary |
-    | Merchant Hat | 1 | 5d | Cloth cap, hat or hood: between cheap and ordinary |
-    | Nomad Cap | 1 | 5d | Cloth cap, hat or hood: between cheap and ordinary |
-    | Nordic Civilian Hat | 1 | 5d | Cloth cap, hat or hood: between cheap and ordinary |
-    | Pilgrim Hood | 1 | 5d | Cloth cap, hat or hood: between cheap and ordinary |
-    | Roughhide Cap | 1 | 5d | Cloth cap, hat or hood: between cheap and ordinary |
-    | Thinhide Coif | 1 | 5d | Cloth cap, hat or hood: between cheap and ordinary |
-    | Wrapped Cap | 1 | 5d | Cloth cap, hat or hood: between cheap and ordinary |
-    | Wrapped Leather Cap | 1 | 5d | Cloth cap, hat or hood: between cheap and ordinary |
-    | Fur Cap | 1 | 2s 2d | Hood or cap lined with fur: between cheap and ordinary |
-    | Fur Cap with Ear Flaps | 1 | 2s 2d | Hood or cap lined with fur: between cheap and ordinary |
-    | Fur Rimmed Cap | 1 | 2s 2d | Hood or cap lined with fur: between cheap and ordinary |
-    | Nomad Fur Cap | 1 | 2s 2d | Hood or cap lined with fur: between cheap and ordinary |
-    | Nordic Civilian Hat with Fur Brim | 1 | 2s 2d | Hood or cap lined with fur: between cheap and ordinary |
-    | Peaked Fur Hood | 1 | 2s 2d | Hood or cap lined with fur: between cheap and ordinary |
-    | Raider Fur Helmet | 1 | 2s 2d | Hood or cap lined with fur: between cheap and ordinary |
-    | Thick Fur Hood | 1 | 2s 2d | Hood or cap lined with fur: between cheap and ordinary |
-    | Upturned Fur Cap | 1 | 2s 2d | Hood or cap lined with fur: between cheap and ordinary |
+    | Bandit Leather Hood | 1 | 5d | Cloth cap, hat or hood: cheap |
+    | Blackened Hood | 1 | 5d | Cloth cap, hat or hood: cheap |
+    | Cap with Neck Flap | 1 | 5d | Cloth cap, hat or hood: cheap |
+    | Cloth Hood | 1 | 5d | Cloth cap, hat or hood: cheap |
+    | Decorated Nomad Cap | 1 | 5d | Cloth cap, hat or hood: cheap |
+    | Hide Cap | 1 | 5d | Cloth cap, hat or hood: cheap |
+    | Leather Cap | 1 | 5d | Cloth cap, hat or hood: cheap |
+    | Leather Coif | 1 | 5d | Cloth cap, hat or hood: cheap |
+    | Merchant Hat | 1 | 5d | Cloth cap, hat or hood: cheap |
+    | Nomad Cap | 1 | 5d | Cloth cap, hat or hood: cheap |
+    | Nordic Civilian Hat | 1 | 5d | Cloth cap, hat or hood: cheap |
+    | Pilgrim Hood | 1 | 5d | Cloth cap, hat or hood: cheap |
+    | Roughhide Cap | 1 | 5d | Cloth cap, hat or hood: cheap |
+    | Thinhide Coif | 1 | 5d | Cloth cap, hat or hood: cheap |
+    | Wrapped Cap | 1 | 5d | Cloth cap, hat or hood: cheap |
+    | Wrapped Leather Cap | 1 | 5d | Cloth cap, hat or hood: cheap |
+    | Fur Cap | 1 | 2s 2d | Hood or cap lined with fur: cheap |
+    | Fur Cap with Ear Flaps | 1 | 2s 2d | Hood or cap lined with fur: cheap |
+    | Fur Rimmed Cap | 1 | 2s 2d | Hood or cap lined with fur: cheap |
+    | Nomad Fur Cap | 1 | 2s 2d | Hood or cap lined with fur: cheap |
+    | Nordic Civilian Hat with Fur Brim | 1 | 2s 2d | Hood or cap lined with fur: cheap |
+    | Peaked Fur Hood | 1 | 2s 2d | Hood or cap lined with fur: cheap |
+    | Raider Fur Helmet | 1 | 2s 2d | Hood or cap lined with fur: cheap |
+    | Thick Fur Hood | 1 | 2s 2d | Hood or cap lined with fur: cheap |
+    | Upturned Fur Cap | 1 | 2s 2d | Hood or cap lined with fur: cheap |
     | Cap with Fur Coif | 2 | 3s 2d | Hood or cap lined with fur: between cheap and ordinary |
     | Wolf Head | 2 | 3s 2d | Hood or cap lined with fur: between cheap and ordinary |
     | Bear Head | 3 | 4s 7d | Hood or cap lined with fur: between cheap and ordinary |
@@ -231,15 +231,15 @@ The price each item will have. *Priced as* says which historical price it uses. 
 
     | Item | Tier | Price | Priced as |
     |---|---|---|---|
-    | Blackened Cape | 1 | 9s | Wool cloak: between cheap and ordinary |
-    | Fringed Cape | 1 | 9s | Wool cloak: between cheap and ordinary |
-    | Heavy Cloak | 1 | 9s | Wool cloak: between cheap and ordinary |
-    | Long Woolen Cloak | 1 | 9s | Wool cloak: between cheap and ordinary |
-    | Short Cloak | 1 | 9s | Wool cloak: between cheap and ordinary |
-    | Simple Cape | 1 | 9s | Wool cloak: between cheap and ordinary |
-    | Tartan Cape | 1 | 9s | Wool cloak: between cheap and ordinary |
-    | Tartan Cloak | 1 | 9s | Wool cloak: between cheap and ordinary |
-    | Woodland Cape | 1 | 9s | Wool cloak: between cheap and ordinary |
+    | Blackened Cape | 1 | 9s | Wool cloak: cheap |
+    | Fringed Cape | 1 | 9s | Wool cloak: cheap |
+    | Heavy Cloak | 1 | 9s | Wool cloak: cheap |
+    | Long Woolen Cloak | 1 | 9s | Wool cloak: cheap |
+    | Short Cloak | 1 | 9s | Wool cloak: cheap |
+    | Simple Cape | 1 | 9s | Wool cloak: cheap |
+    | Tartan Cape | 1 | 9s | Wool cloak: cheap |
+    | Tartan Cloak | 1 | 9s | Wool cloak: cheap |
+    | Woodland Cape | 1 | 9s | Wool cloak: cheap |
     | Fur Cloak | 1 | £1 6s 8d *(estimate)* | Fine cloak lined with fur: below ordinary |
     | Northern Fur Cape | 1 | £1 6s 8d *(estimate)* | Fine cloak lined with fur: below ordinary |
     | Woodland Fur Cloak | 1 | £1 6s 8d *(estimate)* | Fine cloak lined with fur: below ordinary |
@@ -253,9 +253,9 @@ The price each item will have. *Priced as* says which historical price it uses. 
     | Scarf | 1 | 7d *(estimate)* | Scarf or shawl: below ordinary |
     | Shawl | 1 | 7d *(estimate)* | Scarf or shawl: below ordinary |
     | Thick Scarf | 1 | 7d *(estimate)* | Scarf or shawl: below ordinary |
-    | Cotton Hood | 1 | 5d | Cloth cap, hat or hood: between cheap and ordinary |
-    | Green Hood | 1 | 5d | Cloth cap, hat or hood: between cheap and ordinary |
-    | Hood | 1 | 5d | Cloth cap, hat or hood: between cheap and ordinary |
+    | Cotton Hood | 1 | 5d | Cloth cap, hat or hood: cheap |
+    | Green Hood | 1 | 5d | Cloth cap, hat or hood: cheap |
+    | Hood | 1 | 5d | Cloth cap, hat or hood: cheap |
     | Raider Fur Shoulderguard | 1 | 2s 11d *(estimate)* | Wolf skin: ordinary |
     | Wolf Pelt Cape | 1 | 2s 11d *(estimate)* | Wolf skin: ordinary |
     | Wolf Pelt Cape | 3 | 4s 7d *(estimate)* | Wolf skin: stepped up for the tier |
@@ -278,7 +278,7 @@ The price each item will have. *Priced as* says which historical price it uses. 
 
     | Item | Tier | Price | Priced as |
     |---|---|---|---|
-    | Woodland Leg Wrappings | 1 | 1s 1d | Cloth hose (pair): between cheap and ordinary |
+    | Woodland Leg Wrappings | 1 | 1s 1d | Cloth hose (pair): cheap |
     | Ladies Shoes | 1 | 8d | Shoes (pair): the only purchase |
     | Leather Shoes | 1 | 8d | Shoes (pair): the only purchase |
     | Moccasins | 1 | 8d | Shoes (pair): the only purchase |
