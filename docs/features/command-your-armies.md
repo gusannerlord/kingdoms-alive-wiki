@@ -254,7 +254,7 @@ Smarter AI can be annoying at times: enemy armies are harder to catch, and allie
 
 ### Switching it off
 
-In the settings file (see [Settings](../settings.md)), set `PrudenceEnabled` to `false`, or untick **Smarter warlords** under **Mod Options > Kingdoms Alive** with Mod Configuration Menu. It applies the next time you start the game. Each piece can also be switched off on its own (see below).
+In the settings file (see [Settings](../settings.md)), set `PrudenceEnabled` to `false`, or untick **Smarter warlords** under **Mod Options > Kingdoms Alive > Troops and armies** with Mod Configuration Menu. It applies the next time you start the game. Each piece can also be switched off on its own (see below).
 
 ## Turn it off
 

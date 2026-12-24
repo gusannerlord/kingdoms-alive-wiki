@@ -326,7 +326,7 @@ When a clan leader dies, the heir inherits part of each of the dead leader's rel
 
 ## Wars at a glance { #wars-at-a-glance }
 
-At the top right of the map, under the buttons of the map's views, stands the banner of every realm, and every house with land, at war with yours, with how the war stands: your side's lead on the war score, or how far behind you are. Rest the mouse on a banner for what the score is made of, line by line, and the [goal](#what-a-war-is-for) of each side: **Our aim** and **Their aim**. It can be switched on or off in the in-game menu at any time ("Wars at a glance").
+At the top right of the map, under the buttons of the map's views, stands the banner of every realm, and every house with land, at war with yours, with how the war stands: your side's lead on the war score, or how far behind you are. Rest the mouse on a banner for what the score is made of, line by line, and the [goal](#what-a-war-is-for) of each side: **Our aim** and **Their aim**. It can be switched on or off at any time under **Mod Options > Kingdoms Alive > Map > Wars panel**.
 
 ## Outlaw clans at peace { #outlaw-clans-at-peace }
 

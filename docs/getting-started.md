@@ -17,7 +17,7 @@
     That was the mod's first name. The folder and the settings file keep it so that updates and saves keep working.
 
 ## Translations { #translations }
-Kingdoms Alive can be played in **Español (LA)**, **Português (BR)**, **Русский**, **Türkçe** and **简体中文**. Each language is a small optional download of its own, in the files of the mod's Nexus page.
+Kingdoms Alive can be played in **Español (LA)**, **Português (BR)**, **Русский**, **Türkçe**, **简体中文**, **한국어** and **Polski**. Each language is a small optional download of its own, in the files of the mod's Nexus page.
 
 1. Download the file for your language, with **the same version as your Kingdoms Alive**.
 2. Extract its folder (for example **KingdomsAliveSP**) into the same **Modules** folder, next to **CampaignImprovements**.
@@ -43,7 +43,7 @@ If you use **Arms of the Faithful**, the optional add-on that gives the warriors
 - It can be added to a campaign in progress, and everything starts working from the day you load it, but a new campaign is the way it is meant to be played.
 - Some features build up over time (tension between kingdoms, the grievances of the lords, plots, the courts of AI rulers, vassal realms), so give them a few weeks of game time.
 - One of the biggest changes is on from the start, and you will feel it from your first days: [Smarter warlords](features/command-your-armies.md#smarter-warlords-on-by-default), AI lords and armies who see as you do and wage war more wisely. It can be turned off in the game's options or in the [settings](settings.md).
-- Another is **off by default** and yours to turn on: [recruitment by the land](features/recruitment.md), where men come from the villages, towns and castles of their lord and are missed there, and veterans are made, not bought. Turn it on in **Options > Mod Options > Kingdoms Alive > Recruitment by the land**, or set `"RecruitmentEnabled": true` in the [settings file](settings.md).
+- Another is **off by default** and yours to turn on: [recruitment by the land](features/recruitment.md), where men come from the villages, towns and castles of their lord and are missed there, and veterans are made, not bought. Turn it on in **Options > Mod Options > Kingdoms Alive > Troops and armies > Recruitment by the land**, or set `"RecruitmentEnabled": true` in the [settings file](settings.md).
 
 ## Removing the mod
 Do not remove it from a campaign you want to keep playing. If you do, keep a copy of your save first: the campaign may no longer load, or may misbehave. Things the mod had under way (an envoy or companion away on an errand and its quest log entry, a feast or hunt, a civil war, a court, a vassal realm) stay as they were at that moment or are lost. Some of these are kept in your save as quests of the mod's own (your rival, your mercenary service and its tasks, anyone you sent away), and the Unsworn troops are the mod's own too: without the mod, a save that holds them may not load.

@@ -8,7 +8,7 @@ Talk the clan leaders of your own kingdom, the ruler included, into backing or o
 
 Talk to the leader of any other clan of your kingdom and choose **"There is something I'd like to discuss."**, then **"I would speak of war and peace."**, then **"There is a matter of war and peace I would raise with you."**
 
-Or, without riding to them, press **Sway their vote...** on their house's card in the **Realm** tab, under **Fealty**: choose **Go to war**, **Keep out of a war**, **Make peace** or **Fight on**, then the realm. The same lords, the same answers and the same odds as face to face, each realm shown with your chance of winning them over; the outcome is decided at once, with the same promise or the same wait. Only talking in person teaches you the skills of the arguments.
+Or, without riding to them, press **Sway their vote...** on their house's card in the **Realm** tab, under **Fealty**: choose the matter (a war, a peace, an alliance, a trade agreement or the calls to war with an ally), then the realm. The same lords, the same answers and the same odds as face to face, each realm shown with your chance of winning them over; the outcome is decided at once, with the same promise or the same wait. Only talking in person teaches you the skills of the arguments.
 
 It works whether you are a vassal or the ruler. Neither you nor the lord can be a mercenary. A lord whose relation with you is below -30 refuses: *"I do not discuss the affairs of the realm with you."*
 
