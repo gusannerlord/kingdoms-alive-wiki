@@ -437,8 +437,8 @@ def overview(D, B, j):
            'RFL Ultra Realism is a separate module for Realistic Feudal Life in which everything costs what it cost in the Middle Ages, in pounds, shillings and pence.', '',
            f'!!! note "Test version"\n    Version {VERSION} is out as a public test. The figures on these pages are those of that version and may still change.\n',
            '## How to install', '',
-           f'You need **Realistic Feudal Life {RFL}**. Ultra Realism stays off with any other version, such as the 1.3.0 on Nexus. '
-           'Both downloads are only on the Realistic Feudal Life Discord for now.', '',
+           f'You need **Realistic Feudal Life {RFL}**. Ultra Realism stays off with any other version, also with the ones on Nexus. '
+           'Both downloads are only on the [Realistic Feudal Life Discord](https://discord.gg/QHscUYM9hv) for now.', '',
            '1. Install Harmony and UIExtenderEx, as for Realistic Feudal Life.',
            f'2. Install Realistic Feudal Life {RFL} from the Discord.',
            '3. Extract the RflUltraRealism zip into the "Modules" folder of the game.',

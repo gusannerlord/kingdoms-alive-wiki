@@ -7,7 +7,7 @@ RFL Ultra Realism is a separate module for Realistic Feudal Life in which everyt
 
 ## How to install
 
-You need **Realistic Feudal Life 1.4.0.1**. Ultra Realism stays off with any other version, such as the 1.3.0 on Nexus. Both downloads are only on the Realistic Feudal Life Discord for now.
+You need **Realistic Feudal Life 1.4.0.1**. Ultra Realism stays off with any other version, also with the ones on Nexus. Both downloads are only on the [Realistic Feudal Life Discord](https://discord.gg/QHscUYM9hv) for now.
 
 1. Install Harmony and UIExtenderEx, as for Realistic Feudal Life.
 2. Install Realistic Feudal Life 1.4.0.1 from the Discord.
