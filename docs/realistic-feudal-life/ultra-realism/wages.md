@@ -1,9 +1,9 @@
 # Wages
 
-What soldiers earned in a day between 1277 and 1374, and what troops will be paid in the mode.
+What soldiers earned in a day between 1277 and 1374, and what troops are paid in the game.
 
-!!! warning "Coming soon"
-    Ultra Realism Mode will be available soon as a separate module for Realistic Feudal Life. It cannot be played yet. The figures on this page may still change.
+!!! note "Test version"
+    These are the figures of RFL Ultra Realism 0.1.0.10, a public test version. They may still change. [How to install it](index.md#how-to-install).
 
 All pay on this page is for one real day, unless it says otherwise. [How to read the prices](index.md#how-to-read-the-prices).
 
@@ -53,20 +53,21 @@ Pay for a day, by tier:
 | Common troops on horseback | Full pay | Full pay, and 5.8d more from tier 4 | Full pay |
 | Noble troops | A third of the pay | Full pay, and 5.8d more from tier 3 | Full pay |
 
-- **Waiting.** A party at war that waits inside a town or castle of its kingdom is paid as in peace that day.
+- **Waiting.** A party at war that has waited 6 hours or more inside a town or castle of its kingdom is paid as in peace that day.
 - **A third in peace.** A knight of the household of Edward I who was not drawing daily pay got 18 marks (£12) a year in fees and robes, a third of what 2s a day would make (Ingamells, p. [124](https://etheses.durham.ac.uk/id/eprint/1509/1/1509_v1.pdf#page=126)).
-- **The war bonus.** For each 30 men-at-arms, 100 marks (£66 13s 4d) every three months, on top of their daily pay ([Walker](https://deremilitari.org/2014/08/profit-and-loss-in-the-hundred-years-war-the-subcontracts-of-sir-john-strother-1374/)). In the mode it is the same for a knight and for a squire.
-- **The levy** costs nothing at home and is paid from the day it leaves. Under Edward I men served unpaid in their own county, and were paid as soon as they left it (Morris, p. [94](https://archive.org/details/welshwarsofedwar00morr/page/n109)).
-- **Knights who owe service for their land** cost nothing at home or on the walls of their fief, and serve 40 real days a year for free, about 9 days on the campaign map. After that they are paid as other noble troops (Morris, p. [47](https://archive.org/details/welshwarsofedwar00morr/page/n62), [55](https://archive.org/details/welshwarsofedwar00morr/page/n70)).
-- **Companions and family** in your parties are paid as noble troops, by their level: from level 16 as a squire, from level 21 as a knight, and never less than a tier 2 noble troop.
+- **The war bonus.** For each 30 men-at-arms, 100 marks (£66 13s 4d) every three months, on top of their daily pay ([Walker](https://deremilitari.org/2014/08/profit-and-loss-in-the-hundred-years-war-the-subcontracts-of-sir-john-strother-1374/)). In the game it is the same for a knight and for a squire.
+- **The levy** costs nothing at home and is paid from the day it leaves. It is not paid either while it defends its own fief in a siege. Under Edward I men served unpaid in their own county, and were paid as soon as they left it (Morris, p. [94](https://archive.org/details/welshwarsofedwar00morr/page/n109)).
+- **Knights who owe service for their land** cost nothing at home or on the walls of their fief, and serve 20 days of the campaign map a year for free, about 86 real days. After that they are paid as other noble troops. Under Edward I the free service was shorter, 40 real days (Morris, p. [47](https://archive.org/details/welshwarsofedwar00morr/page/n62), [55](https://archive.org/details/welshwarsofedwar00morr/page/n70)).
+- **Companions** are paid as noble troops, by their level: from level 16 as a squire, from level 21 as a knight, and never less than a tier 2 noble troop. At war they always get the war bonus. Family members are paid the same in any other party of your clan, and nothing in yours.
+- **Sellswords** are paid as common troops of their tier. **Caravan guards** get a quarter more than that.
 
 ## Some troops, in peace and at war
 
-A year in the mode has 84 days, so a day on the campaign map stands for a little over four real days. The last two columns are what you will pay each day on the campaign map. All figures are rounded down.
+A year in the campaign has 84 days, so a day on the campaign map stands for a little over four real days. The last two columns are what you pay each day on the campaign map. All figures are rounded down.
 
 | Troop | Tier | Real day, peace | Real day, war | Campaign day, peace | Campaign day, war |
 |---|---|---|---|---|---|
-| Vlandian Recruit | 1 | 2d | 2d | 8.6d | 8.6d |
+| Vlandian Recruit | 1 | 2d | 2d | 8.7d | 8.7d |
 | Imperial Archer | 2 | 3d | 3d | 1s 1d | 1s 1d |
 | Vlandian Spearman | 3 | 4d | 4d | 1s 5d | 1s 5d |
 | Vlandian Swordsman | 4 | 6d | 6d | 2s 2d | 2s 2d |

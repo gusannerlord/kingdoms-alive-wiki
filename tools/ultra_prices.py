@@ -14,7 +14,7 @@ import json
 import re
 import sys
 from collections import Counter, OrderedDict
-from decimal import Decimal, ROUND_CEILING, ROUND_FLOOR
+from decimal import Decimal, ROUND_CEILING, ROUND_FLOOR, ROUND_HALF_UP
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -197,6 +197,7 @@ def way_en(way):
     tail = f', {n} pieces' if n and n != '1' else ''
     for start, words, est in (
             ('nivel 4 × 2,5', '2.5 times the ordinary price', True),
+            ('nivel 1 de la fuente', 'cheap', False),
             ('nivel 4 de la fuente', 'ordinary', False),
             ('nivel 5-6 de la fuente, menos', 'best, less an ordinary collar', True),
             ('nivel 5-6 de la fuente', 'best', False),
@@ -239,8 +240,16 @@ BLOCKS = OrderedDict([
     ('Crossbow', 'Crossbows'), ('Arrows', 'Arrows'), ('Bolts', 'Bolts'), ('BodyArmor', 'Body armor'),
     ('HeadArmor', 'Head armor'), ('Cape', 'Shoulder armor'), ('HandArmor', 'Arm armor'), ('LegArmor', 'Leg armor'),
     ('Shield', 'Shields'), ('Horse', 'Horses and pack animals'), ('HorseHarness', 'Horse harnesses')])
-WARN = ('!!! warning "Coming soon"\n    Ultra Realism Mode will be available soon as a separate module for Realistic Feudal Life. It cannot be played yet. The figures on this page may still change.\n')
+VERSION, RFL = '0.1.0.10', '1.4.0.1'  # the released module these pages describe, and the RFL it needs
+WARN = (f'!!! note "Test version"\n    These are the figures of RFL Ultra Realism {VERSION}, a public test version. They may still change. [How to install it](index.md#how-to-install).\n')
 FOOT_EST = 'An *estimate* is a price worked out from other prices, because no purchase of that object was found.'
+
+
+# UltraPriceModel.cs: gear and riding horses within a tenth of the table, and 1 / (1 + 0.06 + 0.19) of it when sold in a town.
+MARKET = {p: f'In a town you pay up to a tenth more or less for {what}, and get about 80% of the price when you sell. Better or worse quality changes the price. '
+          for p, what in (('weapons', 'a weapon'), ('armor', 'a piece'), ('clothing', 'a piece'))}
+MARKET['horses'] = ('In a town you pay up to a tenth more or less for a saddle or a riding horse. The price of pack animals moves more, with supply and demand. '
+                    'You get about 80% of the price when you sell. ')
 
 
 def esc(t):
@@ -329,7 +338,9 @@ def equipment_page(D, B, j, page, blocks):
     for g in [g for g, p in GROUP_PAGE.items() if p == page]:
         out += [f'### {g}', ''] + row_table(D, B, [r for r in j['rows'] if r['group'] == g]) + ['']
     out += ['## Items in the game', '',
-            'The price each item will have. *Priced as* says which historical price it uses. '
+            'The base price of each item, in normal quality. *Priced as* says which historical price it uses. '
+            + MARKET[page]
+            
             + ('Arrows, bolts and thrown weapons are priced by the whole stack. ' if page == 'weapons' else '')
             + 'Where only one purchase exists, the lowest tier uses its price and each better tier is stepped up from it, about a quarter more for each tier. '
             'Those steps are an estimate. Items that merchants do not sell are left out.', '']
@@ -362,7 +373,7 @@ COUNTRY = {'Italia': 'Italy', 'Francia': 'France', 'Inglaterra': 'England'}
 def goods_page(D, B, j, page, key, rows):
     title, intro = PAGES[page]
     out = head(title, intro) + [
-        'Each price is for the amount one unit has in the game. *Dearest country* is the middle price where the goods cost most, '
+        'Each price is the base price of one unit, for the amount it has in the game. In a town it moves with supply and demand. *Dearest country* is the middle price where the goods cost most, '
         'when prices from several countries were found or only one country has prices. ' + FOOT_EST
         + ' [How the prices were found](index.md#how-the-prices-were-found).', '']
     if key == 'trade':
@@ -401,25 +412,63 @@ def ships_page(D, B, j):
         p, n = num(c[3]), count(c[4])
         names[p] = s['name']
         out.append(f'| **{s["name"]}**<br><small>{B.note(s["note"])}</small> | {money(p)} | {n} price{"s" if n != 1 else ""} | {B.refs(s["refs"])} |')
-    out += ['', '## Items in the game', '', '| Ship | Price | Priced as |', '|---|---|---|']
+    galley = next(p for p, n in names.items() if n == 'War galley')
+    out += ['', '## Ships in the game', '',
+            'What a port asks for the ship with no upgrades. Upgrades and repairs cost in proportion. AI lords pay the same prices. '
+            'The war galley had 60 oars. The heavy ships of its kind have bigger crews, so they cost more in proportion: a ship with 120 men costs twice as much.', '', '| Ship | Price | Priced as |', '|---|---|---|']
     ships = [r for r in D['items'] if r['kind'] == 'ship']
     for r in sorted(ships, key=lambda r: (-Decimal(r['pence']), r['name'])):
         p = Decimal(r['pence'])
-        if p not in names:
-            die(f'{r["name"]}: {p} is not the price of any kind of ship')
         est = r['how'] != 'precio de su clase' or r['name'] == 'Sambuk'
-        out.append(f'| {esc(r["name"])} | {money(p)}{" *(estimate)*" if est else ""} | {names[p]}{", the nearest kind" if est else ""} |')
+        if p in names:
+            words = names[p] + (', the nearest kind' if est else '')
+        else:  # the heavy ships of the galley kind: its price for each of 60 men, by the crew in the data's table of ships
+            crew = re.search(r'\| ' + re.escape(r['name']) + r' \(`\w+`\) \| pesado, (\d+),', D['text']['mercancias'])
+            if not est or not crew or p != galley * int(crew[1]) / 60:
+                die(f'{r["name"]}: {p} is not the price of any kind of ship')
+            words = f'War galley, by its crew of {crew[1]}'
+        out.append(f'| {esc(r["name"])} | {money(p)}{" *(estimate)*" if est else ""} | {words} |')
     return out + ['']
 
 
 def overview(D, B, j):
     pay = {}
     out = ['# Ultra Realism Mode', '',
-           'A mode for Realistic Feudal Life in which everything costs what it cost in the Middle Ages, in pounds, shillings and pence. It will be available soon as a separate module.', '',
-           '!!! warning "Coming soon"\n    Ultra Realism Mode will be available soon as a separate module for Realistic Feudal Life. It cannot be played yet. The figures on these pages may still change before it comes out.\n',
-           '## What the mode will be', '',
-           'Weapons, armor, horses, food, goods and ships will have the prices found in accounts of the years 1250 to 1360. '
-           'The usual prices of the game will not be used.', '',
+           'RFL Ultra Realism is a separate module for Realistic Feudal Life in which everything costs what it cost in the Middle Ages, in pounds, shillings and pence.', '',
+           f'!!! note "Test version"\n    Version {VERSION} is out as a public test. The figures on these pages are those of that version and may still change.\n',
+           '## How to install', '',
+           f'You need **Realistic Feudal Life {RFL}**. Ultra Realism stays off with any other version, such as the 1.3.0 on Nexus. '
+           'Both downloads are only on the Realistic Feudal Life Discord for now.', '',
+           '1. Install Harmony and UIExtenderEx, as for Realistic Feudal Life.',
+           f'2. Install Realistic Feudal Life {RFL} from the Discord.',
+           '3. Extract the RflUltraRealism zip into the "Modules" folder of the game.',
+           '4. In the launcher, turn it on and place it below Realistic Feudal Life. It does not work with Kingdoms Alive.',
+           '5. Start a **new campaign** with the game\'s **Fast Mode off**. A year then has 84 days. It does nothing in a campaign you had already started.',
+           '6. A window explains the money when the campaign begins. If you see it, Ultra Realism is on.', '',
+           'Keep the module on for that campaign. Without it, prices and wages do not match the gold everyone has.', '',
+           '## What it changes', '',
+           '**Prices and money**', '',
+           '- Weapons, armor, horses, food, goods and ships have the prices found in accounts of the years 1250 to 1360. The usual prices of the game are not used.',
+           '- Put the mouse over an amount to see it in the denars of the base game. With Mod Configuration Menu you can also show all money as plain numbers.',
+           '- Weapons, armor and horses sell for about 80% of their price in towns.',
+           '- Wages follow the pay of the time, and nobles cost much more at war than in peace. See [Wages](wages.md).',
+           '- Quests, tournaments, workshops and bounties pay by the same prices.',
+           '- Forging a weapon takes more stamina the more the weapon is worth. The button shows how much.', '',
+           '**Food and fiefs**', '',
+           '- A day on the campaign map stands for a little over four real days, and parties eat that much food in it.',
+           '- Garrisons are smaller. A castle holds 60 men and a town 120, and Barracks add up to 45 and 90. AI lords keep about a third of that, and more at the front of a war if they can pay.',
+           '- Buildings are paid for, by you and by AI lords. A town puts in £65 a year by itself and its lord pays the rest. A castle puts in nothing.',
+           '- Knights who owe service for their land serve 20 days a year without pay.', '',
+           '**War**', '',
+           '- AI lords stay at their seat with a small retinue until an army calls them or they have a reason to ride out. They take their levy when they are called.',
+           '- An army to attack another kingdom takes 10 days to gather, yours too. One to relieve a siege leaves at once.',
+           '- Wars between kingdoms last longer. It takes one and a half times as many days before a long war pushes them to peace.',
+           '- Raiding a village takes half the time.',
+           '- If you besiege a place far from the border of your kingdom, your men eat more, food costs you more, some of your common troops desert each day and your army loses cohesion faster.', '',
+           '**Prisoners**', '',
+           '- The ransom of the leader of a clan is a third of what the clan earns in a year. For other nobles of the clan it is 40% of that.',
+           '- You can swap any noble for any noble. The clan of the more valuable one pays the difference.',
+           '- Ransom brokers do not buy nobles.', '',
            '## The price lists', '']
     for p, (t, intro) in PAGES.items():
         out.append(f'- [{t}]({p}.md)')
@@ -437,7 +486,7 @@ def overview(D, B, j):
             die(f'wage of {w["who"]}: {w["check"]!r} is not in the data')
         pay[w['who']] = w['pence']
         out.append(f'| {w["who"]} | {money(w["pence"])} | {B.refs(w["refs"])} |')
-    out += ['', 'More of them, and what each troop will be paid in the mode: [Wages](wages.md).', '',
+    out += ['', 'More of them, and what each troop is paid in the game: [Wages](wages.md).', '',
             'How many days each had to serve to pay for these, at the ordinary price:', '',
             '| | Price | Archer on foot | Squire or man-at-arms | Knight |', '|---|---|---|---|---|']
     who = ['Archer on foot, 1346', 'Squire or man-at-arms', 'Knight']
@@ -472,6 +521,7 @@ TROOPS = [('Vlandian Recruit', 'foot', 1), ('Imperial Archer', 'foot', 2), ('Vla
 FOUND = {'foot': (1, 2, 3, 4), 'mounted': (2, 4), 'noble': (3, 4)}
 NONE = {('foot', 6), ('mounted', 1), ('mounted', 6), ('noble', 1)}  # the game has no such troop
 PEACE, BONUS = Decimal('0.33'), Decimal(100 * 160) / 30 / (Decimal('365.25') / 4)  # 100 marks a quarter for 30 men-at-arms
+FREE_DAYS = 20  # days of the campaign a knight serves for his land each year (SettingsUltra.cs, UltraFreeServiceDays)
 DAY = Decimal('365.25') / 84  # real days in a day of the campaign map
 
 
@@ -488,7 +538,7 @@ def bonus(line, tier):
 def wages_page(D, B, j):
     T = tier_pay(D)
     fig = lambda line, t: DASH if (line, t) in NONE else money(T[t][line]) + ('' if t in FOUND[line] else ' *(estimate)*')
-    out = ['# Wages', '', 'What soldiers earned in a day between 1277 and 1374, and what troops will be paid in the mode.', '', WARN,
+    out = ['# Wages', '', 'What soldiers earned in a day between 1277 and 1374, and what troops are paid in the game.', '', WARN,
            'All pay on this page is for one real day, unless it says otherwise. [How to read the prices](index.md#how-to-read-the-prices).', '',
            '## Historical pay', '', '| Who | Pay for a day | Sources |', '|---|---|---|']
     for w in sorted(j['wages'] + j['wages_more'], key=lambda w: -w['pence']):
@@ -506,20 +556,27 @@ def wages_page(D, B, j):
             '| Common troops on foot | Full pay | Full pay | Full pay |',
             f'| Common troops on horseback | Full pay | Full pay, and {money(BONUS)} more from tier 4 | Full pay |',
             f'| Noble troops | A third of the pay | Full pay, and {money(BONUS)} more from tier 3 | Full pay |',
-            '', '- **Waiting.** A party at war that waits inside a town or castle of its kingdom is paid as in peace that day.',
+            '', '- **Waiting.** A party at war that has waited 6 hours or more inside a town or castle of its kingdom is paid as in peace that day.',
             f'- **A third in peace.** A knight of the household of Edward I who was not drawing daily pay got 18 marks (£12) a year in fees and robes, a third of what 2s a day would make ({B.refs([dict(src="ingamells", pages=[124])])}).',
-            f'- **The war bonus.** For each 30 men-at-arms, 100 marks (£66 13s 4d) every three months, on top of their daily pay ({B.refs([dict(src="walker")])}). In the mode it is the same for a knight and for a squire.',
-            f'- **The levy** costs nothing at home and is paid from the day it leaves. Under Edward I men served unpaid in their own county, and were paid as soon as they left it ({B.refs([dict(src="morris", pages=[94])])}).',
-            f'- **Knights who owe service for their land** cost nothing at home or on the walls of their fief, and serve 40 real days a year for free, about 9 days on the campaign map. '
-            f'After that they are paid as other noble troops ({B.refs([dict(src="morris", pages=[47, 55])])}).',
-            '- **Companions and family** in your parties are paid as noble troops, by their level: from level 16 as a squire, from level 21 as a knight, and never less than a tier 2 noble troop.',
+            f'- **The war bonus.** For each 30 men-at-arms, 100 marks (£66 13s 4d) every three months, on top of their daily pay ({B.refs([dict(src="walker")])}). In the game it is the same for a knight and for a squire.',
+            f'- **The levy** costs nothing at home and is paid from the day it leaves. It is not paid either while it defends its own fief in a siege. Under Edward I men served unpaid in their own county, and were paid as soon as they left it ({B.refs([dict(src="morris", pages=[94])])}).',
+            f'- **Knights who owe service for their land** cost nothing at home or on the walls of their fief, and serve {FREE_DAYS} days of the campaign map a year for free, about {int(FREE_DAYS * DAY)} real days. '
+            f'After that they are paid as other noble troops. Under Edward I the free service was shorter, 40 real days ({B.refs([dict(src="morris", pages=[47, 55])])}).',
+            '- **Companions** are paid as noble troops, by their level: from level 16 as a squire, from level 21 as a knight, and never less than a tier 2 noble troop. At war they always get the war bonus. '
+            'Family members are paid the same in any other party of your clan, and nothing in yours.',
+            '- **Sellswords** are paid as common troops of their tier. **Caravan guards** get a quarter more than that.',
             '', '## Some troops, in peace and at war', '',
-            'A year in the mode has 84 days, so a day on the campaign map stands for a little over four real days. The last two columns are what you will pay each day on the campaign map. All figures are rounded down.', '',
+            'A year in the campaign has 84 days, so a day on the campaign map stands for a little over four real days. The last two columns are what you pay each day on the campaign map. All figures are rounded down.', '',
             '| Troop | Tier | Real day, peace | Real day, war | Campaign day, peace | Campaign day, war |', '|---|---|---|---|---|---|']
     for n, line, t in TROOPS:
         full = T[t][line]
         peace, war = full * (PEACE if line == 'noble' else 1), full + bonus(line, t)
-        out.append(f'| {n} | {t} | {money(peace)} | {money(war)} | {money(peace * DAY)} | {money(war * DAY)} |')
+        # a campaign day as the game reckons it: whole units, 100 to the penny (UltraPay.cs, Units and PartyPay)
+        units = lambda x: x.quantize(Decimal(1), ROUND_HALF_UP)
+        wage = units(full * 100 * DAY)
+        day = units(wage * PEACE) if line == 'noble' else wage
+        fight = wage + units(bonus(line, t) * 100 * DAY)
+        out.append(f'| {n} | {t} | {money(peace)} | {money(war)} | {money(day / 100)} | {money(fight / 100)} |')
     return out + ['']
 
 

@@ -2,8 +2,8 @@
 
 What clothes, shoes, furs and crowns cost between 1250 and 1360, and the price of every piece in the game.
 
-!!! warning "Coming soon"
-    Ultra Realism Mode will be available soon as a separate module for Realistic Feudal Life. It cannot be played yet. The figures on this page may still change.
+!!! note "Test version"
+    These are the figures of RFL Ultra Realism 0.1.0.10, a public test version. They may still change. [How to install it](index.md#how-to-install).
 
 *Cheap* and *best* are the lowest and highest ordinary purchases found, *ordinary* is the middle price, or the only one. A dash means there are too few prices to tell. An *estimate* is a price worked out from other prices, because no purchase of that object was found. [How the prices were found](index.md#how-the-prices-were-found).
 
@@ -29,7 +29,7 @@ What clothes, shoes, furs and crowns cost between 1250 and 1360, and the price o
 | **Linen coif**<br><small>Estimate. Half an ell of linen plus the sewing.</small> | — | 2.5d *(estimate)* | — | — | Rogers II, p. [537](https://archive.org/details/cu31924052143736/page/n558) |
 | **Turban**<br><small>Estimate. Five ells of Flemish linen.</small> | — | 5s *(estimate)* | — | — | Rogers II, p. [537](https://archive.org/details/cu31924052143736/page/n558) |
 | **Shoes (pair)**<br><small>Oxford, 1356.</small> | — | 8d | — | 1 price, 1 account | Rogers II, p. [540](https://archive.org/details/cu31924052143736/page/n561) |
-| **Boots (pair)**<br><small>Oxford, 1356 and 1358.</small> | — | 4s | — | 2 prices, 1 account | Rogers II, p. [540](https://archive.org/details/cu31924052143736/page/n561) |
+| **Boots (pair)**<br><small>Oxford, 1356 and 1358. The cheap pair is of 1369.</small> | 1s 8d | 4s | — | 2 prices, 1 account | Rogers II, p. [540](https://archive.org/details/cu31924052143736/page/n561), [559](https://archive.org/details/cu31924052143736/page/n580) |
 | **Cloth or leather gloves (pair)**<br><small>Oxford, 1358.</small> | — | 2d | — | 1 price, 1 account | Rogers II, p. [540](https://archive.org/details/cu31924052143736/page/n561) |
 
 ### Furs and jewelry
@@ -37,6 +37,7 @@ What clothes, shoes, furs and crowns cost between 1250 and 1360, and the price o
 | Kind | Cheap | Ordinary | Best | Found in | Sources |
 |---|---|---|---|---|---|
 | **Fur clothes**<br><small>One of the accounts is a valuation.</small> | 8s 8d | 19s 6d | £3 15s | 11 prices, 5 accounts | Windsor roll 1278, p. [306](https://archive.org/details/archaeologiaormi17sociuoft/page/n376)<br>Richard, Artois, p. [172](https://archive.org/details/unepetiteniecede00rich/page/n189), [176](https://archive.org/details/unepetiteniecede00rich/page/n193), [188](https://archive.org/details/unepetiteniecede00rich/page/n205)<br>Riley, p. [199](https://archive.org/details/b2485881x/page/n284) |
+| **Loose fur for a hood**<br><small>Lambskin for eight hoods, Avignon, 1343-44. Added to boots, gloves, saddles and shields with fur.</small> | — | 1s 6d | — | 8 prices, 1 account | Papal accounts 1335-62, p. [244](https://archive.org/details/dieausgabendera00churgoog/page/n265) |
 | **Wolf skin**<br><small>Estimate. Set equal to a lambskin lining for one garment.</small> | — | 2s 11d *(estimate)* | — | — | Swinfield, p. [184](https://archive.org/details/arollhouseholde00webbgoog/page/n202) |
 | **Bear skin**<br><small>Estimate. Set equal to the cheapest whole fur garment found.</small> | — | 8s 8d *(estimate)* | — | — | — |
 | **Leopard skin**<br><small>Estimate. Set equal to a lining of vair, a luxury fur.</small> | — | 18s 7d *(estimate)* | — | — | — |
@@ -44,7 +45,7 @@ What clothes, shoes, furs and crowns cost between 1250 and 1360, and the price o
 
 ## Items in the game
 
-The price each item will have. *Priced as* says which historical price it uses. Where only one purchase exists, the lowest tier uses its price and each better tier is stepped up from it, about a quarter more for each tier. Those steps are an estimate. Items that merchants do not sell are left out.
+The base price of each item, in normal quality. *Priced as* says which historical price it uses. In a town you pay up to a tenth more or less for a piece, and get about 80% of the price when you sell. Better or worse quality changes the price. Where only one purchase exists, the lowest tier uses its price and each better tier is stepped up from it, about a quarter more for each tier. Those steps are an estimate. Items that merchants do not sell are left out.
 
 ??? note "Body armor (109)"
 
@@ -248,7 +249,7 @@ The price each item will have. *Priced as* says which historical price it uses. 
     | Fur Cloak With Round Plate | 3 | £2 3s 1d *(estimate)* | Fine cloak lined with fur: below ordinary + Mail collar (aventail, gorget): between cheap and ordinary |
     | Large Fur Cloak With Round Plate | 3 | £2 3s 1d *(estimate)* | Fine cloak lined with fur: below ordinary + Mail collar (aventail, gorget): between cheap and ordinary |
     | Berserker Cloak | 4 | £2 10s *(estimate)* | Fine cloak lined with fur: ordinary |
-    | Northmen Raider Heavy Fur Cape | 5 | £6 5s *(estimate)* | Fine cloak lined with fur: 2.5 times the ordinary price |
+    | Northmen Raider Heavy Fur Cape | 5 | £4 4s *(estimate)* | Fine cloak lined with fur: best |
     | Heavy Tartan Scarf | 1 | 7d *(estimate)* | Scarf or shawl: below ordinary |
     | Scarf | 1 | 7d *(estimate)* | Scarf or shawl: below ordinary |
     | Shawl | 1 | 7d *(estimate)* | Scarf or shawl: below ordinary |
@@ -268,9 +269,9 @@ The price each item will have. *Priced as* says which historical price it uses. 
 
     | Item | Tier | Price | Priced as |
     |---|---|---|---|
-    | Fur Rimmed Leather Gloves | 1 | 2d | Cloth or leather gloves (pair): the only purchase |
     | Leather Gloves | 1 | 2d | Cloth or leather gloves (pair): the only purchase |
     | Padded Mittens | 1 | 2d | Cloth or leather gloves (pair): the only purchase |
+    | Fur Rimmed Leather Gloves | 1 | 1s 8d | Cloth or leather gloves (pair): the only purchase + Loose fur for a hood: ordinary |
     | Lordly Padded Mittens | 3 | 3.1d *(estimate)* | Cloth or leather gloves (pair): stepped up for the tier |
     | Reinforced Padded Mittens | 3 | 3.1d *(estimate)* | Cloth or leather gloves (pair): stepped up for the tier |
 
@@ -284,32 +285,32 @@ The price each item will have. *Priced as* says which historical price it uses. 
     | Moccasins | 1 | 8d | Shoes (pair): the only purchase |
     | Strapped Shoes | 1 | 8d | Shoes (pair): the only purchase |
     | Wrapped Shoes | 1 | 8d | Shoes (pair): the only purchase |
-    | Belted Leather Boots | 1 | 4s | Boots (pair): the only purchase |
-    | Blackened Boots | 1 | 4s | Boots (pair): the only purchase |
-    | Curved Boots | 1 | 4s | Boots (pair): the only purchase |
-    | Fine Town Boots | 1 | 4s | Boots (pair): the only purchase |
-    | Folded Leather Boots | 1 | 4s | Boots (pair): the only purchase |
-    | Folded Town Boots | 1 | 4s | Boots (pair): the only purchase |
-    | Forester Boots | 1 | 4s | Boots (pair): the only purchase |
-    | Fur Boots | 1 | 4s | Boots (pair): the only purchase |
-    | Fur Rimmed Curved Boots | 1 | 4s | Boots (pair): the only purchase |
-    | Highborn Leather Boots | 1 | 4s | Boots (pair): the only purchase |
-    | Horseman Boots | 1 | 4s | Boots (pair): the only purchase |
-    | Leather Cavalier Boots | 1 | 4s | Boots (pair): the only purchase |
-    | Leather Riding Boots | 1 | 4s | Boots (pair): the only purchase |
-    | Northern Raider Boots | 1 | 4s | Boots (pair): the only purchase |
-    | Ragged Boots | 1 | 4s | Boots (pair): the only purchase |
-    | Rough Tied Boots | 1 | 4s | Boots (pair): the only purchase |
-    | Short Flap Boots | 1 | 4s | Boots (pair): the only purchase |
-    | Simple Leather Boots | 1 | 4s | Boots (pair): the only purchase |
-    | Strapped Jackboots | 1 | 4s | Boots (pair): the only purchase |
-    | Strapped Leather Boots | 1 | 4s | Boots (pair): the only purchase |
-    | Sturdy Leather Boots | 1 | 4s | Boots (pair): the only purchase |
-    | Tied Boots | 1 | 4s | Boots (pair): the only purchase |
-    | Tied Leather Boots | 1 | 4s | Boots (pair): the only purchase |
-    | Woodland Boots | 1 | 4s | Boots (pair): the only purchase |
-    | Worn Leather Boots | 1 | 4s | Boots (pair): the only purchase |
-    | Woven Leather Boots | 1 | 4s | Boots (pair): the only purchase |
-    | Wrapped Boots | 1 | 4s | Boots (pair): the only purchase |
-    | Wrapped Leather Boots | 1 | 4s | Boots (pair): the only purchase |
-    | Reinforced Suede Boots | 3 | 6s 3d *(estimate)* | Boots (pair): stepped up for the tier |
+    | Belted Leather Boots | 1 | 1s 8d | Boots (pair): cheap |
+    | Blackened Boots | 1 | 1s 8d | Boots (pair): cheap |
+    | Curved Boots | 1 | 1s 8d | Boots (pair): cheap |
+    | Fine Town Boots | 1 | 1s 8d | Boots (pair): cheap |
+    | Folded Leather Boots | 1 | 1s 8d | Boots (pair): cheap |
+    | Folded Town Boots | 1 | 1s 8d | Boots (pair): cheap |
+    | Forester Boots | 1 | 1s 8d | Boots (pair): cheap |
+    | Highborn Leather Boots | 1 | 1s 8d | Boots (pair): cheap |
+    | Horseman Boots | 1 | 1s 8d | Boots (pair): cheap |
+    | Leather Cavalier Boots | 1 | 1s 8d | Boots (pair): cheap |
+    | Leather Riding Boots | 1 | 1s 8d | Boots (pair): cheap |
+    | Northern Raider Boots | 1 | 1s 8d | Boots (pair): cheap |
+    | Ragged Boots | 1 | 1s 8d | Boots (pair): cheap |
+    | Rough Tied Boots | 1 | 1s 8d | Boots (pair): cheap |
+    | Short Flap Boots | 1 | 1s 8d | Boots (pair): cheap |
+    | Simple Leather Boots | 1 | 1s 8d | Boots (pair): cheap |
+    | Strapped Jackboots | 1 | 1s 8d | Boots (pair): cheap |
+    | Strapped Leather Boots | 1 | 1s 8d | Boots (pair): cheap |
+    | Sturdy Leather Boots | 1 | 1s 8d | Boots (pair): cheap |
+    | Tied Boots | 1 | 1s 8d | Boots (pair): cheap |
+    | Tied Leather Boots | 1 | 1s 8d | Boots (pair): cheap |
+    | Woodland Boots | 1 | 1s 8d | Boots (pair): cheap |
+    | Worn Leather Boots | 1 | 1s 8d | Boots (pair): cheap |
+    | Woven Leather Boots | 1 | 1s 8d | Boots (pair): cheap |
+    | Wrapped Boots | 1 | 1s 8d | Boots (pair): cheap |
+    | Wrapped Leather Boots | 1 | 1s 8d | Boots (pair): cheap |
+    | Fur Boots | 1 | 3s 2d | Boots (pair): cheap + Loose fur for a hood: ordinary |
+    | Fur Rimmed Curved Boots | 1 | 3s 2d | Boots (pair): cheap + Loose fur for a hood: ordinary |
+    | Reinforced Suede Boots | 3 | 2s 11d | Boots (pair): between cheap and ordinary |

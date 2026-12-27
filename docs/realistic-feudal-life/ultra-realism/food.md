@@ -2,10 +2,10 @@
 
 What food and drink cost between 1250 and 1360, by the weight the goods have in the game.
 
-!!! warning "Coming soon"
-    Ultra Realism Mode will be available soon as a separate module for Realistic Feudal Life. It cannot be played yet. The figures on this page may still change.
+!!! note "Test version"
+    These are the figures of RFL Ultra Realism 0.1.0.10, a public test version. They may still change. [How to install it](index.md#how-to-install).
 
-Each price is for the amount one unit has in the game. *Dearest country* is the middle price where the goods cost most, when prices from several countries were found or only one country has prices. An *estimate* is a price worked out from other prices, because no purchase of that object was found. [How the prices were found](index.md#how-the-prices-were-found).
+Each price is the base price of one unit, for the amount it has in the game. In a town it moves with supply and demand. *Dearest country* is the middle price where the goods cost most, when prices from several countries were found or only one country has prices. An *estimate* is a price worked out from other prices, because no purchase of that object was found. [How the prices were found](index.md#how-the-prices-were-found).
 
 ## Food
 
@@ -18,7 +18,7 @@ Each price is for the amount one unit has in the game. *Dearest country* is the 
 | **Butter**<br><small>England only.</small> | 10 kg | 1s 10d | 1s 10d (England) | 100 prices | [Clark 2004](http://faculty.econ.ucdavis.edu/faculty/gclark/papers/Agprice.pdf) |
 | **Grapes**<br><small>Estimate. Worked out from the price of wine.</small> | 10 kg | 3.2d *(estimate)* | — | — | — |
 | **Olives**<br><small>Estimate. Worked out from the price of oil.</small> | 10 kg | 3.1d *(estimate)* | — | — | — |
-| **Date Fruit**<br><small>Imported fruit.</small> | 10 kg | 6s 2d | 6s 2d (France) | 14 prices | Papal accounts 1335-62, p. [216](https://archive.org/details/dieausgabendera00churgoog/page/n237), [247](https://archive.org/details/dieausgabendera00churgoog/page/n268), [305](https://archive.org/details/dieausgabendera00churgoog/page/n326), [341](https://archive.org/details/dieausgabendera00churgoog/page/n362), [405](https://archive.org/details/dieausgabendera00churgoog/page/n426), [427](https://archive.org/details/dieausgabendera00churgoog/page/n448), [448](https://archive.org/details/dieausgabendera00churgoog/page/n469), [474](https://archive.org/details/dieausgabendera00churgoog/page/n495)<br>Rogers I, p. [632](https://archive.org/details/historyofagricul01rogeuoft/page/n652) |
+| **Date Fruit**<br><small>The price where dates grow: Basra, about 1327. Imported to Avignon they cost 6s 2d.</small> | 10 kg | 2.8d | — | 1 price | [Ibn Battuta II (Gibb)](https://archive.org/details/the-travels-of-ibn-battuta-volume-2)<br>Papal accounts 1335-62, p. [216](https://archive.org/details/dieausgabendera00churgoog/page/n237), [247](https://archive.org/details/dieausgabendera00churgoog/page/n268), [305](https://archive.org/details/dieausgabendera00churgoog/page/n326), [341](https://archive.org/details/dieausgabendera00churgoog/page/n362), [405](https://archive.org/details/dieausgabendera00churgoog/page/n426), [427](https://archive.org/details/dieausgabendera00churgoog/page/n448), [448](https://archive.org/details/dieausgabendera00churgoog/page/n469), [474](https://archive.org/details/dieausgabendera00churgoog/page/n495)<br>Rogers I, p. [632](https://archive.org/details/historyofagricul01rogeuoft/page/n652) |
 | **Salt** | 10 kg | 2d | 2d (England) | 10 prices | Rogers I, p. [484](https://archive.org/details/historyofagricul01rogeuoft/page/n504) |
 | **Oil**<br><small>Olive oil: imported in England, local in Florence.</small> | 10 kg | 2s 2d | 2s 11d (England) | 64 prices | Rogers I, p. [635](https://archive.org/details/historyofagricul01rogeuoft/page/n655)<br>[Florence data](https://gpih.ucdavis.edu/files/Italy_Florence_14thc.xls) |
 

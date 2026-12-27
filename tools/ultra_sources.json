@@ -611,6 +611,22 @@
    "year": "1985",
    "link": "https://deremilitari.org/2014/08/profit-and-loss-in-the-hundred-years-war-the-subcontracts-of-sir-john-strother-1374/",
    "taken": "The war bonus paid for each man-at-arms, and the usual daily pay in 1374."
+  },
+  "lepatourel": {
+   "short": "Le Patourel",
+   "author": "H. E. J. Le Patourel",
+   "title": "Documentary Evidence and the Medieval Pottery Industry (Medieval Archaeology 12)",
+   "year": "1968",
+   "link": "https://archaeologydataservice.ac.uk/catalogue/adsdata/arch-769-1/dissemination/pdf/vol12/12_101_126.pdf",
+   "taken": "What pots and jugs bought by the hundred cost in England, 1249-1344."
+  },
+  "battuta2": {
+   "short": "Ibn Battuta II (Gibb)",
+   "author": "Ibn Battuta, translated by H. A. R. Gibb",
+   "title": "The Travels of Ibn Battuta, vol. II",
+   "year": "1962",
+   "link": "https://archive.org/details/the-travels-of-ibn-battuta-volume-2",
+   "taken": "The price of dates in Basra, about 1327."
   }
  },
  "rows": [
@@ -1203,6 +1219,32 @@
    "note": "Two of the prices are valuations."
   },
   {
+   "label": "Ciento de virotes de ballesta de torno o compuesta",
+   "name": "100 heavy crossbow bolts",
+   "group": "Arrows and bolts",
+   "refs": [
+    {
+     "src": "storey",
+     "pages": [
+      123
+     ]
+    },
+    {
+     "src": "schafer1911",
+     "pages": [
+      346
+     ]
+    },
+    {
+     "src": "richardson",
+     "pages": [
+      120
+     ]
+    }
+   ],
+   "note": "For windlass crossbows. The best are steel-tipped, made at the Tower of London in 1345."
+  },
+  {
    "label": "Cota de malla / haubergeon de hierro",
    "name": "Iron mail shirt",
    "group": "Body armor",
@@ -1293,9 +1335,12 @@
       73,
       74
      ]
+    },
+    {
+     "src": "richard"
     }
    ],
-   "note": "The best is a velvet coat with gilt rivets, bought by the Tower of London in 1353-60."
+   "note": "The best was bought for Robert of Artois in 1315 with its gauntlets, whose price is taken off."
   },
   {
    "label": "Gambesón / aketón",
@@ -1848,11 +1893,12 @@
     {
      "src": "rogers2",
      "pages": [
-      540
+      540,
+      559
      ]
     }
    ],
-   "note": "Oxford, 1356 and 1358."
+   "note": "Oxford, 1356 and 1358. The cheap pair is of 1369."
   },
   {
    "label": "Guantes de tela o cuero",
@@ -1895,6 +1941,20 @@
     }
    ],
    "note": "One of the accounts is a valuation."
+  },
+  {
+   "label": "Forro de piel suelto, de capucha",
+   "name": "Loose fur for a hood",
+   "group": "Furs and jewelry",
+   "refs": [
+    {
+     "src": "schafer1914",
+     "pages": [
+      244
+     ]
+    }
+   ],
+   "note": "Lambskin for eight hoods, Avignon, 1343-44. Added to boots, gloves, saddles and shields with fur."
   },
   {
    "label": "Piel de lobo",
@@ -1983,7 +2043,7 @@
    ]
   },
   {
-   "label": "Corcel, todos los de la ventana (a elegir; ver la conclusión)",
+   "label": "Corcel, todos los de la ventana",
    "name": "Courser",
    "group": "War and riding horses",
    "refs": [
@@ -2018,8 +2078,7 @@
       124
      ]
     }
-   ],
-   "note": "No horse of the game uses this price yet."
+   ]
   },
   {
    "label": "Rocín",
@@ -2401,6 +2460,9 @@
    "unit": "10 kg",
    "refs": [
     {
+     "src": "battuta2"
+    },
+    {
      "src": "schafer1914",
      "pages": [
       216,
@@ -2420,7 +2482,7 @@
      ]
     }
    ],
-   "note": "Imported fruit."
+   "note": "The price where dates grow: Basra, about 1327. Imported to Avignon they cost {74,55}."
   },
   {
    "label": "Salt",
@@ -2893,8 +2955,12 @@
    "page": "trade",
    "group": "Wood, clay and spice",
    "unit": "10 kg, about 20 pieces",
-   "refs": [],
-   "basis": "No price was found."
+   "refs": [
+    {
+     "src": "lepatourel"
+    }
+   ],
+   "note": "England, 1249-1344. The weight of a piece, half a kilo, is assumed."
   },
   {
    "label": "Clay",
@@ -3113,6 +3179,19 @@
   }
  ],
  "ships": [
+  {
+   "match": "nave redonda pesada",
+   "name": "Heavy round ship",
+   "refs": [
+    {
+     "src": "byrne",
+     "pages": [
+      23
+     ]
+    }
+   ],
+   "note": "Genoa, 1287: worked out from the sale of a sixth of the ship. The dearest of the five sales found."
+  },
   {
    "match": "nave mercante grande",
    "name": "Large merchant ship",

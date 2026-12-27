@@ -2,10 +2,10 @@
 
 What raw materials, trade goods and livestock cost between 1250 and 1360, by the weight the goods have in the game.
 
-!!! warning "Coming soon"
-    Ultra Realism Mode will be available soon as a separate module for Realistic Feudal Life. It cannot be played yet. The figures on this page may still change.
+!!! note "Test version"
+    These are the figures of RFL Ultra Realism 0.1.0.10, a public test version. They may still change. [How to install it](index.md#how-to-install).
 
-Each price is for the amount one unit has in the game. *Dearest country* is the middle price where the goods cost most, when prices from several countries were found or only one country has prices. An *estimate* is a price worked out from other prices, because no purchase of that object was found. [How the prices were found](index.md#how-the-prices-were-found).
+Each price is the base price of one unit, for the amount it has in the game. In a town it moves with supply and demand. *Dearest country* is the middle price where the goods cost most, when prices from several countries were found or only one country has prices. An *estimate* is a price worked out from other prices, because no purchase of that object was found. [How the prices were found](index.md#how-the-prices-were-found).
 
 Chickens and geese are priced per bird.
 
@@ -52,7 +52,7 @@ Chickens and geese are priced per bird.
 | **Hardwood** | 10 kg of oak | 3.5d | 3.5d (England) | 90 prices | [Clark 2004](http://faculty.econ.ucdavis.edu/faculty/gclark/papers/Agprice.pdf) |
 | **Planks**<br><small>One purchase, Clare, 1309, of the best kind of board.</small> | 10 kg | 9.1d | — | 1 price | Rogers I, p. [489](https://archive.org/details/historyofagricul01rogeuoft/page/n509) |
 | **Charcoal** | 5 kg | 0.38d | 0.38d (England) | 25 prices | [Allen data, England](https://gpih.ucdavis.edu/files/Allen_London_South_Eng_1259-1914.xlsx) |
-| **Pottery**<br><small>Estimate. No price was found.</small> | 10 kg, about 20 pieces | 1s 8d *(estimate)* | — | — | — |
+| **Pottery**<br><small>England, 1249-1344. The weight of a piece, half a kilo, is assumed.</small> | 10 kg, about 20 pieces | 6d | — | 12 prices | [Le Patourel](https://archaeologydataservice.ac.uk/catalogue/adsdata/arch-769-1/dissemination/pdf/vol12/12_101_126.pdf) |
 | **Clay**<br><small>Estimate. From a modern summary, not from an account.</small> | 10 kg | 0.04d *(estimate)* | — | — | — |
 | **Spice** | 10 kg of pepper | £1 5s 8d | £1 5s 8d (England) | 47 prices | Rogers I, p. [635](https://archive.org/details/historyofagricul01rogeuoft/page/n655) |
 

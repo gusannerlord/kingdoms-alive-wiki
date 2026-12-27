@@ -2,8 +2,8 @@
 
 What armor, helmets, shields and horse armor cost between 1250 and 1360, and the price of every piece in the game.
 
-!!! warning "Coming soon"
-    Ultra Realism Mode will be available soon as a separate module for Realistic Feudal Life. It cannot be played yet. The figures on this page may still change.
+!!! note "Test version"
+    These are the figures of RFL Ultra Realism 0.1.0.10, a public test version. They may still change. [How to install it](index.md#how-to-install).
 
 *Cheap* and *best* are the lowest and highest ordinary purchases found, *ordinary* is the middle price, or the only one. A dash means there are too few prices to tell. An *estimate* is a price worked out from other prices, because no purchase of that object was found. [How the prices were found](index.md#how-the-prices-were-found).
 
@@ -15,7 +15,7 @@ What armor, helmets, shields and horse armor cost between 1250 and 1360, and the
 |---|---|---|---|---|---|
 | **Iron mail shirt** | 8s 7d | £1 8d | £2 | 14 prices, 10 accounts | Storey, p. [112](http://virtuabis.free.fr/Technology%20and%20Military%20Policy%20in%20Medieval%20England.pdf#page=112), [123](http://virtuabis.free.fr/Technology%20and%20Military%20Policy%20in%20Medieval%20England.pdf#page=123)<br>Rogers II, p. [559](https://archive.org/details/cu31924052143736/page/n580)<br>Richard, Artois, p. [225](https://archive.org/details/unepetiteniecede00rich/page/n242)<br>Papal accounts 1316-34, p. [345](https://archive.org/details/dieausgabendera00schgoog/page/n513), [347](https://archive.org/details/dieausgabendera00schgoog/page/n515)<br>Richardson, p. [45](https://etheses.whiterose.ac.uk/id/eprint/3919/1/Thom_Richardson_thesis_final.pdf#page=45)<br>[Schnerb](https://www.peren-revues.fr/bien-dire-et-bien-aprandre/653) |
 | **Steel mail shirt**<br><small>Bought by the Tower of London in 1359. Used as the best quality of mail.</small> | — | £3 13s 4d | — | 1 price, 1 account | Richardson, p. [45](https://etheses.whiterose.ac.uk/id/eprint/3919/1/Thom_Richardson_thesis_final.pdf#page=45) |
-| **Coat of plates**<br><small>The best is a velvet coat with gilt rivets, bought by the Tower of London in 1353-60.</small> | 9s | 13s 11d | £2 | 12 prices, 5 accounts | Storey, p. [123](http://virtuabis.free.fr/Technology%20and%20Military%20Policy%20in%20Medieval%20England.pdf#page=123)<br>Rogers II, p. [559](https://archive.org/details/cu31924052143736/page/n580)<br>Papal accounts 1316-34, p. [346](https://archive.org/details/dieausgabendera00schgoog/page/n514)<br>Papal accounts 1335-62, p. [53](https://archive.org/details/dieausgabendera00churgoog/page/n74)<br>Richardson, p. [73](https://etheses.whiterose.ac.uk/id/eprint/3919/1/Thom_Richardson_thesis_final.pdf#page=73), [74](https://etheses.whiterose.ac.uk/id/eprint/3919/1/Thom_Richardson_thesis_final.pdf#page=74) |
+| **Coat of plates**<br><small>The best was bought for Robert of Artois in 1315 with its gauntlets, whose price is taken off.</small> | 9s | 13s 11d | £3 9s 1d | 12 prices, 5 accounts | Storey, p. [123](http://virtuabis.free.fr/Technology%20and%20Military%20Policy%20in%20Medieval%20England.pdf#page=123)<br>Rogers II, p. [559](https://archive.org/details/cu31924052143736/page/n580)<br>Papal accounts 1316-34, p. [346](https://archive.org/details/dieausgabendera00schgoog/page/n514)<br>Papal accounts 1335-62, p. [53](https://archive.org/details/dieausgabendera00churgoog/page/n74)<br>Richardson, p. [73](https://etheses.whiterose.ac.uk/id/eprint/3919/1/Thom_Richardson_thesis_final.pdf#page=73), [74](https://etheses.whiterose.ac.uk/id/eprint/3919/1/Thom_Richardson_thesis_final.pdf#page=74)<br>[Richard, Artois](https://archive.org/details/unepetiteniecede00rich) |
 | **Padded jacket (gambeson, aketon)**<br><small>Some of the prices are valuations.</small> | 2s 4d | 7s 2d | 8s 2d | 9 prices, 8 accounts | Storey, p. [113](http://virtuabis.free.fr/Technology%20and%20Military%20Policy%20in%20Medieval%20England.pdf#page=113), [123](http://virtuabis.free.fr/Technology%20and%20Military%20Policy%20in%20Medieval%20England.pdf#page=123)<br>Rogers II, p. [559](https://archive.org/details/cu31924052143736/page/n580)<br>Papal accounts 1316-34, p. [345](https://archive.org/details/dieausgabendera00schgoog/page/n513), [347](https://archive.org/details/dieausgabendera00schgoog/page/n515) |
 | **Boiled leather armor**<br><small>Bought for a tournament at Windsor in 1278.</small> | — | 3s | — | 1 price, 1 account | Windsor roll 1278, p. [302](https://archive.org/details/archaeologiaormi17sociuoft/page/n372) |
 
@@ -55,7 +55,7 @@ What armor, helmets, shields and horse armor cost between 1250 and 1360, and the
 
 ## Items in the game
 
-The price each item will have. *Priced as* says which historical price it uses. Where only one purchase exists, the lowest tier uses its price and each better tier is stepped up from it, about a quarter more for each tier. Those steps are an estimate. Items that merchants do not sell are left out.
+The base price of each item, in normal quality. *Priced as* says which historical price it uses. In a town you pay up to a tenth more or less for a piece, and get about 80% of the price when you sell. Better or worse quality changes the price. Where only one purchase exists, the lowest tier uses its price and each better tier is stepped up from it, about a quarter more for each tier. Those steps are an estimate. Items that merchants do not sell are left out.
 
 ??? note "Body armor (160)"
 
@@ -93,8 +93,8 @@ The price each item will have. *Priced as* says which historical price it uses. 
     | Red Tabard over Mail Hauberk | 5 | £3 19s 3d *(estimate)* | Iron mail shirt: best + Work tunic: 2.5 times the ordinary price |
     | Tabard over Mail Hauberk | 5 | £3 19s 3d *(estimate)* | Iron mail shirt: best + Work tunic: 2.5 times the ordinary price |
     | Leather Tabard over Mail | 5 | £4 10d *(estimate)* | Iron mail shirt: best + Boiled leather armor: 2.5 times the ordinary price |
-    | Southern Sleeveless Mail Shirt with Brass Plates | 5 | £5 13s 4d | Iron mail shirt: best + Coat of plates: best |
-    | Rough Fur over Mail | 5 | £7 8s 4d | Iron mail shirt: best + Fur clothes: best |
+    | Rough Fur over Mail | 5 | £4 12s 10d | Iron mail shirt: best + Fur clothes: ordinary |
+    | Southern Sleeveless Mail Shirt with Brass Plates | 5 | £7 2s 5d | Iron mail shirt: best + Coat of plates: best |
     | Decorated Hauberk | 6 | £3 13s 4d | Iron mail shirt: best |
     | Heavy Mail Hauberk | 6 | £3 13s 4d | Iron mail shirt: best |
     | Highborn Mail Armor | 6 | £3 13s 4d | Iron mail shirt: best |
@@ -105,7 +105,7 @@ The price each item will have. *Priced as* says which historical price it uses. 
     | Reinforced Mail Shirt | 6 | £3 13s 4d | Iron mail shirt: best |
     | Southern Reinforced Mail Armor | 6 | £3 13s 4d | Iron mail shirt: best |
     | Stitched Leather over Mail | 6 | £4 10d *(estimate)* | Iron mail shirt: best + Boiled leather armor: 2.5 times the ordinary price |
-    | Southern Mail Shirt with Brass Plates | 6 | £5 13s 4d | Iron mail shirt: best + Coat of plates: best |
+    | Southern Mail Shirt with Brass Plates | 6 | £7 2s 5d | Iron mail shirt: best + Coat of plates: best |
     | Raider Bronze Clothing | 1 | 9s | Coat of plates: cheap |
     | Raider Iron Clothing | 2 | 10s 4d | Coat of plates: between cheap and ordinary |
     | Highland Tartan with Chest Plate | 2 | 12s 7d | Coat of plates: between cheap and ordinary + Work tunic: between cheap and ordinary |
@@ -121,40 +121,40 @@ The price each item will have. *Priced as* says which historical price it uses. 
     | Luxury Lamellar Vest over Leather | 4 | 19s 10d *(estimate)* | Coat of plates: ordinary + Boiled leather armor: stepped up for the tier |
     | Bronze Lamellar Vest over Gambeson | 4 | £1 1s 1d | Coat of plates: ordinary + Padded jacket (gambeson, aketon): ordinary |
     | Bronze Scale Vest over Gambeson | 4 | £1 1s 1d | Coat of plates: ordinary + Padded jacket (gambeson, aketon): ordinary |
-    | Bronze Breastplate | 5 | £2 | Coat of plates: best |
-    | Heavy Lamellar Vest | 5 | £2 | Coat of plates: best |
-    | Lancer Lamellar Armor | 5 | £2 | Coat of plates: best |
-    | Cataphract Lamellar Armor | 6 | £2 | Coat of plates: best |
-    | Cavalry Lamellar Armor | 6 | £2 | Coat of plates: best |
-    | Coat Of Plates | 6 | £2 | Coat of plates: best |
-    | Gilded Shield-Companion Armor | 6 | £2 | Coat of plates: best |
-    | Heavy Mastercrafted Northern Armor | 6 | £2 | Coat of plates: best |
-    | Khan's Coat of Plates | 6 | £2 | Coat of plates: best |
-    | Lamellar with Scale Skirt | 6 | £2 | Coat of plates: best |
-    | Light Lamellar Armor | 6 | £2 | Coat of plates: best |
-    | Luxury Brigandine | 6 | £2 | Coat of plates: best |
-    | Luxury Scale Armor | 6 | £2 | Coat of plates: best |
-    | Mastercrafted Northern Armor | 6 | £2 | Coat of plates: best |
-    | Mirrored Brigandine Armor | 6 | £2 | Coat of plates: best |
-    | Northern Raider Armor | 6 | £2 | Coat of plates: best |
-    | Ornate Legionary Scale Mail | 6 | £2 | Coat of plates: best |
-    | Ornate Scale Armor | 6 | £2 | Coat of plates: best |
-    | Reinforced Huscarl Armor | 6 | £2 | Coat of plates: best |
-    | Rough Brigandine | 6 | £2 | Coat of plates: best |
-    | Rough Scale Mail | 6 | £2 | Coat of plates: best |
-    | Scale Warlord Armor | 6 | £2 | Coat of plates: best |
-    | Kilt over Plated Leather | 6 | £2 5s 11d *(estimate)* | Coat of plates: best + Work tunic: 2.5 times the ordinary price |
-    | Brigandine over Aketon | 6 | £2 8s 2d | Coat of plates: best + Padded jacket (gambeson, aketon): best |
-    | Brigandine over Hauberk | 6 | £5 13s 4d | Coat of plates: best + Iron mail shirt: best |
-    | Brigandine over Mail | 6 | £5 13s 4d | Coat of plates: best + Iron mail shirt: best |
-    | Bronze Lamellar over Mail | 6 | £5 13s 4d | Coat of plates: best + Iron mail shirt: best |
-    | Heavy Lamellar over Hauberk | 6 | £5 13s 4d | Coat of plates: best + Iron mail shirt: best |
-    | Heavy Lamellar over Mail | 6 | £5 13s 4d | Coat of plates: best + Iron mail shirt: best |
-    | Heavy Lamellar over Mail Armor | 6 | £5 13s 4d | Coat of plates: best + Iron mail shirt: best |
-    | Heavy Scale Armor over Mail Hauberk | 6 | £5 13s 4d | Coat of plates: best + Iron mail shirt: best |
-    | Highland Scale Armor over Mail Armor | 6 | £5 13s 4d | Coat of plates: best + Iron mail shirt: best |
-    | Mastercrafted Southern Scale over Chain Hauberk | 6 | £5 13s 4d | Coat of plates: best + Iron mail shirt: best |
-    | Mastercrafted Southern Scale over Chain Mail | 6 | £5 13s 4d | Coat of plates: best + Iron mail shirt: best |
+    | Bronze Breastplate | 5 | £3 9s 1d | Coat of plates: best |
+    | Heavy Lamellar Vest | 5 | £3 9s 1d | Coat of plates: best |
+    | Lancer Lamellar Armor | 5 | £3 9s 1d | Coat of plates: best |
+    | Cataphract Lamellar Armor | 6 | £3 9s 1d | Coat of plates: best |
+    | Cavalry Lamellar Armor | 6 | £3 9s 1d | Coat of plates: best |
+    | Coat Of Plates | 6 | £3 9s 1d | Coat of plates: best |
+    | Gilded Shield-Companion Armor | 6 | £3 9s 1d | Coat of plates: best |
+    | Heavy Mastercrafted Northern Armor | 6 | £3 9s 1d | Coat of plates: best |
+    | Khan's Coat of Plates | 6 | £3 9s 1d | Coat of plates: best |
+    | Lamellar with Scale Skirt | 6 | £3 9s 1d | Coat of plates: best |
+    | Light Lamellar Armor | 6 | £3 9s 1d | Coat of plates: best |
+    | Luxury Brigandine | 6 | £3 9s 1d | Coat of plates: best |
+    | Luxury Scale Armor | 6 | £3 9s 1d | Coat of plates: best |
+    | Mastercrafted Northern Armor | 6 | £3 9s 1d | Coat of plates: best |
+    | Mirrored Brigandine Armor | 6 | £3 9s 1d | Coat of plates: best |
+    | Northern Raider Armor | 6 | £3 9s 1d | Coat of plates: best |
+    | Ornate Legionary Scale Mail | 6 | £3 9s 1d | Coat of plates: best |
+    | Ornate Scale Armor | 6 | £3 9s 1d | Coat of plates: best |
+    | Reinforced Huscarl Armor | 6 | £3 9s 1d | Coat of plates: best |
+    | Rough Brigandine | 6 | £3 9s 1d | Coat of plates: best |
+    | Rough Scale Mail | 6 | £3 9s 1d | Coat of plates: best |
+    | Scale Warlord Armor | 6 | £3 9s 1d | Coat of plates: best |
+    | Kilt over Plated Leather | 6 | £3 15s *(estimate)* | Coat of plates: best + Work tunic: 2.5 times the ordinary price |
+    | Brigandine over Aketon | 6 | £3 17s 3d | Coat of plates: best + Padded jacket (gambeson, aketon): best |
+    | Brigandine over Hauberk | 6 | £7 2s 5d | Coat of plates: best + Iron mail shirt: best |
+    | Brigandine over Mail | 6 | £7 2s 5d | Coat of plates: best + Iron mail shirt: best |
+    | Bronze Lamellar over Mail | 6 | £7 2s 5d | Coat of plates: best + Iron mail shirt: best |
+    | Heavy Lamellar over Hauberk | 6 | £7 2s 5d | Coat of plates: best + Iron mail shirt: best |
+    | Heavy Lamellar over Mail | 6 | £7 2s 5d | Coat of plates: best + Iron mail shirt: best |
+    | Heavy Lamellar over Mail Armor | 6 | £7 2s 5d | Coat of plates: best + Iron mail shirt: best |
+    | Heavy Scale Armor over Mail Hauberk | 6 | £7 2s 5d | Coat of plates: best + Iron mail shirt: best |
+    | Highland Scale Armor over Mail Armor | 6 | £7 2s 5d | Coat of plates: best + Iron mail shirt: best |
+    | Mastercrafted Southern Scale over Chain Hauberk | 6 | £7 2s 5d | Coat of plates: best + Iron mail shirt: best |
+    | Mastercrafted Southern Scale over Chain Mail | 6 | £7 2s 5d | Coat of plates: best + Iron mail shirt: best |
     | Sleeveless Enveloped Padded Garments | 1 | 2s 4d | Padded jacket (gambeson, aketon): cheap |
     | Torn Padded Garments | 1 | 2s 4d | Padded jacket (gambeson, aketon): cheap |
     | Aketon | 2 | 3s 4d | Padded jacket (gambeson, aketon): between cheap and ordinary |
@@ -335,14 +335,12 @@ The price each item will have. *Priced as* says which historical price it uses. 
     | Heavy Nasalhelm over Laced Cloth | 6 | £1 1s 2d | Bascinet: best |
     | Heavy Nasalhelm over Leather | 6 | £1 1s 2d | Bascinet: best |
     | Heavy Nasalhelm over Padding | 6 | £1 1s 2d | Bascinet: best |
-    | Imperial Jeweled Helmet | 6 | £1 1s 2d | Bascinet: best |
     | Iron Legionary Helm over Cloth | 6 | £1 1s 2d | Bascinet: best |
     | Iron Nasalhelm over Coif | 6 | £1 1s 2d | Bascinet: best |
     | Iron Nasalhelm over Leather | 6 | £1 1s 2d | Bascinet: best |
     | Iron Nasalhelm over Padding | 6 | £1 1s 2d | Bascinet: best |
     | Knight Helmet with Bronze Faceguard | 6 | £1 1s 2d | Bascinet: best |
     | Lord Helmet with Metal Strips | 6 | £1 1s 2d | Bascinet: best |
-    | Noble Crowned Lord Helmet | 6 | £1 1s 2d | Bascinet: best |
     | Noble Lancer Helmet | 6 | £1 1s 2d | Bascinet: best |
     | Noble Steel Cap | 6 | £1 1s 2d | Bascinet: best |
     | Ornate Vendel Helmet | 6 | £1 1s 2d | Bascinet: best |
@@ -383,6 +381,8 @@ The price each item will have. *Priced as* says which historical price it uses. 
     | Warlord Helmet over Mail | 6 | £1 14s 6d | Bascinet: best + Mail collar (aventail, gorget): best |
     | Wrapped Helmet with Mail Coif | 6 | £1 14s 6d | Bascinet: best + Mail collar (aventail, gorget): best |
     | Luxury Turban Over Helmet | 6 | £1 19s 6d *(estimate)* | Bascinet: best + Turban: best |
+    | Imperial Jeweled Helmet | 6 | £3 13s 4d | Bascinet: best + Gold crown or circlet: cheap |
+    | Noble Crowned Lord Helmet | 6 | £3 13s 4d | Bascinet: best + Gold crown or circlet: cheap |
     | Light Roundkettle over Leather | 3 | 3s 4d | Kettle hat: below ordinary |
     | Roundkettle over Laced Cloth | 3 | 3s 4d | Kettle hat: below ordinary |
     | Spiked Kettle over Mail | 3 | 5s 11d | Kettle hat: below ordinary + Mail collar (aventail, gorget): between cheap and ordinary |
@@ -556,7 +556,7 @@ The price each item will have. *Priced as* says which historical price it uses. 
 
     | Item | Tier | Price | Priced as |
     |---|---|---|---|
-    | Mail Cavalier Boots | 2 | 11s 1d *(estimate)* | Mail leggings (pair): the only purchase + Boots (pair): stepped up for the tier |
+    | Mail Cavalier Boots | 2 | 8s 3d | Mail leggings (pair): the only purchase + Boots (pair): between cheap and ordinary |
     | Mail Chausses | 3 | 7s 7d *(estimate)* | Mail leggings (pair): stepped up for the tier |
     | Strapped Mail Chausses | 3 | 7s 7d *(estimate)* | Mail leggings (pair): stepped up for the tier |
     | Gilded Raider Boots | 2 | 5s 3d | Plate greaves with boots (pair): between cheap and ordinary |
@@ -600,7 +600,6 @@ The price each item will have. *Priced as* says which historical price it uses. 
     | Desert Oval Shield | 3 | 1s 2d | Common shield: between cheap and ordinary |
     | Eastern Cavalry Shield | 3 | 1s 2d | Common shield: between cheap and ordinary |
     | Flat Heater Shield | 3 | 1s 2d | Common shield: between cheap and ordinary |
-    | Fur Round Shield | 3 | 1s 2d | Common shield: between cheap and ordinary |
     | Highland Large Shield | 3 | 1s 2d | Common shield: between cheap and ordinary |
     | Iron Rimmed Kite Shield | 3 | 1s 2d | Common shield: between cheap and ordinary |
     | Iron Rimmed Large Round Shield | 3 | 1s 2d | Common shield: between cheap and ordinary |
@@ -623,6 +622,7 @@ The price each item will have. *Priced as* says which historical price it uses. 
     | Tribal Steppe Shield | 3 | 1s 2d | Common shield: between cheap and ordinary |
     | Wicker Shield | 3 | 1s 2d | Common shield: between cheap and ordinary |
     | Wooden Oval Shield | 3 | 1s 2d | Common shield: between cheap and ordinary |
+    | Fur Round Shield | 3 | 2s 8d | Common shield: between cheap and ordinary + Loose fur for a hood: ordinary |
     | Bronze Reinforced Highland Large Shield | 4 | 1s 11d | Common shield: ordinary |
     | Decorated Oval Shield | 4 | 1s 11d | Common shield: ordinary |
     | Fortified Kite Shield | 4 | 1s 11d | Common shield: ordinary |

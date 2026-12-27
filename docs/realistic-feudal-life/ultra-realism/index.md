@@ -1,13 +1,54 @@
 # Ultra Realism Mode
 
-A mode for Realistic Feudal Life in which everything costs what it cost in the Middle Ages, in pounds, shillings and pence. It will be available soon as a separate module.
+RFL Ultra Realism is a separate module for Realistic Feudal Life in which everything costs what it cost in the Middle Ages, in pounds, shillings and pence.
 
-!!! warning "Coming soon"
-    Ultra Realism Mode will be available soon as a separate module for Realistic Feudal Life. It cannot be played yet. The figures on these pages may still change before it comes out.
+!!! note "Test version"
+    Version 0.1.0.10 is out as a public test. The figures on these pages are those of that version and may still change.
 
-## What the mode will be
+## How to install
 
-Weapons, armor, horses, food, goods and ships will have the prices found in accounts of the years 1250 to 1360. The usual prices of the game will not be used.
+You need **Realistic Feudal Life 1.4.0.1**. Ultra Realism stays off with any other version, such as the 1.3.0 on Nexus. Both downloads are only on the Realistic Feudal Life Discord for now.
+
+1. Install Harmony and UIExtenderEx, as for Realistic Feudal Life.
+2. Install Realistic Feudal Life 1.4.0.1 from the Discord.
+3. Extract the RflUltraRealism zip into the "Modules" folder of the game.
+4. In the launcher, turn it on and place it below Realistic Feudal Life. It does not work with Kingdoms Alive.
+5. Start a **new campaign** with the game's **Fast Mode off**. A year then has 84 days. It does nothing in a campaign you had already started.
+6. A window explains the money when the campaign begins. If you see it, Ultra Realism is on.
+
+Keep the module on for that campaign. Without it, prices and wages do not match the gold everyone has.
+
+## What it changes
+
+**Prices and money**
+
+- Weapons, armor, horses, food, goods and ships have the prices found in accounts of the years 1250 to 1360. The usual prices of the game are not used.
+- Put the mouse over an amount to see it in the denars of the base game. With Mod Configuration Menu you can also show all money as plain numbers.
+- Weapons, armor and horses sell for about 80% of their price in towns.
+- Wages follow the pay of the time, and nobles cost much more at war than in peace. See [Wages](wages.md).
+- Quests, tournaments, workshops and bounties pay by the same prices.
+- Forging a weapon takes more stamina the more the weapon is worth. The button shows how much.
+
+**Food and fiefs**
+
+- A day on the campaign map stands for a little over four real days, and parties eat that much food in it.
+- Garrisons are smaller. A castle holds 60 men and a town 120, and Barracks add up to 45 and 90. AI lords keep about a third of that, and more at the front of a war if they can pay.
+- Buildings are paid for, by you and by AI lords. A town puts in £65 a year by itself and its lord pays the rest. A castle puts in nothing.
+- Knights who owe service for their land serve 20 days a year without pay.
+
+**War**
+
+- AI lords stay at their seat with a small retinue until an army calls them or they have a reason to ride out. They take their levy when they are called.
+- An army to attack another kingdom takes 10 days to gather, yours too. One to relieve a siege leaves at once.
+- Wars between kingdoms last longer. It takes one and a half times as many days before a long war pushes them to peace.
+- Raiding a village takes half the time.
+- If you besiege a place far from the border of your kingdom, your men eat more, food costs you more, some of your common troops desert each day and your army loses cohesion faster.
+
+**Prisoners**
+
+- The ransom of the leader of a clan is a third of what the clan earns in a year. For other nobles of the clan it is 40% of that.
+- You can swap any noble for any noble. The clan of the more valuable one pays the difference.
+- Ransom brokers do not buy nobles.
 
 ## The price lists
 
@@ -45,7 +86,7 @@ What people earned in a day, in England:
 | Levied foot soldier | 2d | Wrottesley, p. [283](https://archive.org/details/CrecyAndCalais/page/n315)<br>Morris, p. [93](https://archive.org/details/welshwarsofedwar00morr/page/n108) |
 | Unskilled laborer | 2d | Morris, p. [138](https://archive.org/details/welshwarsofedwar00morr/page/n153) |
 
-More of them, and what each troop will be paid in the mode: [Wages](wages.md).
+More of them, and what each troop is paid in the game: [Wages](wages.md).
 
 How many days each had to serve to pay for these, at the ordinary price:
 

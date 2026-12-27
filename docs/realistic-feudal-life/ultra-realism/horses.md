@@ -2,8 +2,8 @@
 
 What horses, mules, camels and saddles cost between 1250 and 1360, and the price of every one in the game.
 
-!!! warning "Coming soon"
-    Ultra Realism Mode will be available soon as a separate module for Realistic Feudal Life. It cannot be played yet. The figures on this page may still change.
+!!! note "Test version"
+    These are the figures of RFL Ultra Realism 0.1.0.10, a public test version. They may still change. [How to install it](index.md#how-to-install).
 
 *Cheap* and *best* are the lowest and highest ordinary purchases found, *ordinary* is the middle price, or the only one. A dash means there are too few prices to tell. An *estimate* is a price worked out from other prices, because no purchase of that object was found. [How the prices were found](index.md#how-the-prices-were-found).
 
@@ -15,7 +15,7 @@ What horses, mules, camels and saddles cost between 1250 and 1360, and the price
 |---|---|---|---|---|---|
 | **Destrier or great war horse** | £12 18s 7d | £35 | £75 | 13 prices, 11 accounts | Herbert-Davies, p. [43](https://etheses.whiterose.ac.uk/id/eprint/35279/1/The%20Warhorse%20in%20England%20Under%20Edward%20I%20and%20Edward%20II%201272-1327%20.pdf#page=56), [46](https://etheses.whiterose.ac.uk/id/eprint/35279/1/The%20Warhorse%20in%20England%20Under%20Edward%20I%20and%20Edward%20II%201272-1327%20.pdf#page=59), [59](https://etheses.whiterose.ac.uk/id/eprint/35279/1/The%20Warhorse%20in%20England%20Under%20Edward%20I%20and%20Edward%20II%201272-1327%20.pdf#page=72), [99](https://etheses.whiterose.ac.uk/id/eprint/35279/1/The%20Warhorse%20in%20England%20Under%20Edward%20I%20and%20Edward%20II%201272-1327%20.pdf#page=112), [106](https://etheses.whiterose.ac.uk/id/eprint/35279/1/The%20Warhorse%20in%20England%20Under%20Edward%20I%20and%20Edward%20II%201272-1327%20.pdf#page=119)<br>[Warhorse project](https://medievalwarhorse.exeter.ac.uk/2020/08/28/managing-englands-royal-warhorses-in-the-fourteenth-century/)<br>Richard, Artois, p. [123](https://archive.org/details/unepetiteniecede00rich/page/n140), [124](https://archive.org/details/unepetiteniecede00rich/page/n141)<br>Schäfer, Deutsche Ritter, p. [62](https://archive.org/details/deutscheritterun01schuoft/page/n82) |
 | **Courser** | £8 7s 7d | £13 2s 5d | £26 5s | 6 prices, 5 accounts | Herbert-Davies, p. [59](https://etheses.whiterose.ac.uk/id/eprint/35279/1/The%20Warhorse%20in%20England%20Under%20Edward%20I%20and%20Edward%20II%201272-1327%20.pdf#page=72), [106](https://etheses.whiterose.ac.uk/id/eprint/35279/1/The%20Warhorse%20in%20England%20Under%20Edward%20I%20and%20Edward%20II%201272-1327%20.pdf#page=119)<br>Richard, Artois, p. [123](https://archive.org/details/unepetiteniecede00rich/page/n140), [124](https://archive.org/details/unepetiteniecede00rich/page/n141)<br>[Schnerb](https://www.peren-revues.fr/bien-dire-et-bien-aprandre/653) |
-| **Palfrey**<br><small>No horse of the game uses this price yet.</small> | £2 8s 7d | £10 2s | £28 5s 4d | 9 prices, 5 accounts | Richard, Artois, p. [123](https://archive.org/details/unepetiteniecede00rich/page/n140), [124](https://archive.org/details/unepetiteniecede00rich/page/n141) |
+| **Palfrey** | £2 8s 7d | £10 2s | £28 5s 4d | 9 prices, 5 accounts | Richard, Artois, p. [123](https://archive.org/details/unepetiteniecede00rich/page/n140), [124](https://archive.org/details/unepetiteniecede00rich/page/n141) |
 | **Rouncey** | £1 | £5 | £15 19s 2d | 14 prices, 9 accounts | Herbert-Davies, p. [60](https://etheses.whiterose.ac.uk/id/eprint/35279/1/The%20Warhorse%20in%20England%20Under%20Edward%20I%20and%20Edward%20II%201272-1327%20.pdf#page=73), [61](https://etheses.whiterose.ac.uk/id/eprint/35279/1/The%20Warhorse%20in%20England%20Under%20Edward%20I%20and%20Edward%20II%201272-1327%20.pdf#page=74)<br>Richard, Artois, p. [123](https://archive.org/details/unepetiteniecede00rich/page/n140), [124](https://archive.org/details/unepetiteniecede00rich/page/n141)<br>Schäfer, Deutsche Ritter, p. [58](https://archive.org/details/deutscheritterun01schuoft/page/n78) |
 | **Riding camel**<br><small>Two bought together in the Sahara in 1353. The exchange rate is uncertain.</small> | — | £3 13s 9d | — | 1 price, 1 account | Ibn Battuta IV, p. [445](https://archive.org/details/voyagesdibnbato00sanggoog/page/n437) |
 | **War camel**<br><small>Estimate. Two riding camels.</small> | — | £7 7s 7d *(estimate)* | — | — | — |
@@ -40,7 +40,7 @@ What horses, mules, camels and saddles cost between 1250 and 1360, and the price
 
 ## Items in the game
 
-The price each item will have. *Priced as* says which historical price it uses. Where only one purchase exists, the lowest tier uses its price and each better tier is stepped up from it, about a quarter more for each tier. Those steps are an estimate. Items that merchants do not sell are left out.
+The base price of each item, in normal quality. *Priced as* says which historical price it uses. In a town you pay up to a tenth more or less for a saddle or a riding horse. The price of pack animals moves more, with supply and demand. You get about 80% of the price when you sell. Where only one purchase exists, the lowest tier uses its price and each better tier is stepped up from it, about a quarter more for each tier. Those steps are an estimate. Items that merchants do not sell are left out.
 
 ??? note "Horses and pack animals (27)"
 
@@ -55,21 +55,21 @@ The price each item will have. *Priced as* says which historical price it uses. 
     | Charger | 2 | £13 2s 5d | Courser: ordinary |
     | Darshi Horse | 2 | £13 2s 5d | Courser: ordinary |
     | Steppe Hunter | 2 | £13 2s 5d | Courser: ordinary |
-    | Canterion Charger | 3 | £13 2s 5d | Courser: ordinary |
-    | Glintor Pony | 3 | £13 2s 5d | Courser: ordinary |
-    | Revyl Chaser | 3 | £13 2s 5d | Courser: ordinary |
-    | Valanby Courser | 3 | £13 2s 5d | Courser: ordinary |
+    | Canterion Charger | 3 | £26 5s | Courser: best |
+    | Glintor Pony | 3 | £26 5s | Courser: best |
+    | Revyl Chaser | 3 | £26 5s | Courser: best |
+    | Valanby Courser | 3 | £26 5s | Courser: best |
+    | Midlands Palfrey | 1 | £10 2s | Palfrey: ordinary |
     | Hunter | 1 | £5 | Rouncey: ordinary |
-    | Midlands Palfrey | 1 | £5 | Rouncey: ordinary |
     | Nahasawi | 1 | £5 | Rouncey: ordinary |
     | Rouncey | 1 | £5 | Rouncey: ordinary |
+    | Saddle Horse | 1 | £5 | Rouncey: ordinary |
     | Steppe Horse | 1 | £5 | Rouncey: ordinary |
     | Sturgian Native | 1 | £5 | Rouncey: ordinary |
     | Battanian Hobby | 2 | £5 | Rouncey: ordinary |
     | Camel | 1 | £3 13s 9d | Riding camel: ordinary |
     | War Camel | 3 | £7 7s 7d *(estimate)* | War camel: ordinary |
     | Mule | 1 | £3 5s 4d | Mule: ordinary |
-    | Saddle Horse | 1 | £3 2d | Pack horse: ordinary |
     | Sumpter Horse | 1 | £3 2d | Pack horse: ordinary |
     | Pack Camel | 1 | £3 5s 4d *(estimate)* | Pack camel: ordinary |
     | Work Horse | 1 | 18s | Cart horse: ordinary |
@@ -85,10 +85,10 @@ The price each item will have. *Priced as* says which historical price it uses. 
     | Light Harness | 1 | 8s 7d | Saddle with bridle and straps: cheap |
     | Light Saddle | 1 | 8s 7d | Saddle with bridle and straps: cheap |
     | Rugged Bedouin Saddle | 1 | 8s 7d | Saddle with bridle and straps: cheap |
-    | Rugged Fur Saddle | 1 | 8s 7d | Saddle with bridle and straps: cheap |
     | Rugged Saddle | 1 | 8s 7d | Saddle with bridle and straps: cheap |
-    | Steppe Fur Harness | 1 | 8s 7d | Saddle with bridle and straps: cheap |
     | Steppe Saddle | 1 | 8s 7d | Saddle with bridle and straps: cheap |
     | Striped Leather Harness | 1 | 8s 7d | Saddle with bridle and straps: cheap |
+    | Rugged Fur Saddle | 1 | 10s 1d | Saddle with bridle and straps: cheap + Loose fur for a hood: ordinary |
+    | Steppe Fur Harness | 1 | 10s 1d | Saddle with bridle and straps: cheap + Loose fur for a hood: ordinary |
     | Rough Cavalry Saddle | 2 | 10s 5d | Saddle with bridle and straps: between cheap and ordinary |
     | Camel Saddle | 1 | 11s 3d *(estimate)* | Camel or pack saddle: ordinary |

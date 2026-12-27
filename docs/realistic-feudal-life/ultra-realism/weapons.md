@@ -2,8 +2,8 @@
 
 What swords, axes, spears, bows and crossbows cost between 1250 and 1360, and the price of every weapon in the game.
 
-!!! warning "Coming soon"
-    Ultra Realism Mode will be available soon as a separate module for Realistic Feudal Life. It cannot be played yet. The figures on this page may still change.
+!!! note "Test version"
+    These are the figures of RFL Ultra Realism 0.1.0.10, a public test version. They may still change. [How to install it](index.md#how-to-install).
 
 *Cheap* and *best* are the lowest and highest ordinary purchases found, *ordinary* is the middle price, or the only one. A dash means there are too few prices to tell. An *estimate* is a price worked out from other prices, because no purchase of that object was found. [How the prices were found](index.md#how-the-prices-were-found).
 
@@ -65,10 +65,11 @@ What swords, axes, spears, bows and crossbows cost between 1250 and 1360, and th
 | **Sheaf of 24 arrows**<br><small>Prices of 1343-1399.</small> | 10d | 1s 5d | 2s 6d | 11 prices, 6 accounts | Richardson, p. [132](https://etheses.whiterose.ac.uk/id/eprint/3919/1/Thom_Richardson_thesis_final.pdf#page=132), [140](https://etheses.whiterose.ac.uk/id/eprint/3919/1/Thom_Richardson_thesis_final.pdf#page=140), [141](https://etheses.whiterose.ac.uk/id/eprint/3919/1/Thom_Richardson_thesis_final.pdf#page=141), [145](https://etheses.whiterose.ac.uk/id/eprint/3919/1/Thom_Richardson_thesis_final.pdf#page=145), [149](https://etheses.whiterose.ac.uk/id/eprint/3919/1/Thom_Richardson_thesis_final.pdf#page=149)<br>Rogers II, p. [559](https://archive.org/details/cu31924052143736/page/n580) |
 | **Fire arrow (one)**<br><small>Estimate. A plain arrow plus sulphur, resin and thread.</small> | — | 1.8d *(estimate)* | — | — | Rogers II, p. [574](https://archive.org/details/cu31924052143736/page/n595) |
 | **100 crossbow bolts**<br><small>Two of the prices are valuations.</small> | 1s 5d | 1s 9d | 6s | 9 prices, 8 accounts | Storey, p. [123](http://virtuabis.free.fr/Technology%20and%20Military%20Policy%20in%20Medieval%20England.pdf#page=123)<br>Papal accounts 1316-34, p. [345](https://archive.org/details/dieausgabendera00schgoog/page/n513), [346](https://archive.org/details/dieausgabendera00schgoog/page/n514)<br>Papal accounts 1335-62, p. [381](https://archive.org/details/dieausgabendera00churgoog/page/n402), [726](https://archive.org/details/dieausgabendera00churgoog/page/n747)<br>Rogers II, p. [559](https://archive.org/details/cu31924052143736/page/n580)<br>Gay I, p. [282](https://archive.org/details/glossairearcho01gayv/page/n293) |
+| **100 heavy crossbow bolts**<br><small>For windlass crossbows. The best are steel-tipped, made at the Tower of London in 1345.</small> | — | 16s 2d | 18s 9d | 3 prices, 3 accounts | Storey, p. [123](http://virtuabis.free.fr/Technology%20and%20Military%20Policy%20in%20Medieval%20England.pdf#page=123)<br>Papal accounts 1316-34, p. [346](https://archive.org/details/dieausgabendera00schgoog/page/n514)<br>Richardson, p. [120](https://etheses.whiterose.ac.uk/id/eprint/3919/1/Thom_Richardson_thesis_final.pdf#page=120) |
 
 ## Items in the game
 
-The price each item will have. *Priced as* says which historical price it uses. Arrows, bolts and thrown weapons are priced by the whole stack. Where only one purchase exists, the lowest tier uses its price and each better tier is stepped up from it, about a quarter more for each tier. Those steps are an estimate. Items that merchants do not sell are left out.
+The base price of each item, in normal quality. *Priced as* says which historical price it uses. In a town you pay up to a tenth more or less for a weapon, and get about 80% of the price when you sell. Better or worse quality changes the price. Arrows, bolts and thrown weapons are priced by the whole stack. Where only one purchase exists, the lowest tier uses its price and each better tier is stepped up from it, about a quarter more for each tier. Those steps are an estimate. Items that merchants do not sell are left out.
 
 ??? note "One-handed weapons (133)"
 
@@ -441,4 +442,4 @@ The price each item will have. *Priced as* says which historical price it uses. 
     | Light Bolts | 2 | 3.7d | 100 crossbow bolts: between cheap and ordinary, 20 pieces |
     | Heavy Quarrels | 3 | 3.6d | 100 crossbow bolts: between cheap and ordinary, 18 pieces |
     | Bolts | 4 | 3.8d | 100 crossbow bolts: ordinary, 18 pieces |
-    | Heavy Bolts | 5 | 1s | 100 crossbow bolts: best, 18 pieces |
+    | Heavy Bolts | 5 | 3s 4d | 100 heavy crossbow bolts: best, 18 pieces |

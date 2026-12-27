@@ -7,4 +7,4 @@ Realistic Feudal Life is a separate mod from the author of Kingdoms Alive.
 
 The rest of this wiki is about Kingdoms Alive. Only the pages in this section are about Realistic Feudal Life.
 
-- [Ultra Realism Mode](ultra-realism/index.md): a mode with medieval prices, available soon as a separate module for Realistic Feudal Life. You can already read the price lists and their sources.
+- [Ultra Realism Mode](ultra-realism/index.md): medieval prices and wages, in a separate module for Realistic Feudal Life. It is out as a public test. How to install it, what it changes, the price lists and their sources.
