@@ -74,7 +74,7 @@ This never takes a relation below −10.
 
 ## Defending the fief
 
-When a siege begins, the levy at home goes into the walls to fight, and goes home when the siege ends. Castles have no militia. Towns and villages have less militia than in the base game.
+When a siege begins, the levy at home goes into the walls to fight, and goes home when the siege ends.
 
 ## If you lose the fief
 

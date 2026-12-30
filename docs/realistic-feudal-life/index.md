@@ -67,7 +67,7 @@ These hold only in part:
 - **Looters and bandits** no longer grow as you progress. Looters come in bands of 5 to 20 men, bandits in bands of 5 to 30. Caravans, patrols, pirates and deserters are smaller too.
 - **Income.** Town tariffs are half of the base game's. A town or castle pays 0.30 denars of tax for each point of prosperity, not 0.35.
 - **Mercenary clans** ask 3,000 denars for each clan tier to sign with a kingdom, instead of 1,000 in Kingdoms Alive.
-- **Ships** (War Sails). When a lord's party breaks up or loses on land, its ships stay with the clan. In a new campaign, clans with land start with ships.
+- **Ships** (War Sails). When a lord's party breaks up or loses on land, its ships stay with the clan.
 
 ## New since the Nexus version { #new-since-nexus }
 
