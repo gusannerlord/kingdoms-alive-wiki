@@ -25,7 +25,7 @@ Kingdoms Alive can be played in **Español (LA)**, **Português (BR)**, **Рус
 4. Play with the game set to that language.
 
 !!! note
-    The translations were made by AI and reviewed by AI, and have not yet been read through by native speakers. The settings of the mod in Mod Configuration Menu are translated too, from the first start. Some numbers and a few phrases built by the code stay in English. A language file from an older version of the mod makes the launcher warn you, and the newer texts show in English: update it with the mod.
+    The translations were made by AI and reviewed by AI, and have not yet been read through by native speakers. The Chinese one builds on the Chinese community's own translation. The settings of the mod in Mod Configuration Menu are translated too, from the first start. Some numbers and a few phrases built by the code stay in English. A language file from an older version of the mod makes the launcher warn you, and the newer texts show in English: update it with the mod.
 
 ## Updating { #updating }
 **Delete the old CampaignImprovements folder** in **Modules**, then extract the new one (and the same with your language folder, if you use one). Extracting over the old folder leaves files of the old version behind, and the game would show some of the mod's screens twice. If the mod finds such files, a red message on the game's main menu tells you so. Your campaign carries on, and your settings file is kept: it lives in your Documents folder, not in the mod's. New switches are added to your settings file with their default values (almost all on), and switches of features that are gone are dropped from it.
