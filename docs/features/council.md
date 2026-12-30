@@ -1,12 +1,12 @@
 # Win the council over
 
-Talk the clan leaders of your own kingdom, the ruler included, into backing or opposing a war or a peace. You argue it out with the game's own persuasion, and a lord you win over votes your way on that matter for a month.
+Talk the clan leaders of your own kingdom, the ruler included, into backing or opposing a war, a peace, an alliance, a trade agreement or the calls to war with an ally. You argue it out with the game's own persuasion, and a lord you win over votes your way on that matter for a month.
 
 ![Raising a matter of war and peace with the king](../assets/council-persuasion.jpg)
 
 ## Starting the conversation { #starting-the-conversation }
 
-Talk to the leader of any other clan of your kingdom and choose **"There is something I'd like to discuss."**, then **"I would speak of war and peace."**, then **"There is a matter of war and peace I would raise with you."**
+Talk to the leader of any other clan of your kingdom and choose **"There is something I'd like to discuss."**, then **"I want to talk about war and peace."**, then **"There is a council matter I want to discuss with you."**
 
 Or, without riding to them, press **Sway their vote...** on their clan's card in the **Realm** tab, under **Fealty**: choose the matter (a war, a peace, an alliance, a trade agreement or the calls to war with an ally), then the kingdom. The same lords, the same answers and the same odds as face to face, each kingdom shown with your chance of winning them over. The outcome is decided at once, with the same promise or the same wait. Only talking in person teaches you the skills of the arguments.
 
@@ -16,6 +16,9 @@ Choose what you want:
 
 - **"We should go to war."** / **"There is a war we should keep out of."** Lists the kingdoms your kingdom could declare war on right now (not during a truce, see [War and peace](war-and-peace.md#truce-and-tribute)).
 - **"We should make peace."** / **"There is a war we should not end yet."** Lists the kingdoms you are at war with.
+- **"We should make an alliance."** / **"There is an alliance we should not make."** Lists the kingdoms yours could ally with now.
+- **"We should sign a trade agreement."** / **"There is a trade agreement we should not sign."** Lists the kingdoms yours could sign one with now.
+- **"We should stand by an ally in its wars, and call it into ours."** / **"There is an ally whose wars we should keep out of."** Covers both kinds of vote: calling that ally into your wars, and joining its wars when it calls.
 
 Then pick the kingdom.
 
@@ -67,7 +70,7 @@ How hard a lord is depends on how far they are from your view, your relation wit
 
 **Success:** the lord votes your way on that matter, with a firm vote, for **30 days**. You see a message such as *"(clan) will back a war with the Vlandians for the next 30 days."* A ruler you win over votes the same way and will not overrule the council on it.
 
-Winning lords over changes their vote, not what they propose. Someone still has to put the war or peace to the council, and that can be you: a peace with another kingdom is put from the negotiation table (**Negotiate terms** on the Diplomacy tab) if you rule the kingdom. As a vassal you [give advice to your ruler](war-and-peace.md#give-advice) instead, and a lord you won over for that peace votes for it there. A promise for peace only counts while the rules allow that peace.
+Winning lords over changes their vote, not what they propose. Someone still has to put the matter to the council, and that can be you, from the Diplomacy tab. A peace with another kingdom is put from the negotiation table (**Negotiate terms** on the Diplomacy tab) if you rule the kingdom. As a vassal you [give advice to your ruler](war-and-peace.md#give-advice) instead, and a lord you won over for that peace votes for it there. A promise for peace only counts while the rules allow that peace.
 
 **A promise of peace has limits.** A lord you win over for a peace also tells you which terms he would not support, for example *"I will back a peace, but not one that gives up {fief}."* A clan never votes to give up its own town or castle, whatever its leader promised. If you win over the ruler, his promise also covers a peace with terms.
 

@@ -64,12 +64,12 @@ Take Alayen with you, unwounded, to the town and to the hideout: these are his f
 
     **The town.** A tinker brings word that **Skeggi Crowfoot**, the Wolf's man who held the torch that winter, drinks in a Sturgian town, usually the one nearest Alayen's village. If you can no longer enter that town (a war, a siege), Skeggi moves to another, and the journal says where. When you enter the town with Alayen, a window titled **"Skeggi Crowfoot"** opens:
 
-    - *"Follow them into the alley"*: you and Alayen fight Skeggi and **3** of his friends in the town's back streets, as in the game's own alley fights. Nobody of yours dies there.
+    - *"Into the alley"*: you and Alayen fight Skeggi and **3** of his friends in the town's back streets, as in the game's own alley fights. Nobody of yours dies there.
     - *"Not tonight"*: you can try again from the next day.
 
     | Outcome | Result |
     |---|---|
-    | You win | Skeggi dies, and his purse holds **600 denars**. Before he dies he tells you where the Wolf hideouts. Alayen gains extra Two Handed experience. |
+    | You win | Skeggi dies, and his purse holds **600 denars**. Before he dies he tells you where the Wolf hides. Alayen gains extra Two Handed experience. |
     | You lose | Skeggi gets away, but he does not leave town. Try again **3 days** later. |
 
     If Alayen is not with you, or one of you is wounded, a message tells you to come back.

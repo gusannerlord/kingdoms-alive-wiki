@@ -76,7 +76,7 @@ A retainer wears the gear of a soldier of his lord's culture, of the tiers of th
 - **Let go.** A clan lets a retainer go only for want of money: once it has held less than **5,000 denars** for **10 days** running, the last one hired is let go (never one in battle, under siege or a prisoner), and another every **7 days** while it stays that poor. A clan over the number its rank allows only stops hiring. A retainer is also gone from the world when his clan is destroyed.
 
     The gold he carries goes back to the head of the clan.
-- **Switched off.** With *"Lords hire retainers"* off in the in-game options, no retainer is hired nor can be won over, and those serving leave the next day (one in a battle when it ends).
+- **Switched off.** With `RetainersEnabled` off in the [settings file](../settings.md), no retainer is hired nor can be won over, and those serving leave the next day (one in a battle when it ends).
 
 ## Winning one over {#winning-one-over}
 

@@ -24,8 +24,8 @@ The companion opens a conversation and explains the matter, how many days they n
     - All the men they asked for: they thank you and leave.
     - Fewer: they make the best of it, for example *"Fewer than I would like, but I know what you can spare. It will have to do, and I thank you for it."* They leave, but the errand is more likely to go wrong (see below).
     - Nobody: *"Without men I cannot go. What do you say?"* and you answer again.
-- *"Then I am coming with you."* They thank you but say no: this is theirs to see to. You answer again.
-- *"No. I need you here."* They stay and lose relation with you.
+- *"Then I am coming with you. We go together."* They thank you but say no: this is theirs to see to. You answer again.
+- *"No. I am sorry, but I cannot spare you now."* They stay and lose relation with you.
 
 If the conversation is cut short before you answer, the men you picked go back to your party and the companion asks again about 5 days later.
 

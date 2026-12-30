@@ -31,7 +31,7 @@ Every evening:
 
 - The host grows a little closer to each clan sitting at the table.
 - Two of the clans present (never yours) are thrown together. Usually they part a little closer. Sometimes they quarrel instead and part worse. If you are in the hall you see it: *"{first} and {second} insult each other over the wine, and the hall goes quiet."*
-- Now and then two unmarried lords of different clans in the hall agree a match and marry. The couple is picked by the game's own marriage odds. Nobody from your clan is ever married off this way.
+- Now and then two unmarried lords of different clans in the hall agree a match and marry. The couple is picked by the game's own marriage odds, and by the [rank of their clans](factions.md#marriages-by-rank). Nobody from your clan is ever married off this way.
 
 Apart from your own feasts (see below), a feast never raises a relation past warm regard.
 
@@ -67,7 +67,7 @@ Speak to any lord of another clan in the hall and choose *"A word, over the wine
 - *"To your clan, and to its health!"*: a toast to the head of a clan of the feast's kingdom, **once a feast** for each. It warms him to you a little, never past warm regard. A lord who dislikes you drinks, but not with you, and nothing comes of it.
 - *"What is being said at the tables tonight?"*: what the hall really talks of: two heads of clan at the tables who can hardly bear each other, or two thick as thieves, and whether he himself is unhappy to see a clan there. A lord who dislikes you tells you nothing. A quiet table has nothing worth repeating.
 - *"Could we arrange a marriage between our clans?"*: only to the head of a clan, and only when both clans have someone unwed. He tells you who of his clan would suit whom of yours, by the game's own rules for a marriage, or that nobody would. If there is a match, *"Then let us discuss it seriously."* takes you into the game's own marriage talk. A lord who dislikes you will not hear of it.
-- *"There is a matter of war and peace I would raise with you."*: the [council's persuasion](council.md), with the feast's easier step: only with the head of a clan of your own kingdom, and not while you serve as a mercenary. Landed knights have no vote, so it is not raised with them, nor by you if you are one.
+- *"There is a council matter I want to discuss with you."*: the [council's persuasion](council.md), with the feast's easier step: only with the head of a clan of your own kingdom, and not while you serve as a mercenary. Landed knights have no vote, so it is not raised with them, nor by you if you are one.
 
 ## Holding your own feast
 

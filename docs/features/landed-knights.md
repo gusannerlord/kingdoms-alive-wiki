@@ -30,7 +30,7 @@ As a lord you can also grant a village to a landless knight of your kingdom (*"I
 You let one of your knights go yourself, in person or from afar:
 
 - **Speaking to him.** With one you have come to despise: *"You have given me cause enough. I am taking back the land you hold from me."* He will not forget it: he holds it against you and thinks much less of you. With any other: *"I can no longer keep you. I release you from your oath..."*: his land comes back to you, he thinks a little less of you, and there is no quarrel between you.
-- **By an envoy:** *"Release {knight} from their oath to your clan"*, from the knight's page in the encyclopedia (see [Envoys](envoys.md)). The envoy tells him in your name when he arrives, the hard way or the gentle one depending on how the two of you stand then.
+- **By an envoy:** *"Release from fealty"*, from the knight's page in the encyclopedia (see [Envoys](envoys.md)). The envoy tells him in your name when he arrives, the hard way or the gentle one depending on how the two of you stand then.
 
 Unlike the lords of the AI, you never lose a knight for want of gold, and your clan needs no great treasury to make one: only the 10,000 denars and the 200 influence of the knighting itself. Taking in a landless knight costs nothing.
 
@@ -88,12 +88,12 @@ In your own kingdom you decide: when you rule and there is land for another clan
 
 A landed knight need not wait for land to spare. Once its clan reaches **clan tier 3**:
 
-- **A castle or town as a gift.** Its own lord may give it one, in conversation or with **"Give a castle"** in Kingdom > Knights, or the ruler may, from the kingdom screen. The knight becomes a clan of the kingdom in its own right and gives back the villages it held of other castles or towns. An AI lord who holds more castles and towns than is his due gives one to such a knight of his who does not think ill of him.
+- **A castle or town as a gift.** Its own lord may give it one, in conversation or with **"Give a castle"** in the Knights section of the Realm tab, or the ruler may, from the kingdom screen. The knight becomes a clan of the kingdom in its own right and gives back the villages it held of other castles or towns. An AI lord who holds more castles and towns than is his due gives one to such a knight of his who does not think ill of him.
 - **Sworn to the ruler on his lord's word.** Such a knight may also swear to the ruler with its lord's blessing, and then stands in every share-out of the kingdom's castles and towns, its lord backing it, keeping its villages until a seat is its own. An AI lord gives his word if he likes the knight at 30 or more.
 - **You as the knight:** you ask your lord in person, and swear before the ruler in person, with the game's gifts to a new vassal.
 - **Your own knights** ask you first, in a journal entry, and you answer them in person. Told not yet, they ask again after 24 days.
 
-Switch: `LandedKnightRiseEnabled` (*Knights rise by merit*). Numbers: `LandedKnightRiseTier` (3), `LandedKnightIntercedeRelation` (30), `LandedKnightRiseAskAgainDays` (24).
+Switch: `LandedKnightRiseEnabled`. Numbers: `LandedKnightRiseTier` (3), `LandedKnightIntercedeRelation` (30), `LandedKnightRiseAskAgainDays` (24).
 
 ## You as a landed knight
 
@@ -179,6 +179,6 @@ Your landed knights can take the troubles of your own lands off your hands: the 
 
 ## Turn it off
 
-In the [settings file](../settings.md), set `LandedKnightsEnabled` to `false`, or in the in-game options under *The clans of a kingdom*. `LandedKnightSoldiersEnabled` (*Knights from the ranks*) set to `false` stops new knights from soldiers. Companions can still be knighted. `PronoiaEnabled` set to `false` gives the Empire the same knights as any other kingdom. Your lord's errands alone: `LordErrandsEnabled` (*Errands from your lord*), or one kind with its own switch.
+In the [settings file](../settings.md), set `LandedKnightsEnabled` to `false`, or turn off **Landed knights** in **Mod Options > Kingdoms Alive > Clans and fiefs**. `LandedKnightSoldiersEnabled` set to `false` stops new knights from soldiers. Companions can still be knighted. `PronoiaEnabled` set to `false` gives the Empire the same knights as any other kingdom. Your lord's errands alone: `LordErrandsEnabled`, or one kind with its own switch.
 
 The troubles of your fiefs: `KnightIssuesEnabled` (all of it), `KnightIssuesPlayerAutoEnabled` (your knights taking them up of their own accord) and `KnightIssuesAiEnabled` (the AI's knights doing the same).

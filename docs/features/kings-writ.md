@@ -12,7 +12,7 @@ Ride as a man-hunter with a ruler's seal: no soldier, no vassal, only the law on
 
 ## Asking for it
 
-Speak to the ruler, the ruler's heir, or the noble who keeps the king's peace at court (the Warden, below), choose *"There is something I'd like to discuss."*, then:
+Speak to the ruler, the ruler's heir, or the noble who keeps the king's peace at court (the Warden, below), choose *"There is something I'd like to discuss."*, then *"I want to talk about my service."*, then:
 
 *"The roads of your kingdom are full of bandits. I want to hunt them under the king's writ, for the bounty."*
 
@@ -65,7 +65,7 @@ You can hunt with **any troops**, and your company may be as large as the game l
 
 Before 2.12.0 every soldier had to be a manhunter. To bring that rule back, turn on **The King's Writ: manhunters only** in **Options > Mod Options > Kingdoms Alive > Mercenaries, squires and Writ** (`WritOnlyManhuntersEnabled` in the settings file). It takes effect at once. The rest of this part applies only with it on.
 
-**Every soldier in your company must then be a manhunter** (the troop tree below). You and your companions do not count. Hired swords, levies, any other soldiers and the companies for hire do.
+**Every soldier in your company must then be a manhunter** (the troop tree below). You and your companions do not count. Hired swords, any other soldiers and the companies for hire do.
 
 With even one such man in your company, the crown books nothing for your work (bands, hideouts, contracts, wanted chiefs, the extra on prisoners), and no sheriff pays out: *"The King's writ names you a hunter of outlaws, and you ride with men who never swore to it."* What was owed before waits in the sheriff's strongbox, and the prices of chiefs you brought down are kept for you. A line in the journal tells you each time your company stops or starts being a hunter's again. The Master of the King's Hunt rides with whom they please.
 

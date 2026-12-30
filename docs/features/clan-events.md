@@ -58,7 +58,7 @@ The window title is the event's name. Larger changes usually come with the more 
 
 **Between two other clans of your kingdom:** a short message, for example *"In {Kingdom}: A debt unpaid. The {clan} and the {clan} think worse of each other."*
 
-**When your clan is one of the two:** the game's event window opens, with the story and *"Your relation with {leader} of the {clan} has gone −5 and now stands at 12."* The change has already happened. Your choice can move it further. Hovering over each choice shows what your relation will be afterwards.
+**When your clan is one of the two:** the game's event window opens, with the story and *"It has left bad blood between you and {leader} of the {clan}."* The change has already happened. Your choice can move it further. Hovering over each choice shows what your relation will be afterwards.
 
 The window waits until you are free (not in a battle, a conversation or captivity). If it cannot open within 2 days, you just get a message with the change.
 

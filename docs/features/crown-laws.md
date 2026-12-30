@@ -6,7 +6,7 @@ A law of the crown is never simply repealed: it changes only when the council ta
 
 ## High Crown Authority {#high-crown-authority}
 
-*"The crown alone keeps the peace of the kingdom."* The other law of its group is **Autonomous Vassals**: the clans may take up arms for their rights, as they always have.
+*"The ruler alone keeps the peace of the realm."* The other law of its group is **Autonomous Vassals**: the clans may take up arms for their rights, as they always have.
 
 While High Crown Authority is the law of a kingdom:
 

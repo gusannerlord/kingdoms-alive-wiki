@@ -70,7 +70,7 @@ Without a kingdom, hire and release through the talk and the menus as above.
 
 ## What it costs
 
-- **Earnest**, paid when you sign. It is reckoned man by man, and a veteran counts for more of it than a green hand, as his pay does.
+- **Advance payment**, paid when you sign. It is reckoned man by man, and a veteran counts for more of it than a green hand, as his pay does.
 - **Daily pay**, from the day they join you: for each man, what a soldier of his rank is paid **and somewhat more**, the same rate the taverns' mercenaries ask. With the [recruitment by the land](recruitment.md#wages-and-rising-in-rank) turned on, the pay of a soldier rises steeply with his rank, so a company heavy with veterans is dear.
 
 A longer term costs more up front but less per day. The captain's terms tell you the exact figures before you sign.
@@ -101,7 +101,7 @@ Hired company men are with you, but they stay under their own captain:
 - They **do not desert**, and they do not stop your own men from deserting either.
 - **Your skills do not grow from them.** Their numbers add nothing to your Tactics, Leadership, Engineering, Scouting or Medicine experience.
 
-Captains talk as the contract goes on. One speaks up after your first victory together, one warns you if you are **"spending us fast"**, and one reminds you a few days before the term ends.
+Captains talk as the contract goes on. One speaks up after your first victory together, one warns you if you are **"losing us fast"**, and one reminds you a few days before the term ends.
 
 ## When it ends
 

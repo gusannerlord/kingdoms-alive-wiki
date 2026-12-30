@@ -14,6 +14,7 @@ These changes apply only in fast mode campaigns, and only to AI lords. Nobody of
 ### More marriages
 - In the base game, each year over 18 makes a lord 2% likelier to marry. With the mod it is **10% per year**, for each of the two.
 - On top of that, every AI match is **3 times as likely**.
+- Clans still marry near their own rank (see [Marriages by rank](factions.md#marriages-by-rank)).
 
 How much likelier a couple of the same age is to marry than in the base game:
 

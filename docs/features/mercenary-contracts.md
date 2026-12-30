@@ -181,7 +181,7 @@ If the ruler themselves lies in the dungeon of an enemy town within a long ride 
     Clearing an Unsworn hideout and sweeping three Unsworn bands are no longer mercenary tasks: they are now contracts of [the King's Writ](kings-writ.md#the-kings-contracts), for a free man-hunter. With the writ's contracts turned off (`WritContractsEnabled` or `WritEnabled` set to `false`), they are mercenary tasks again:
 
     - **Clear an Unsworn hideout**: 4,000 denars, 3 renown, +5 with the ruler, within 30 days. A hideout near the kingdom's villages, marked on your map as **"Unsworn Hideout"**, with **35 to 40** Unsworn on foot inside. The last fight is against the **Unsworn Captain**.
-    - **Sweep of the Unsworn bands**: denars, renown and the ruler's favor, if done in time. **Three bands** of Unsworn roam around villages of the kingdom, each with an arrow on the edge of the map. They will not talk or surrender, and come after you if they are clearly stronger than you and the friends riding near you, never while you ride in an army.
+    - **Sweep of the Unsworn bands**: 2,000 denars, 3 renown, +5 with the ruler, within 50 days. **Three bands** of Unsworn roam around villages of the kingdom, each with an arrow on the edge of the map. They will not talk or surrender, and come after you if they are clearly stronger than you and the friends riding near you, never while you ride in an army.
 
 ## How the task is chosen
 

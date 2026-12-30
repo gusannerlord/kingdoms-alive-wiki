@@ -31,8 +31,8 @@ When a town of another faith is taken by siege, whoever took it decides, once, w
 
 | Choice | What follows |
 |---|---|
-| **Leave it to them** | The people rest easier, and the new faith takes a long time to take hold. |
-| **Give it to the kingdom's priests** | A priest of the kingdom's faith takes it that same day. The faith takes hold faster. The people resent it for a while. |
+| **Leave {temple} to them** | The people rest easier, and the new faith takes a long time to take hold. |
+| **Give {temple} to the priests of {faith}** | A priest of the kingdom's faith takes it that same day. The faith takes hold faster. The people resent it for a while. |
 
 Each choice says how many days, at this pace, the town would take to keep the new faith, and what it does to the people's mood. A temple left to its people keeps its old priest alone: no priest of the kingdom's faith comes until you pay for preachers or win the old priest over. Once its people keep the new faith, the temple is theirs.
 

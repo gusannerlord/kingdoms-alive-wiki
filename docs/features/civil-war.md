@@ -236,7 +236,7 @@ A clan that defies the crown and is named traitor does not slink away: it **rais
 
 A civil war is decided by the **war score**, on the Diplomacy tab, from -100 to +100, as every war is (see [The war score](war-and-peace.md#the-war-score) for its five lines and what each one gives). Places held are measured against what the other side held when the war began. Two lines work a little differently here:
 
-- **Prisoners**: the leader of the clan that heads each side counts as a ruler, 18 points. Taking the king or the rebels' leader does not end the war by itself.
+- **Prisoners**: the king counts as a ruler, 18 points, and so does whoever heads the rebels: the plot's leader, the pretender or the rebels' own ruler (18 only once, however many of them are held). Taking the king or the rebels' leader does not end the war by itself.
 - **War goal**: what this war is fought for. The side that had to win it gains 1 point for every 3 days it holds it, the side that already had it about 1 for every 8 days, up to 20 points. The line goes back to zero when the other side takes it or nobody holds it.
 
 | The war | The rebels gain ground while... | The crown gains ground while... |
@@ -485,7 +485,7 @@ When your kingdom falls into civil war and your clan stays with the crown, as a 
 
 ### Envoys
 
-With [Envoys](envoys.md) you can send a family member or companion to do this talking for you, from the lord's page in the encyclopedia: **"Win {lord} over to your plot"** (when you are in one) or **"Keep {lord} loyal to the crown"** (when you know of one). Under **Fealty** in the Realm tab, the clan you choose offers the same errands, the second only to the ruler. The envoy argues it with their own skills and character, as you would. An envoy sent to sound a lord out also reports where their clan stands on the plot.
+With [Envoys](envoys.md) you can send a family member or companion to do this talking for you, from the lord's page in the encyclopedia: **"Win them to your plot"** (when you are in one) or **"Keep them loyal"** (when you know of one). Under **Fealty** in the Realm tab, the clan you choose offers the same errands, the second only to the ruler. The envoy argues it with their own skills and character, as you would. An envoy sent to sound a lord out also reports where their clan stands on the plot.
 
 ## Tips {#tips}
 

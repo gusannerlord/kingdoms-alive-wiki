@@ -34,7 +34,7 @@ Once you agree to fight, in person or by a champion, the duel has its own entry 
 ### When you cannot fight
 Every hour you could not fight moves the day back by an hour. That covers: the challenger is in a battle or a siege, the arena town is under siege, you are wounded, or you are a prisoner. While you are wounded or the challenger is in the field, the arena option is grayed out with the reason.
 
-After **10 days** of such delays, or if you are a prisoner when the day comes, the duel is called off with no penalty: *"The duel with {challenger} will not take place."* If your kingdoms go to war with each other, it is called off. Your rival does not give up: they challenge you again later, once there is peace.
+After **10 days** of such delays, or if you are a prisoner when the day comes, the duel is called off with no penalty: *"You receive word that the duel with {challenger} is canceled."* If your kingdoms go to war with each other, it is called off. Your rival does not give up: they challenge you again later, once there is peace.
 
 ## Sending a champion
 - Any adult **companion or family member**, wherever they are, as long as they are not a prisoner, not away (as an envoy, on an errand or solving a quest), not tied up in a quest, and not pregnant (for women of your family). Being wounded does not stop them.
@@ -60,7 +60,7 @@ Off by default. If you set `DuelPlayerChallengesEnabled` to `true`, clans that h
 - A clan whose leader stands at **-30 or worse** with you, and whose kingdom is not at war with you, can challenge you. Not your rival's clan: your rival has their own duel.
 - The clan sends its best or second best fighter. Never a king or queen, never your own blood (parents, children, brothers and sisters), never someone who personally likes you, never a lord who is pregnant, and never a lord riding in your army.
 - After a challenge, no other comes for **60 to 90 days**. Once that wait is over, there is a 1 in 20 chance each day while such a clan exists: roughly one challenge every 80 to 110 days if you have bitter enemies. The first one cannot come before 10 days.
-- The window reads *"{challenger} of the {clan} has sent you a glove and a message"* and warns that *"Whoever falls does not get up again."* Everything else (arena, champions, delays) works as above.
+- The window reads *"{challenger} of the {clan} has sent you a glove and a message"* and warns that *"Whoever loses is at the other's mercy."* Everything else (arena, champions, delays) works as above.
 
 What these duels give:
 

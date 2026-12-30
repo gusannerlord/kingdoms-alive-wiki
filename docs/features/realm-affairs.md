@@ -10,7 +10,7 @@ When your kingdom is at peace, trouble comes up inside it: a band of mercenaries
 - **One affair at a time**, never the same kind twice in a row. None starts while you are a prisoner.
 - Feasts, hunts and petitions do not hold them back: they can fall in the same days.
 - If the place stops being part of your kingdom, or you leave the kingdom, the affair simply ends.
-- *The enemies of the crown* comes only to a **vassal**, never to the ruler.
+- *The enemies of the kingdom* comes only to a **vassal**, never to the ruler.
 - Apart from these affairs, a vassal is also asked to free the ruler when they are taken prisoner, in war as in peace: see [The crown in chains](#the-crown-in-chains).
 
 **Ruler or vassal:** the affairs are the same, but some answers read differently, cost different amounts or carry more weight when you rule. The differences are given below.
@@ -30,11 +30,11 @@ You answer him as you answer someone who brings you a quest in the base game:
 
 Answers you cannot afford do not appear. Hovering over an answer shows what it costs and gives. Places you have to go to are marked on the map.
 
-If you hold an office in an AI ruler's court and the affair belongs to it, the messenger comes from the ruler (see [The ruler's charge](#the-rulers-charge)). The enemies of the crown always comes from the ruler: *"I ride from {ruler}."*
+If you hold an office in an AI ruler's court and the affair belongs to it, the messenger comes from the ruler (see [The ruler's charge](#the-rulers-charge)). The enemies of the kingdom always comes from the ruler: *"I come from {ruler}, who sends you this message."*
 
 ## In your journal
 
-Once you have heard the messenger, the affair has its own entry in your quest log for as long as it lasts: *"Mercenaries at {village}"*, *"The villages of {town} rise"*, *"Hunger in {town}"*, *"Quarrel: {first} and {second}"*, *"Building works at {town}"*, or for the enemies of the crown the Blackhand job itself (for example *"Knives in the hall of {place}"*). It says what is happening, where, what can still be done about it and how much time is left, and it changes when your answer changes. The place is marked on your map while you are dealing with it yourself, and the rebel bands of a revolt carry an arrow on the map. A revolt has a bar of the bands broken, a famine a bar of the loads of grain handed over.
+Once you have heard the messenger, the affair has its own entry in your quest log for as long as it lasts: *"Mercenaries at {village}"*, *"The villages of {town} rise"*, *"Hunger in {town}"*, *"Quarrel: {first} and {second}"*, *"Building works at {town}"*, or for the enemies of the kingdom the Blackhand job itself (for example *"Knives in the hall of {place}"*). It says what is happening, where, what can still be done about it and how much time is left, and it changes when your answer changes. The place is marked on your map while you are dealing with it yourself, and the rebel bands of a revolt carry an arrow on the map. A revolt has a bar of the bands broken, a famine a bar of the loads of grain handed over.
 
 ## A free company
 
@@ -51,7 +51,7 @@ A company of out-of-work mercenaries has moved into a village of your kingdom. Y
 
 - **Drive them out by force.** A battle in the village, just you and them. Mercenaries of the local culture, of every grade. Win and you get a bounty of **60 denars per mercenary**, **1 influence per 6 mercenaries**, **+6** with the village notables, and **+5** with the village's owner if it is not yours. Lose and they still hold the village (if they capture you, you are let go at once), so you can come back before the time is up.
 - **Take the whole company into your service** for **180 denars per man**. All of them join your party, whatever its size limit. **+3** with the village notables.
-- **Pay them to take the road out of the kingdom** for **80 denars per man**. **+3** with the notables. They go to the lands of a neighboring kingdom you are at peace with, and that kingdom will resent it: tension with it rises by 15 (see [Events between kingdoms](events-between-kingdoms.md)).
+- **Pay them to leave the kingdom** for **80 denars per man**. **+3** with the notables. They go to the lands of a neighboring kingdom you are at peace with, and that kingdom will resent it: tension with it rises by 15 (see [Events between kingdoms](events-between-kingdoms.md)).
 - **Ride away.**
 
 For 135 mercenaries: hiring costs 24,300, paying them off 10,800, and the bounty is 8,100.
@@ -118,7 +118,7 @@ If it is built, the building goes up **one level**. If you gave:
 
 If it is abandoned, your money is not returned. The work of the kingdom cannot be handed to anyone else: only your money counts.
 
-## The enemies of the crown
+## The enemies of the kingdom { #the-enemies-of-the-crown }
 
 **Only while you are a vassal** (never as ruler, and never as a mercenary). A rival crown has paid a crew of the Blackhand Company to strike at your ruler: a kingdom whose ruler is on bad terms with yours, or one that made peace with your kingdom in the last 120 days. Without such a rival, this affair does not come up.
 
@@ -146,7 +146,7 @@ Nobody else can be sent: your ruler asked you.
 When your ruler lies in the **dungeon of an enemy town or castle** within a long ride of you (and reachable by land), the one who holds their clan together meanwhile (their spouse, or else their eldest child, or the eldest lord of the clan) sends a messenger about half a day after the capture. If the ruler is still carried by the enemy's party, or held out of reach, the clan looks again every few days. If you are serving the ruler as their [squire](squire.md), you get the squire's rescue instead.
 
 - **On the road**, the messenger speaks to you on the map: *"Tell {sender} I will go at once. I will bring her/him home."* or *"I cannot, not now. Tell {sender} I am sorry for the clan, but my men are needed elsewhere."*
-- **In an army**, where no messenger can reach you, a letter comes instead, **"A letter from {sender}"**: *"Send word that you ride at once"* or *"Send word that you cannot"*.
+- **In an army**, where no messenger can reach you, a letter comes instead, **"A letter from {sender}"**: *"I ride at once"* or *"I cannot come"*.
 - If the messenger cannot reach you for 10 days, they ride back, and come again later.
 
 Accept and the journal opens **"Captive ruler: free {ruler}"**, with the place marked on your map, for **50 days**. If the enemy moves the ruler, you are told where, and the new place or party is marked. While the ruler is carried by sea, the days wait.
@@ -168,7 +168,7 @@ For the free company, the revolt, the hunger and the feud, you can tell the mess
 
 ### One of your companions or kin
 
-*"One of my companions or family members will see to it."* lists everyone of your family and companions **riding in your party**. Each line shows the skill that counts, how many men they want, how many days the whole errand lasts and the risk. Only those who can go are listed (not the wounded, a governor, one leading a party of their own or already away on another errand...). If nobody can, the line does not appear. Works as ruler or vassal.
+*"One of my companions or family members will see to it."* lists everyone of your family and companions **riding in your party**. Each line says in words how likely it is to go well. Hover over it for the skill that counts, how many men they take and how many days it lasts. Only those who can go are listed (not the wounded, a governor, one leading a party of their own or already away on another errand...). If nobody can, the line does not appear. Works as ruler or vassal.
 
 - **Pick the men.** For the free company, the revolt and the grain, the game's troop screen opens (*"Men for {name} ({N} wanted)"*), as when you send a companion on one of the game's quests. Only healthy men, never more than are wanted, and your party always keeps at least 10. Sending fewer than wanted adds risk. Cancelling the screen takes you back to the answers. The bad blood needs no men.
 - **Grain** costs gold: they take it with them when they leave, at the market price of your kingdom's other towns (never less than about 34 a load).
@@ -176,7 +176,7 @@ For the free company, the revolt, the hunger and the feud, you can tell the mess
 
 ### A clan of your kingdom (if you rule) { #a-house-of-your-realm-if-you-rule }
 
-*"My vassals will see to it."* lists the clans of your kingdom: *"{clan} (relation N, N influence)"*, with a few words added when the clan might refuse (for example *"will likely take it"* or *"will likely refuse"*), then who it would send, with their skill, men, days and risk. The two feuding clans are not asked.
+*"My vassals will see to it."* lists the clans of your kingdom: each with its regard for you in words (such as *"friendly to you"*), whether it is likely to accept when it might refuse, who it would send and how likely it is to go well. Hover over it for the influence it costs, the skill, the men and the days. The two feuding clans are not asked.
 
 - The clan sends one of its lords, **never its head**, preferably one who holds no office at court. That lord must be free in one of the clan's own towns or castles, and takes soldiers from its garrison, which always keeps at least half its men (and never fewer than 40).
 - **Influence:** **30** at relation 0 with its head, 0.3 less per point of relation (0.3 more per point below 0), between **10 and 50**. For example 15 at relation +50, 39 at −30. Paid only if the clan accepts. The feud adds its own 20 influence on top.
@@ -238,7 +238,7 @@ In the settings file (see [Settings](../settings.md)):
 - `RealmAffairFamine`: hunger in a town.
 - `RealmAffairClanFeud`: the feud between two clans.
 - `RealmAffairRealmWorks`: the work of the kingdom.
-- `RealmAffairEnemies`: the enemies of the crown.
+- `RealmAffairEnemies`: the enemies of the kingdom.
 - `RealmRescueRuler`: no rescue of your captured ruler is asked of you as a vassal.
 - `AffairDelegationEnabled`: no sending companions, kin or clans. Only the affairs' own answers.
 - `CourtChargeEnabled`: holding an office for an AI ruler does not turn its affairs into the ruler's charge.

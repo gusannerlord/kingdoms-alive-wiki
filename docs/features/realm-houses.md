@@ -8,7 +8,7 @@ This follows a civil war the crown wins outright, or one it ends with a peace th
 
 ### The leader of the rising
 
-The head of the clan that led the plot is **put to death**. An AI ruler nearly always does it. A merciful one may spare the life. If you are the ruler, a window asks you: *"Put him to death"* or *"Spare his life"*. The sentence is carried out once the leader is in the crown's hands or free in the kingdom, never in the middle of a battle, and wherever you happen to be. If he flees abroad with his clan, or it cannot be carried out before his clan's traitor mark runs out, the sentence lapses. A death by the kingdom's sentence does not start a blood feud.
+The head of the clan that led the plot is **put to death**. An AI ruler nearly always does it. A merciful one may spare the life. If you are the ruler, a window asks you: *"Put him to death"* or *"Spare his life"* (or *her*). The sentence is carried out once the leader is in the crown's hands or free in the kingdom, never in the middle of a battle, and wherever you happen to be. If he flees abroad with his clan, or it cannot be carried out before his clan's traitor mark runs out, the sentence lapses. A death by the kingdom's sentence does not start a blood feud.
 
 **The sentence comes before the judgment of his clan.** While it stands, his clan can only be pardoned, and a pardon lifts the sentence. Any other judgment waits until the sentence is carried out, lifted or lapses. The same goes for the clan the rising would have crowned, if it was not the leader's: it is judged right after it, and as hard, though its head is not condemned.
 

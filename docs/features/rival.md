@@ -162,7 +162,7 @@ Your journal lists who can do it now and where they are, and the map marks them.
 
 **The chance.** The mediator tells you the chance before you agree. It starts at **35%**, goes up with the mediator's relation with you and with the leader of your rival's clan (1% for every 2 points) and with the mediator's Charm (1% for every 10 points). It is never under 15% nor over 85%.
 
-**The price.** A ruler or lord of your own kingdom asks for **30 influence**, and a priest for a small offering. Anyone else asks for nothing. You pay whatever the answer is.
+**The price.** The ruler of your rival's kingdom, or the lord your rival's clan answers to, asks for **30 influence** if he is of your own kingdom. A priest asks for a small offering. Anyone else asks for nothing. You pay whatever the answer is.
 
 **The answer** comes in **3 to 5 days**. If your rival agrees, you have **10 days** to accept the terms:
 
@@ -173,7 +173,7 @@ Your journal lists who can do it now and where they are, and the map marks them.
 | Someone who would refuse any amends | A [duel until one yields](#until-one-yields) |
 | Anyone, if blood has been spilled between your clans | The **whole** price in gold |
 
-**The truce.** While the mediator is at work, and while the offer stands, your rival takes no new step against you. If you attack or kill your rival or anyone of their clan in that time, or start a war with their side, you lose **10 relation** with the mediator and **10 renown**, and the offer is gone.
+**The truce.** While the mediator is at work, and while the offer stands, your rival takes no new step against you. If you attack or kill your rival or anyone of their clan in that time, or start a war with their side, you lose **10 relation** with the mediator and **10 renown**, and the offer is gone. Men already sent after you, or a challenge already made, still come.
 
 - You can have one mediator at a time, and each person can try only once in a rivalry.
 - If you or your rival are taken prisoner, the answer waits, and so do the days you have to accept.

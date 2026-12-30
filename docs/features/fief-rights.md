@@ -27,9 +27,9 @@ A right is either **firm** or **weak**.
 
 A clan that sells a fief in a trade gives up its claim to it, any older claim it had to that fief included. A fief given up in the terms of a peace is different: it still leaves a firm claim. A clan that gives a fief away, leaves its kingdom, or dies out keeps no right to it. Nor does a clan whose fief is taken by the judgment of a beaten rising or by a sentence of the assembly.
 
-## No old claims at the start {#old-claims-of-a-line}
+## Claims at the start {#old-claims-of-a-line}
 
-A campaign starts with no claims dealt out: every clan holds what it holds, and the only rights are the ones the campaign itself makes, for the AI as for you. Every claim in the kingdom has a story you can follow.
+Within a kingdom, a campaign starts with no claims dealt out: every clan holds what it holds, and the only rights are the ones the campaign itself makes, for the AI as for you. Between some neighboring kingdoms a clan starts with a firm claim to a town or castle on the border, as an old quarrel: see [Claims at the start of a campaign](war-and-peace.md#claims-at-the-start-of-a-campaign). Such a claim is never forgotten: it is weak once the head who held it dies, and it stays. Every claim in the kingdom has a story you can follow.
 
 ## A claim by marriage
 

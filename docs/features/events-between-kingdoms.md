@@ -6,7 +6,7 @@ Neighboring kingdoms that are not at war have things happen between them: a catt
 
 ## Tension { #tension }
 
-Every pair of kingdoms has a **tension** that only recent incidents move. It starts at nothing. In the game you see it as **grievances** (out of 100: incidents that push toward war) or **goodwill** (out of 100: incidents that hold war back), or **"no lasting mark"** when there is hardly any either way. It is only one of the things weighed when war is talked of: the rulers' relation, lost lands and the balance of strength count apart.
+Every pair of kingdoms has a **tension** that only recent incidents move. It starts at nothing. In the game you see it as grievances (incidents that push toward war: *"some ill feeling"*, *"open resentment"* or *"bitter grievances"*) or goodwill (incidents that hold war back: *"a little goodwill"*, *"real goodwill"* or *"deep goodwill"*), or **"no lasting mark"** when there is hardly any either way. The answers you can give also show it out of 100. It is only one of the things weighed when war is talked of: the rulers' relation, lost lands and the balance of strength count apart.
 
 - Grievances raise it, courtesies lower it.
 - It fades on its own, slowly: an old grievance counts for less and less, and in the end for nothing.
@@ -78,13 +78,13 @@ However the two rulers answer, one event never moves the tension much beyond its
 
 When an event involves the kingdom you rule or serve, the game's own event window opens with the story, where things now stand, and up to three choices. As a mercenary you are only told.
 
-The window says, for example, *"Your steward reckons that the recent incidents between your kingdom and the Vlandians have left grievances 42/100, and that they lean the kingdom considerably toward war."* ("a little", "considerably" or "heavily"), and reminds you that this is only one of the things weighed when war is talked of.
+The window says, for example, *"Your steward thinks that the recent incidents between your kingdom and the Vlandians have left open resentment, and that they push the kingdom considerably toward war."* ("a little", "considerably" or "heavily"), and reminds you that this is only one of the things weighed when war is talked of.
 
 **As ruler** you answer instead of your kingdom's AI, and your answer weighs a lot: it moves the tension by most of what the event moved it, once more.
 
 | Choice | Grievance | Courtesy | Cost (small / medium / large event) |
 |---|---|---|---|
-| Toward war | "Make the (kingdom) answer for it, loudly." | "Receive it coldly: the {realm} want something." | Lose 2 / 5 / 10 relation with their ruler |
+| Toward war | "Make the {realm} answer for it, loudly." | "Receive it coldly: the {realm} want something." | Lose 2 / 5 / 10 relation with their ruler |
 | Neither | "Let it take its course." | "Let it take its course." | Nothing |
 | Toward peace | "Send {ruler} a gift and a soft word, and let it rest." | "Answer in kind, and send {ruler} a gift of your own." | Send 5,000 / 15,000 / 40,000 denars to their ruler |
 
@@ -96,11 +96,11 @@ The window says, for example, *"Your steward reckons that the recent incidents b
 | Neither | "Let it take its course." | "Let it take its course." | Nothing |
 | Toward peace | "Use your credit at court to have it settled quietly." | "Use your credit at court to see the gesture returned." | 15 / 40 / 100 influence |
 
-Hovering over a choice shows the cost and where things will stand afterwards, such as *"Recent incidents with the Vlandians afterwards"*, with the grievances or goodwill out of 100 before and after (*"from grievances 42/100 to grievances 68/100"*), or *"unchanged"* or *"barely moved"*. The outcome and the news of an event say the same. If you cannot pay the full cost, you pay all you have and the effect is smaller in proportion.
+Hovering over a choice shows the cost and where things will stand afterwards, such as *"Recent incidents with the Vlandians afterwards"*, with the grievances or goodwill in words and out of 100, before and after (*"bitter grievances (from grievances 42/100 to grievances 68/100)"*), or *"unchanged"* or *"barely moved"*. The outcome says the same. If you cannot pay the full cost, you pay all you have and the effect is smaller in proportion.
 
 A choice that would change nothing is not offered: if the grievances or the goodwill are already at 100 that way, or you have no gold (as ruler, toward peace) or no influence (as a vassal) to pay with. If neither paid choice would change anything, no window opens. You only get the message.
 
-After a window, the next one waits a good while (an event that only brings a message does not start this wait). Events of your kingdom in between still happen, and you get a message such as *"... Recent incidents with the Sturgians: grievances 42/100."* If the window cannot open soon (for example because you are in a long battle), the event takes its course without you.
+After a window, the next one waits a good while (an event that only brings a message does not start this wait). Events of your kingdom in between still happen, and you get a message such as *"... Recent incidents with the Sturgians: open resentment."* If the window cannot open soon (for example because you are in a long battle), the event takes its course without you.
 
 !!! tip
     As ruler, a cheap way to keep a strong neighbor off your back is to smooth over the small incidents. A gift of 5,000 denars to their ruler can undo most of a cattle raid.

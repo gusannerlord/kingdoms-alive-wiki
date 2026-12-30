@@ -11,7 +11,7 @@ When you talk to a lord, they may open the conversation with a memory of you, in
 - **Not at a first meeting**, not while they are your prisoner, and never from members of your own clan.
 - **After a lord brings up a memory, they stay quiet for most of a day.** Two conversations in a row will not both open with the past.
 - **Small things are said once.** A memory that lasts two months or less comes up only the first time it fits.
-- **Big things come back.** A memory that lasts longer can come up again, but not within 20 days of the last time, and even then only about one conversation in three. A lord who brings it up again uses different words ("I still owe you for that day...").
+- **Big things come back.** A memory that lasts longer can come up again, but not within 20 days of the last time, and even then only about one conversation in three. A lord who brings it up again uses different words ("I still owe you for freeing me...").
 - **Fresher, weightier memories come first.** A memory past half its life weighs a little less.
 
 !!! note
@@ -54,7 +54,7 @@ Only lords who took part remember a battle, and only lords of a kingdom at war w
 
 ## What they say
 
-There are about 250 lines. A lord's character changes what they say: honor, mercy, valor, generosity, cunning, and whether they like you or not. Some examples:
+There are about 400 lines. A lord's character changes what they say: honor, mercy, valor, generosity, cunning, and whether they like you or not. Some examples:
 
 - A **friendly** lord you beat in a tournament: *"I still laugh about {place}. One moment I thought I had won, the next I was lying on my back and you were still on your feet. Well fought, my friend."*
 - A **cunning** one: *"I have been thinking about how you beat me at {place}. You leave your left side open after a feint. You won't beat me twice."*

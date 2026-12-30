@@ -29,10 +29,10 @@ Every town has a priest of its people's faith: a Father or Mother of the churche
 - Most priests are men. The churches keep their altars almost wholly for men. The older faiths have their seeresses, druidesses and shamans, though fewer than their men.
 - They greet you by your faith and their own character: warmly, sternly, shrewdly or coldly.
 - **Tell me about your faith**: the story of their gods, in their own voice.
-- **What does your faith ask**: the two virtues their faith holds dear, and the deeds it weighs.
-- **Is there some service I could do**: the priest's own tasks (see below).
-- **An offering**: give to the faith, once a season (and once more at each festival).
-- **Taking up their faith**: if you do not (see below).
+- **What does your faith ask of those who keep it?**: the two virtues their faith holds dear, and the deeds it weighs.
+- **Is there a task I could do for {temple}?**: the priest's own tasks (see below).
+- **I want to make an offering.**: give to the faith, once a season (and once more at each festival).
+- **I want to take up your faith.**: if you do not (see below).
 - **Their recruits are for the most devout.** A priest gives men to no lord and to no garrison, and to you only once you are *a pillar* of their faith. Until then they are not among those you can recruit from. Once you are, a priest is like any other notable: how many of their warriors they trust you with depends on your friendship with them.
 
 ### Warriors of the faith
@@ -87,8 +87,8 @@ Each faith holds one great festival a year, always at the same time of year, in 
 
 - The lords of that faith ride to it from every kingdom that is not at war with the town's owner, unless their own wars keep them too far away. The lords of different kingdoms who pray together leave as friends more often, and their kingdoms think a little better of each other: the three empires meet at Diathma.
 - If the holy town is in the hands of another faith, the festival is held **in exile** in a town of the faithful, and every prayer ends with the same plea.
-- **If it is your faith**, word comes a few days before and a quest log entry marks the town. There, **Join the festival**: keep the rites day by day, make an offering, speak with the priest. Each day you keep raises your standing and wins the lords of your faith who are there, the more so the better the faithful think of you. When it ends you take home its **blessing**. The quest log entry tells you beforehand which blessing the festival gives. When it ends, it tells you where you now stand among the faithful, which lords you prayed beside, and what the blessing does and how long it stays with you (half a year).
-- **If it is not**, you may **Watch the festival** from the edge of the crowd.
+- **If it is your faith**, word comes a few days before and a quest log entry marks the town. There, **Join {festival}**: keep the rites day by day, make an offering, speak with the priest. Each day you keep raises your standing and wins the lords of your faith who are there, the more so the better the faithful think of you. When it ends you take home its **blessing**. The quest log entry tells you beforehand which blessing the festival gives. When it ends, it tells you where you now stand among the faithful, which lords you prayed beside, and what the blessing does and how long it stays with you (half a year).
+- **If it is not**, you may **Watch {festival}** from the edge of the crowd.
 
 ### The festival in the square {#the-festival-in-the-square}
 
@@ -119,7 +119,7 @@ Every autumn the Aserai keep the sacred months, as the clans of Asera's sons hav
 Each festival gives the blessing of its faith, for half a year:
 
 - **of valor** (the Church of Paravenos and the Gods of the North): your men's morale is higher.
-- **of mending** (the Imperial Church and the Old Ways): your company heals faster.
+- **of healing** (the Imperial Church and the Old Ways): your company heals faster.
 - **of the road** (the Forest Gods, the Faith of the Sacred Months and the Sky Father): your company marches faster.
 
 You carry one blessing at a time.
@@ -177,6 +177,6 @@ See [War and peace](war-and-peace.md).
 
 ## Settings
 
-Everything is under **Faiths** in the mod's options, one switch for each part: priests, festivals (and, apart, the festival in the square), the sacred months, blessings, changing faith, and faith among the lords. See [Settings](../settings.md#faiths).
+The main switch is **Faiths** in Mod Options. Each part has its own switch in the settings file: priests, festivals (and, apart, the festival in the square), the sacred months, blessings, changing faith, and faith among the lords. See [Settings](../settings.md#faiths).
 
 Faith in the wars between kingdoms: set `WarHolyCityEnabled` (the holy city) or `WarFaithLandEnabled` (lands of the ruler's faith) to `false`.

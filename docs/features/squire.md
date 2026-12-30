@@ -100,7 +100,7 @@ The drill waits the same way while its castle or town is besieged.
 
 Whenever your lord **raises an army or joins one**, a messenger tells you at once and a journal entry **"To arms: {lord}'s army"** opens. Join it within **2 to 8 days** (depending on the ride): speak with your lord (*"I have come to ride at your side, as you asked."*) or with the army's leader. If the army is laying a siege, ride into its siege camp and you fall in with it. If it holds a besieged place, break in and choose **"Fall in with the army"** within the walls. While the army is at sea, shut up behind walls you are outside of, or in a battle, the days to join it do not run. Then stay until it breaks up.
 
-- Riding it out (at least **half a day**) counts as an **task done ({task})**.
+- Riding it out (at least **half a day**) counts as an errand done (*"Task done ({task})."* in the journal).
 - Leaving before it breaks up is **desertion**, unless you were captured, the army fell apart, or there were no ships for you to cross.
 - No other errands come meanwhile, and one under way may go undone without blame.
 
@@ -115,7 +115,7 @@ Reach them in time (in their raid, their siege camp, their battle, or riding bes
 A squire rides where his lord rides, but his oath was sworn in the service of a kingdom:
 
 - **Into a feud.** When your lord's clan rides out in a [feud](factions.md#when-a-reckoning-takes-up-arms-feuds-between-houses), you ride with him in its army until the feud is done, and come home with him. You are never marked as a traitor or a felon for it.
-- **Into a rising.** When your lord's clan rises against the crown in a [civil war](civil-war.md), or [breaks with it](realm-houses.md#a-house-that-breaks-with-its-realm) and so rises in one, a messenger brings word: **"I ride with {lord}"** or **"I stay in the service of {kingdom}"**, or **"Let me look into it first"** to answer later. Ride, and you stand at his side until it is settled (if it ends in two kingdoms, you are still his squire in the new one). Stay, and your oath as his squire ends, without ill will on either side. Spurs he had spoken for are lost with it. If he has already made you a knight, that stands whatever you choose: stay, and the crown still awaits your oath. Ride, and your oath waits until the rising is settled.
+- **Into a rising.** When your lord's clan rises against the crown in a [civil war](civil-war.md), or [breaks with it](realm-houses.md#a-house-that-breaks-with-its-realm) and so rises in one, a messenger brings word: **"I ride with him"** (or *her*) or **"I stay with the crown"**, or **"Let me look into it first"** to answer later. Ride, and you stand at his side until it is settled (if it ends in two kingdoms, you are still his squire in the new one). Stay, and your oath as his squire ends, without ill will on either side. Spurs he had spoken for are lost with it. If he has already made you a knight, that stands whatever you choose: stay, and the crown still awaits your oath. Ride, and your oath waits until the rising is settled.
 - **Out of the kingdom for good.** If your lord's clan leaves the kingdom altogether (banished, gone over to another kingdom, or simply leaving), your oath as his squire ends there, with no blame.
 
 ### When your lord fights without you
