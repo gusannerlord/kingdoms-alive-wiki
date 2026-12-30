@@ -11,8 +11,8 @@ Turned on, the same rules hold for you, the lords of the AI and the garrisons al
 
 You recruit as in the base game, from the notables of villages and towns, with the game's own recruit screen. What changes is how many men come forward, and who may take them.
 
-- **A rich place sends more.** A crowded, thriving village finds new volunteers faster than a thinly peopled one; a prosperous town faster than a poor one. The recruit screen says so under its title, in words: *"The village is thinly peopled; few young men are left to take up arms."*, *"The town thrives, and there is never a lack of men looking for a soldier's pay."*
-- **War stops it.** A village being raided, or burnt and not yet rebuilt, gives no new men, and neither does a town under siege. Those already waiting stay. The screen tells you why: *"Raiders are in the fields; no man will leave his family to come forward now."*
+- **A rich place sends more.** A crowded, thriving village finds new volunteers faster than a thinly peopled one. A prosperous town faster than a poor one. The recruit screen says so under its title, in words: *"The village has few people, and few young men are left to take up arms."*, *"The town thrives, and there is never a lack of men looking for a soldier's pay."*
+- **War stops it.** A village being raided, or burnt and not yet rebuilt, gives no new men, and neither does a town under siege. Those already waiting stay. The screen tells you why: *"Raiders are in the fields. No man will leave his family to join now."*
 - **No veterans wait at the well.** A man waiting with a notable grows a little more seasoned the longer he waits, as in the base game, but never into a veteran. The higher ranks are earned in your service.
 - **Castles have men too.** Every castle now keeps a muster of its own (see [The castle's muster](#the-castles-muster)).
 
@@ -30,18 +30,18 @@ The men of a land owe their service to its lord.
 
 **Who is the lord of the land:**
 
-- A village is its landed knight's, if one holds it (see [Landed knights](landed-knights.md)); otherwise it is the land of the house that holds its town or castle.
-- A town or a castle is the land of the house that holds it.
+- A village is its landed knight's, if one holds it (see [Landed knights](landed-knights.md)). Otherwise it is the land of the clan that holds its town or castle.
+- A town or a castle is the land of the clan that holds it.
 
 **On your own lands**, you may take every man the notables there offer. So may your garrisons, and the landed knights sworn to you, in your lands. Even the best of them are yours: the young nobles (see [Young nobles](#young-nobles)) are kept for you.
 
-**On anyone else's lands** you are an outsider, and so is everyone else: a lord of another realm, a sellsword, a house with no land there, and also the ruler and the great lords, outside their own fiefs. A duke's or a count's vassals hold their lands for him, but the men of those lands answer first to the vassal. An outsider:
+**On anyone else's lands** you are an outsider, and so is everyone else: a lord of another kingdom, a mercenary, a clan with no land there, and also the ruler and the great lords, outside their own fiefs. A duke's or a count's vassals hold their lands for him, but the men of those lands answer first to the vassal. An outsider:
 
-- takes only the two cheapest of each notable's men, however much the notable likes him;
-- never takes the young nobles waiting there: *"The well-born I keep for {lord}, their lord."*;
-- pays a **fee for the right of levy** on top of the price, to the head of the lord's house. It shows on the recruit screen as **"The right of levy"**, and you are told what you paid: *"You paid ... to ...'s steward for the right to raise men in ..."*.
+- takes only the two cheapest of each notable's men, however much the notable likes him.
+- never takes the young nobles waiting there: *"Nobles I keep for {lord}, their lord."*.
+- pays a **fee for the right of levy** on top of the price, to the head of the lord's clan. It shows on the recruit screen as **"The right of levy"**, and you are told what you paid: *"You paid ... denars to ...'s steward for the right to recruit men in ...."*.
 
-When others raise men on your lands, the fee comes to you: *"... raised ... men on your lands and paid ... for the right."*
+When others raise men on your lands, the fee comes to you: *"... recruited ... men on your lands and paid ... for the right."*
 
 The notables say it in their own words when a man is closed to you: *"These men owe service to {lord}. Their lord's own retinue comes first."*
 
@@ -56,11 +56,11 @@ The notables say it in their own words when a man is closed to you: *"These men 
 - **Engineering Guilds**: as governor, +1 prosperity a day in the town or castle governed.
 - **Artisan Community**: the fee for the right of levy you pay is cut by half.
 
-**Serving for pay.** While your house serves a realm as mercenaries, you may take one more of each notable's men than other outsiders, in the lands of the realm that pays you.
+**Serving for pay.** While your clan serves a kingdom as mercenaries, you may take one more of each notable's men than other outsiders, in the lands of the kingdom that pays you.
 
 ## Conquered lands { #conquered-lands }
 
-A people does not take up arms for its conquerors overnight. When a town or castle passes to another realm, by siege or at the peace table, and its people differ from that realm in culture or in faith (the realm's culture, and its ruling house's faith), it and its villages give that realm no men at all for a while:
+A people does not take up arms for its conquerors overnight. When a town or castle passes to another kingdom, by siege or at the peace table, and its people differ from that kingdom in culture or in faith (the kingdom's culture, and its ruling clan's faith), it and its villages give that kingdom no men at all for a while:
 
 | Its people differ in | No men for | Back up to the most it will give by |
 |---|---|---|
@@ -69,15 +69,15 @@ A people does not take up arms for its conquerors overnight. When a town or cast
 
 After that the men come back one by one, a notable's first place opening first, up to a ceiling for as long as they still differ: four fifths of the men while one differs, three fifths while both do. Only once the place has taken up its rulers' [ways](faith-and-ways.md) does it give them all again (if fiefs are set never to change their ways, it gives all of them once its days of recovery are over). When what differs changes, the ceiling moves over 30 days.
 
-- It binds whoever serves the realm that holds the place: its lords, its garrisons and you alike, the castle's muster too. The priests of the faiths and the sheriffs of the writ keep their own men.
-- A realm retaking land of its own culture and faith pays nothing. A fief granted within a realm, or changing hands between the two sides of a civil war or a feud, starts nothing; a town that rises and takes itself back is its own people's again.
-- The recruit screen says why, in the folk's words: *"The folk of Pravend still call your realm foreigners and conquerors, and not one of their sons will take its coin yet."* When you take such a place, and when the people of one of yours come round to your rule, you are told.
+- It binds whoever serves the kingdom that holds the place: its lords, its garrisons and you alike, the castle's muster too. The priests of the faiths and the sheriffs of the writ keep their own men.
+- A kingdom retaking land of its own culture and faith pays nothing. A fief granted within a kingdom, or changing hands between the two sides of a civil war or a feud, starts nothing. A town that rises and takes itself back is its own people's again.
+- The recruit screen says why, in the folk's words: *"The people of {place} still call your people foreigners and conquerors, and none of their sons will join you yet."* When you take such a place, and when the people of one of yours come round to your rule, you are told.
 
 It has its own switch, but needs recruitment by the land on.
 
 ## The castle's muster
 
-Every castle has a **keeper of its muster**, a notable of the castle's people with the title his people give the office: the **Castellan** in Vlandia, the **Kastrophylax** in the Empire, the **Voivode** in Sturgia, the **Penteulu** in Battania, the **Darughachi** among the Khuzait, the **Qa'id** among the Aserai and the **Lendmann** among the Nords. You can speak with him: *"What does the keeper of a castle's muster do?"*, *"Are there men to be had?"*
+Every castle has a **keeper of its muster**, a notable of the castle's people with the title his people give the office: the **Castellan** in Vlandia, the **Kastrophylax** in the Empire, the **Voivode** in Sturgia, the **Penteulu** in Battania, the **Darughachi** among the Khuzait, the **Qa'id** among the Aserai and the **Lendmann** among the Nords. You can speak with him: *"What does the keeper of a castle's muster do?"*, *"Are there any men to recruit?"*
 
 Use **"Recruit troops at the castle's muster"** in the castle's menu. The young men of the castle's villages come to his yard and he drills them:
 
@@ -88,7 +88,7 @@ Use **"Recruit troops at the castle's muster"** in the castle's menu. The young 
 
 ## Young nobles
 
-The game's noble troops, the knights and well-born riders of each realm, come from fewer and truer places:
+The game's noble troops, the knights and well-born riders of each kingdom, come from fewer and truer places:
 
 - **The knights' manors in the villages**, around castles and around towns alike: a rural notable now and then has a young noble among his men, never too many waiting in one village at a time.
 - **The castles' musters**, in the keeper's dearer places.
@@ -99,30 +99,30 @@ A young noble waits for the lord of the land: an outsider cannot take him (excep
 ## Garrisons
 
 - A garrison raises its own men on its lord's lands with his right, and takes the young nobles waiting there before the common men.
-- A garrison that raises men on another lord's lands pays him the fee. When yours do, you hear of it: *"Your garrisons paid ... to ... for the right to raise men on his lands."*
+- A garrison that raises men on another lord's lands pays him the fee. When yours do, you hear of it: *"Your garrisons paid ... denars to ... for the right to recruit men on his lands."*
 - A lord taking men from his garrison takes its nobles first.
 - A garrison's men who can rise one way or another go either way, so a town or castle ends up with a mix of troops, not all of one kind. Lords keep the base game's choice.
-- A lord of the AI who comes to a town or castle of his own takes the knights of its garrison and leaves as many of his common soldiers in their place, so his host carries the best men and the walls keep their numbers. Your own garrisons are left to you: swap them yourself at the garrison screen.
+- A lord of the AI who comes to a town or castle of his own takes the knights of its garrison and leaves as many of his common soldiers in their place, so his army carries the best men and the walls keep their numbers. Your own garrisons are left to you: swap them yourself at the garrison screen.
 
 ## Wages and rising in rank
 
-Every soldier who is not a hero is paid by his rank, and the higher the rank, the steeper the pay: hardly more than in the base game for the youngest, far more for veterans and elite troops. The same goes for rising in rank: every soldier needs more battles, and more gold, to rise, a little more at first and much more for the highest ranks. The gold shows in the upgrade's breakdown as **"Arms and harness of a higher rank"**. Veterans and elite men stay few, and dear.
+Every soldier who is not a hero is paid by his rank, and the higher the rank, the steeper the pay: hardly more than in the base game for the youngest, far more for veterans and elite troops. The same goes for rising in rank: every soldier needs more battles, and more gold, to rise, a little more at first and much more for the highest ranks. The gold shows in the upgrade's breakdown as **"Gear of a higher tier"**. Veterans and elite men stay few, and dear.
 
 By kind of soldier:
 
 - **Regulars, nobles, militia and the rest**: the pay of their rank.
-- **Swords for hire** (the taverns' sellswords, caravan guards, the [Unsworn](mercenary-contracts.md#the-unsworn-troop-tree)) ask somewhat more than a regular of their rank, the same rate as the [companies for hire](free-companies.md#what-it-costs).
+- **Mercenaries for hire** (the taverns' mercenaries, caravan guards, the [Unsworn](mercenary-contracts.md#the-unsworn-troop-tree)) ask somewhat more than a regular of their rank, the same rate as the [companies for hire](free-companies.md#what-it-costs).
 - **The warriors of a faith** ask less: they fight for their god, not for coin.
 - **The writ's manhunters** ask what a regular of their rank asks.
 
-Garrisons pay their full wages, as a party in the field does. The AI's houses keep their garrisons a little larger than in the base game, and pay them the new wages.
+Garrisons pay their full wages, as a party in the field does. The AI's clans keep their garrisons a little larger than in the base game, and pay them the new wages.
 
 ## Men going home
 
 Men do not vanish when they leave the ranks.
 
-- **Men you let go** in the party screen take the road home: *"The men you let go take the road home to their villages."* What they cost their villages in hearths comes back over the next days (**"Men home from war"**), and the village's notables think a little better of you.
-- **A host of the AI breaking up** in the field sends its men home the same way. One that breaks up at a town or castle leaves them in the garrison instead.
+- **Men you let go** in the party screen take the road home: *"The men you dismissed go home to their villages."* What they cost their villages in hearths comes back over the next days (**"Men home from war"**), and the village's notables think a little better of you.
+- **An army of the AI breaking up** in the field sends its men home the same way. One that breaks up at a town or castle leaves them in the garrison instead.
 - **Deserters** go home too, though nobody is thanked for them.
 
 Each party remembers how many of its men came from each village or castle, and when men fall, are taken or rise into another troop, the count goes down evenly across those villages. Men only go home to a village that is not at war with whoever let them go, and that has not been burnt. Men raised in a town do not give its prosperity back.
@@ -132,7 +132,7 @@ Each party remembers how many of its men came from each village or castle, and w
 The lords of the AI live by the same rules: the same right of levy, the same fees, the same hearths lost and the same wages.
 
 - **They prefer their own lands.** A lord short of men would rather raise them in his own villages and castles, where the best men are his, when they are not far out of his way, and above all at his own castles and their villages, where his knights wait. On his own lands he takes the young nobles first, if his purse allows.
-- **Sellsword houses serving a realm** keep raising men of their own on the march, as they do when free, while under half strength, and, if they can pay them, hire tavern sellswords up to four fifths. At any strength they raise villagers as any lord, and in the lands of the realm that pays them a little more of each notable's men than other outsiders, as your house does while it serves for pay.
+- **Mercenary clans serving a kingdom** keep raising men of their own on the march, as they do when free, while under half strength, and, if they can pay them, hire tavern mercenaries up to four fifths. At any strength they raise villagers as any lord, and in the lands of the kingdom that pays them a little more of each notable's men than other outsiders, as your clan does while it serves for pay.
 - **Garrisons and lords** swap knights and commons as described above.
 
 ## Turn it off

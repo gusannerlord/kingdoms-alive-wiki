@@ -12,7 +12,7 @@ Now and then a companion riding with you speaks up: word has reached them of som
 
 The companion must be riding in your own party, unhurt and not busy with a quest. A companion who is your champion in a pending duel does not ask.
 
-They only speak up while you are travelling on the map: not inside a town, castle or village, at sea, in a battle or siege, or in the middle of another conversation or event window.
+They only speak up while you are traveling on the map: not inside a town, castle or village, at sea, in a battle or siege, or in the middle of another conversation or event window.
 
 Only healthy soldiers of **tier 2 or higher** count, and only they can go. Heroes, recruits of tier 1 and troops lent to you by a quest are left out. A companion never asks for more than **a third** of those soldiers, and always leaves you at least **10** of them. A small company early in the campaign is asked for a handful of men, or not asked at all: the smallest errand needs about 14 such soldiers in your party, the largest about 31.
 
@@ -33,7 +33,7 @@ While they are away, the companion and their men are gone from your party.
 
 ## In your quest log
 
-When a companion leaves, the quest log gets an entry with the errand's name (for example *"Outlaws above {Companion}'s village"* or *"Buried plunder"*), who went, with how many men, and a **Return Days** bar that fills up until their return. It closes by itself when they come back, with the same news as the message.
+When a companion leaves, the quest log gets an entry with the errand's name (for example *"Bandits near {Companion}'s village"* or *"Buried plunder"*), who went, with how many men, and a **Return Days** bar that fills up until their return. It closes by itself when they come back, with the same news as the message.
 
 ## The six errands
 
@@ -57,7 +57,7 @@ The men asked for are a share of your healthy soldiers of tier 2 or higher, with
 
 ## When it goes wrong
 
-The chance in the table is for when you give all the men asked for. The fewer you give, the likelier it goes wrong and the heavier the losses: with half the men the chance is **doubled** and losses are **1.5 times** as heavy; with only a man or two, close to **three times** as likely, with losses close to **twice** as heavy.
+The chance in the table is for when you give all the men asked for. The fewer you give, the likelier it goes wrong and the heavier the losses: with half the men the chance is **doubled** and losses are **1.5 times** as heavy. With only a man or two, close to **three times** as likely, with losses close to **twice** as heavy.
 
 When an errand goes wrong:
 
