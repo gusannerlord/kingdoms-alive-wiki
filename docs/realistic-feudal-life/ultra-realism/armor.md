@@ -3,7 +3,7 @@
 What armor, helmets, shields and horse armor cost between 1250 and 1360, and the price of every piece in the game.
 
 !!! note "Test version"
-    These are the figures of RFL Ultra Realism 0.1.0.10, a public test version. They may still change. [How to install it](index.md#how-to-install).
+    These are the figures of RFL Ultra Realism 0.1.0.33, a public test version. They may still change. [How to install it](index.md#how-to-install).
 
 *Cheap* and *best* are the lowest and highest ordinary purchases found, *ordinary* is the middle price, or the only one. A dash means there are too few prices to tell. An *estimate* is a price worked out from other prices, because no purchase of that object was found. [How the prices were found](index.md#how-the-prices-were-found).
 

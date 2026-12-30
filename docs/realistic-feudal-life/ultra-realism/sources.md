@@ -3,7 +3,7 @@
 Every work used for the prices and the wages, and what was taken from it. On the price pages, the page numbers open the scanned book at that page.
 
 !!! note "Test version"
-    These are the figures of RFL Ultra Realism 0.1.0.10, a public test version. They may still change. [How to install it](index.md#how-to-install).
+    These are the figures of RFL Ultra Realism 0.1.0.33, a public test version. They may still change. [How to install it](index.md#how-to-install).
 
 | Work | Year | What was taken from it |
 |---|---|---|

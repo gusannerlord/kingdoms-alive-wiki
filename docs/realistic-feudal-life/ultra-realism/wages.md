@@ -3,7 +3,7 @@
 What soldiers earned in a day between 1277 and 1374, and what troops are paid in the game.
 
 !!! note "Test version"
-    These are the figures of RFL Ultra Realism 0.1.0.10, a public test version. They may still change. [How to install it](index.md#how-to-install).
+    These are the figures of RFL Ultra Realism 0.1.0.33, a public test version. They may still change. [How to install it](index.md#how-to-install).
 
 All pay on this page is for one real day, unless it says otherwise. [How to read the prices](index.md#how-to-read-the-prices).
 
@@ -59,7 +59,20 @@ Pay for a day, by tier:
 - **The levy** costs nothing at home and is paid from the day it leaves. It is not paid either while it defends its own fief in a siege. Under Edward I men served unpaid in their own county, and were paid as soon as they left it (Morris, p. [94](https://archive.org/details/welshwarsofedwar00morr/page/n109)).
 - **Knights who owe service for their land** cost nothing at home or on the walls of their fief, and serve 20 days of the campaign map a year for free, about 86 real days. After that they are paid as other noble troops. Under Edward I the free service was shorter, 40 real days (Morris, p. [47](https://archive.org/details/welshwarsofedwar00morr/page/n62), [55](https://archive.org/details/welshwarsofedwar00morr/page/n70)).
 - **Companions** are paid as noble troops, by their level: from level 16 as a squire, from level 21 as a knight, and never less than a tier 2 noble troop. At war they always get the war bonus. Family members are paid the same in any other party of your clan, and nothing in yours.
+- **Veterans**, the old soldiers who look for a lord in a tavern after a peace, ask for a quarter of a year's wages in advance, 91 real days. They draw no more pay until those days are over.
 - **Sellswords** are paid as common troops of their tier. **Caravan guards** get a quarter more than that.
+
+## Your own pay as a guard
+
+You can earn wages yourself, as a guard in a town or with a caravan. [Town Guard and Caravan Guard](guard-jobs.md) explains both jobs.
+
+| Post | Town guard, for a night | Caravan guard, for a campaign day |
+|---|---|---|
+| First post | 8.7d | 1s 1d |
+| Second post | 1s 5d | 2s 2d |
+| Third post | 2s 2d | 3s 3d |
+
+A town guard starts at the pay of a tier 1 foot soldier, and a caravan guard at that of a tier 2 one.
 
 ## Some troops, in peace and at war
 
