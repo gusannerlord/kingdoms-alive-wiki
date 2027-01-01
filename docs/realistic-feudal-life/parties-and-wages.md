@@ -65,12 +65,14 @@ The lord of a town or castle pays for its patrols. To have one, choose **See to 
 
 ## Free companies { #free-companies }
 
-The nine [companies for hire](../features/free-companies.md) work as in Kingdoms Alive, with these numbers:
+There are fourteen [companies for hire](../features/free-companies.md), one with the troops of each minor clan of the base game, such as the Ghilman, the Skolderbroda or the Wolfskins. They work as in Kingdoms Alive, with these numbers:
 
 - **120 to 150 men** each, for 30, 40 or 50 days.
 - **Daily pay:** 1.25 times what a common soldier of the same tier costs.
 - **Advance payment:** 3 times what it would cost to recruit and train the same men, plus 10% of the price of their horses. It is the same for any length of contract. Haggling can cut 15%.
 - **Renewal:** 75% of the advance payment for the men left.
+
+To get back the nine companies with the mod's own troops, turn on **RFL mercenary troops** in the Mod Options. It applies when a game is started or loaded.
 
 ## Household lines { #household-lines }
 

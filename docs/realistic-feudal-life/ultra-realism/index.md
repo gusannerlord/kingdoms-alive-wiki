@@ -2,21 +2,23 @@
 
 RFL Ultra Realism is a separate module for Realistic Feudal Life in which everything costs what it cost in the Middle Ages, in pounds, shillings and pence.
 
-!!! note "Test version"
-    Version 0.1.0.33 is out as a public test. The figures on these pages are those of that version and may still change.
+!!! note "Version"
+    These pages describe version **1.9.0**. Ultra Realism has the same version number as Realistic Feudal Life, and both are updated together. Versions before 1.9.0 had numbers of their own, such as 0.1.0.68. The figures may still change.
 
 ## How to install
 
-You need game version **1.5.7** and **Realistic Feudal Life 1.6.3**. Ultra Realism stays off with any other version of Realistic Feudal Life. Both downloads are on the [Realistic Feudal Life Discord](https://discord.gg/QHscUYM9hv).
+You need game version **1.5.8** and **Realistic Feudal Life with the same version number** as Ultra Realism. With any other version, Ultra Realism stays off. Both are in the same place: see [How to get it](../index.md#how-to-get-it).
 
-1. Install Harmony (2.4.2) and UIExtenderEx (3.0.3), as for Realistic Feudal Life.
-2. Install Realistic Feudal Life 1.6.3 from the Discord.
+1. Install Harmony (2.4.3) and UIExtenderEx (3.0.3), as for Realistic Feudal Life.
+2. Install Realistic Feudal Life.
 3. Extract the RflUltraRealism zip into the "Modules" folder of the game.
 4. In the launcher, turn it on and place it below Realistic Feudal Life. It does not work with Kingdoms Alive.
-5. Start a **new campaign** with the game's **Fast Mode off**. A year then has 84 days. It stays off in a Fast Mode campaign, and does nothing in a campaign you had already started without it.
+5. Start a **new campaign**. It does nothing in a campaign you had already started without it.
 6. A window explains the money when the campaign begins. If you see it, Ultra Realism is on.
 
-Keep the module on for that campaign. Without it, prices and wages do not match the gold everyone has. The War Sails expansion is optional.
+Keep the module on for that campaign. Without it, prices and wages do not match the gold everyone has. The War Sails expansion (1.3.8) is optional. When you update, update both mods: your save keeps working.
+
+**Fast Mode.** You can play with the game's normal year of 84 days or with Fast Mode, whose year has 24. Wages, prices and income are the same for each day. Some things still count 84 days as a year, because they would be too short otherwise: the free service of knights, the wages the ruler pays, ransoms, building works, war aid and the contract of the town guard.
 
 ## What it changes
 
@@ -27,6 +29,7 @@ Keep the module on for that campaign. Without it, prices and wages do not match 
 - Put the mouse over an amount to see it in the denars of the base game. With Mod Configuration Menu you can also show all money as plain numbers.
 - Weapons, armor and horses sell for about 80% of their price in towns.
 - Wages follow the pay of the time, and nobles cost much more at war than in peace. See [Wages](wages.md).
+- Recruits cost the same as in the base game: 2s 7d at tier 1, 6s 7d at tier 2, 13s 2d at tier 3, £1 6s 4d at tier 4 and £2 12s 8d at tier 5. Horsemen cost no more than men on foot. An upgrade also costs the same as in the base game.
 - A companion costs the full price of his gear to hire, not half. A veteran also asks for a quarter of a year's wages in advance: about £12 to £15 in all for one on foot, and £17 to £25 for one with a horse.
 - Quests, tournaments, workshops and bounties pay by the same prices.
 - Forging a weapon takes more stamina the more the weapon is worth. The button shows how much.
@@ -49,22 +52,34 @@ Keep the module on for that campaign. Without it, prices and wages do not match 
 - Patrols are paid for too. Their men come from the garrison: one in three of it at most, and none above tier 3. You raise and dismiss yours from the lordship menu of the town or castle. No Guard House is needed, but with one the patrol is ready sooner.
 - A village has one estate for every 60 hearths, from 2 to 14. Two of them belong to the crown and are never sold. A clan can hold 4 estates for each clan tier.
 - A village estate yields from £66 to £111 a year, and a castle land from £83 to £138. An estate costs ten years of what it yields. Notables sell at that price. A clan may ask for double, or refuse.
+- The levy is a tenth larger than in Realistic Feudal Life alone. AI lords leave two fifths of it at home, not a fifth.
 - An estate held by another clan owes one man to the levy of the lord of the land.
-- Knights who owe service for their land serve 20 campaign days a year without pay. The days start again each year.
+- Knights who owe service for their land serve 20 campaign days of every 84 without pay.
 
 **Food**
 
 - A day on the campaign map stands for a little over four real days, and parties eat that much food in it.
-- AI lords buy food for 14 days on the way to a siege, or as much as they can carry. They do not begin one without food, and they lift it while they can still reach a market, unless the place is about to fall.
+- AI lords buy food for 17 days on the way to a siege, or as much as they can carry. They do not begin one without food, and they lift it while they can still reach a market, unless the place is about to fall.
 - AI lords leave food for 10 days in the market of a town for its people. You can buy it all.
+- **Supply caravans.** An army at a siege can ask a town of its side for food for about 10 more days. From 20 to 100 men of the garrison bring it, each with a mule. A free lord may escort them with his levy, and that lord may be you. The leader of the army pays, or the ruler if the leader commands armies for the kingdom. They can come by sea. Enemies can attack them, and if one is lost you can send for another. To ask for one, choose **Send for a supply caravan** in the camp of your siege.
 
 **War**
 
 - AI lords stay at their seat with a small retinue until an army calls them or they have a reason to ride out. They take their levy when they are called.
 - An army to attack another kingdom takes 10 days to gather, yours too. The lords who are called use those days to buy food. You pay the influence when you call them, and it is not given back if peace comes first. A lord who cannot ride on the day sends a captain with his men. An army to relieve a siege leaves at once, and so does any army in a war inside a kingdom.
 - Wars between kingdoms last longer. It takes one and a half times as many days before a long war pushes them to peace.
+- **The ruler pays half.** Once a lord has served 20 days of a year of 84 in the kingdom's armies, the ruler pays half of the wages of his party for each day more, while he has the money. It holds for you too, whether you are the lord or the ruler.
+- **Mercenary clans without a contract** wait in a town at peace with them and pay their men half. So does a free company of your own.
+- **Mercenary companies** ask in advance three times what it costs to raise their men. For 120 men on foot that is about £186.
 - Raiding a village takes half the time.
 - Loot comes from any piece a fallen man wore, with the same chance for each. In the game the expensive ones are rare. When you fight beside allies, your share of the battle lowers your loot once, not twice.
+
+**Sieges**
+
+- The attacker takes half as long again to build siege engines. The defender does not.
+- When the AI cannot storm any place on its border, its biggest army can **starve a town out**: it besieges the town until the food runs out. It needs one and a half times the strength of those inside.
+- In any siege, the militia goes hungry like the garrison. Once the food is gone, a tenth of them are wounded each day.
+- In battles you do not fight yourself, towns are 10% harder to storm than in Realistic Feudal Life alone, and castles 15%.
 
 **Sieges far from your border**
 

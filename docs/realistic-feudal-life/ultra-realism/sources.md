@@ -2,8 +2,8 @@
 
 Every work used for the prices and the wages, and what was taken from it. On the price pages, the page numbers open the scanned book at that page.
 
-!!! note "Test version"
-    These are the figures of RFL Ultra Realism 0.1.0.33, a public test version. They may still change. [How to install it](index.md#how-to-install).
+!!! note "Version"
+    These are the figures of RFL Ultra Realism 1.9.0. They may still change. [How to install it](index.md#how-to-install).
 
 | Work | Year | What was taken from it |
 |---|---|---|
@@ -24,6 +24,7 @@ Every work used for the prices and the wages, and what was taken from it. On the
 | **Herbert-Davies**<br>E. L. Herbert-Davies, [*The Warhorse in England Under Edward I and Edward II: 1272-1327 (doctoral thesis, University of Leeds)*](https://etheses.whiterose.ac.uk/id/eprint/35279/1/The%20Warhorse%20in%20England%20Under%20Edward%20I%20and%20Edward%20II%201272-1327%20.pdf) | 2024 | Values and prices of war horses, coursers and rounceys in England. |
 | **Ibn Battuta II (Gibb)**<br>Ibn Battuta, translated by H. A. R. Gibb, [*The Travels of Ibn Battuta, vol. II*](https://archive.org/details/the-travels-of-ibn-battuta-volume-2) | 1962 | The price of dates in Basra, about 1327. |
 | **Ibn Battuta IV**<br>Ibn Battuta, translated by C. Defrémery and B. R. Sanguinetti, [*Voyages d’Ibn Batoutah, vol. IV*](https://archive.org/details/voyagesdibnbato00sanggoog) | 1858 | Two riding camels bought in the Sahara in 1353. |
+| **Henry of Derby**<br>*Expeditions to Prussia and the Holy Land made by Henry Earl of Derby*, Camden Society, pp. 128-136 | 1894 | What the same people were paid on campaign and at home in 1390 and 1391. |
 | **Ingamells**<br>R. L. Ingamells, [*The Household Knights of Edward I, vol. II (doctoral thesis, Durham University)*](https://etheses.durham.ac.uk/id/eprint/1509) | 1992 | What a knight of the king’s household was paid for a year, and for a day of service. |
 | **Le Patourel**<br>H. E. J. Le Patourel, [*Documentary Evidence and the Medieval Pottery Industry (Medieval Archaeology 12)*](https://archaeologydataservice.ac.uk/catalogue/adsdata/arch-769-1/dissemination/pdf/vol12/12_101_126.pdf) | 1968 | What pots and jugs bought by the hundred cost in England, 1249-1344. |
 | **London Letter-Book G**<br>R. R. Sharpe (editor), [*Calendar of Letter-Books of the City of London: G, 1352-1374*](https://www.british-history.ac.uk/london-letter-books/volg/pp51-67) | 1905 | The legal price of ale in London in 1356. |

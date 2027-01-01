@@ -1,11 +1,11 @@
 # Town Guard and Caravan Guard
 
-Two jobs for a man with no kingdom and little money. They come with RFL Ultra Realism, and Realistic Feudal Life alone does not have them on.
+Two jobs for somebody with no kingdom and little money. They come with RFL Ultra Realism, and Realistic Feudal Life alone does not have them on.
 
-!!! note "Test version"
-    These are the rules of RFL Ultra Realism 0.1.0.33, a public test version. They may still change. [How to install it](index.md#how-to-install).
+!!! note "Version"
+    These are the rules of RFL Ultra Realism 1.9.0. They may still change. [How to install it](index.md#how-to-install).
 
-[How to read the prices](index.md#how-to-read-the-prices). A year has 84 days on the campaign map. You can hold only one of the two jobs at a time, and neither of them while you serve a kingdom, a lord or a mercenary company.
+[How to read the prices](index.md#how-to-read-the-prices). In both you rise by tiers, as in the other [careers](../careers.md). You can hold only one of the two jobs at a time, and neither of them while you serve a kingdom, a lord or a mercenary company.
 
 ## Town guard
 
@@ -21,22 +21,27 @@ Choose "Speak with the captain of the guard" in the menu of a town. You need:
 
 ### The watch
 
-- The contract is for half a year, 42 nights. You can renew it until 3 days after it ends.
+- The contract is for 42 nights. You can renew it until 3 days after it ends.
 - The watch goes from 21:00 to 05:00. Choose "Take your post for the night" in the town menu before midnight. By day you are free.
-- The guard lends you your gear. You return it at the end and pay for any missing piece.
+- At first the guard lends you your gear. You return it when you rise or leave, and pay for any missing piece. From Corporal on you wear your own.
 
-### Pay and posts
+### Pay and ranks
 
-The names of the posts change with the culture of the town. The owner of the town pays you. What he has no gold for is lost.
+The names of the ranks change with the culture of the town. The owner of the town pays you. What they have no gold for is lost.
 
-| Post | Pay for a night | What you need |
-|---|---|---|
-| Town guard | 8.7d | the trial |
-| Sergeant | 1s 5d | 1 contract finished, 6 events dealt with, body armor and a weapon of your own |
-| Captain | 2s 2d | 2 contracts finished as sergeant, 12 events as sergeant, relation 10 with the owner of the town |
+| Rank | Soldier on foot of | Pay for a night | What you need |
+|---|---|---|---|
+| Guard | tier 1 | 8.7d | the trial |
+| Corporal | tier 2 | 1s 1d | 1 contract, 6 events |
+| Sergeant | tier 3 | 1s 5d | 2 contracts, 12 events |
+| Lieutenant | tier 4 | 2s 2d | 2 contracts, 12 events |
+| Captain | tier 5 | 2s 10d | 2 contracts, 12 events, 10 relation with the owner of the town |
 
+- The contracts and events are those you do in the rank before.
+- To rise you choose the soldier you become and buy their gear, only the pieces you do not have. If you are short of gold, what you do while you save counts for the rank after.
+- When you become a sergeant, the owner of the town gives you £1 3s towards the gear.
 - Pay is double on a night with an event, and during a siege.
-- When you become sergeant, the owner of the town gives you £1 3s for your gear.
+- A new rank is paid from your next contract.
 
 ### Faults
 
@@ -45,7 +50,7 @@ The names of the posts change with the culture of the town. The owner of the tow
 | Missing a watch | 6 nights of pay |
 | Leaving your post early | 3 nights of pay |
 
-After three faults you are dismissed, and that town does not take you again for half a year.
+After three faults you are dismissed, and that town does not take you again for 42 days.
 
 ### Events
 
@@ -53,11 +58,19 @@ Something happens every 2 to 5 nights:
 
 - **Thugs** in the streets.
 - **An ambush** in the alleys.
-- **Armed mercenaries after curfew.** You can order their arrest, and three times in four they fight. They may offer a bribe of 2s 7d for each step of your post. An event settled with a bribe does not count for promotion.
+- **Armed mercenaries after curfew.** You can order their arrest, and three times in four they fight. They may offer a bribe: 2s 7d for a guard, half as much again for each rank above, and three times as much for a captain. An event settled with a bribe does not count for promotion.
 - **Dice in a tavern.** The players may run, fight or pay the fine.
 - **A banished man** to take to the gate. His friends almost always try to free him.
 
-Five men go with a guard, six with a sergeant and eight with a captain. A guard gives no orders, a sergeant commands the men, and a captain also chooses who goes. You can stay behind without a penalty, but then the event does not count.
+| Rank | Men with you | Your part |
+|---|---|---|
+| Guard | 5 | you give no orders |
+| Corporal | 5 | you give no orders |
+| Sergeant | 6 | you command them |
+| Lieutenant | 7 | you command them |
+| Captain | 8 | you command them and choose who goes |
+
+If you are knocked down but the watch wins, the event counts. You can stay behind without a penalty, but then it does not count.
 
 ### Sieges
 
@@ -69,7 +82,7 @@ If the town is besieged while you are in it, you defend it for double pay and ca
 
 Talk to a merchant whose caravan is in the town or about to arrive, and ask if he needs another guard. You need:
 
-- to go alone, with no soldiers, companions or prisoners, and with no more goods than you can carry
+- no more goods than you can carry without your soldiers
 - no kingdom and no land
 - a clan at war with nobody but outlaws
 - no crime in the kingdom of the town
@@ -77,6 +90,7 @@ Talk to a merchant whose caravan is in the town or about to arrive, and ask if h
 
 ### The contract
 
+- **Your own party waits for you.** Your soldiers, prisoners and ships wait until the contract ends, and then come back to you. Nobody can attack them, and you neither pay nor feed them. You choose whether your companions come with you, paid by you, or wait too.
 - It is for 10 towns, about 16 days. The town where you sign does not count, and a town visited twice counts twice.
 - You are paid half when you sign and the rest at the last town, by the days you served. Your food is included.
 - The caravan stays about 6 hours in each town and you are warned 2 hours before it leaves. If you are not back, you have left its service.
@@ -86,17 +100,24 @@ Talk to a merchant whose caravan is in the town or about to arrive, and ask if h
 - The pay comes from the gold of the merchant and the caravan. What they lack at the last payment is lost.
 - While you serve, your clan counts as a mercenary of the kingdom of the merchant's town, without pay from it, and is at war with its enemies. Quests you had from people of those enemy kingdoms are lost. When the service ends you are at peace with them again.
 
-### Pay and posts
+### Pay and ranks
 
-| Post | Pay for a day | What you need |
+| Rank | Pay for a day | What you need |
 |---|---|---|
-| Guard | 1s 1d | the trial |
-| Head of the guards | 2s 2d | 2 contracts finished, 6 attacks beaten off |
-| Head of the caravan | 3s 3d | 4 more contracts, 12 more attacks, relation 10 with the merchant |
+| Guard, tier 3, on foot | 1s 9d | the trial |
+| Guard, tier 4, on horseback | 5s 5d | 2 contracts, 6 attacks beaten off |
+| Guard, tier 5, on horseback | 7s 2d | 3 contracts, 9 attacks |
+| Sergeant of the Guards | 7s 11d | 4 contracts, 12 attacks |
+| Captain of the Guards | 8s 8d | 4 contracts, 12 attacks, 10 relation with the merchant |
 
+- The contracts and attacks are those you do in the rank before.
+- You buy the gear of tiers 4 and 5. The last two ranks have no new gear.
+- A guard gives no orders. The sergeant commands one formation, and the captain all the troops of the caravan.
 - Pay is double on a day of battle.
 - Each finished contract gives 2 relation with the merchant.
-- A whole contract as a guard is worth about 17s 4d.
+- A whole first contract is worth about £1 8s.
+- A new rank is paid from your next contract.
+- If you have no weapon for close combat, the merchant buys you one and takes its price off the first half of your pay.
 
 ### On the road
 

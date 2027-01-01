@@ -2,8 +2,8 @@
 
 What food and drink cost between 1250 and 1360, by the weight the goods have in the game.
 
-!!! note "Test version"
-    These are the figures of RFL Ultra Realism 0.1.0.33, a public test version. They may still change. [How to install it](index.md#how-to-install).
+!!! note "Version"
+    These are the figures of RFL Ultra Realism 1.9.0. They may still change. [How to install it](index.md#how-to-install).
 
 Each price is the base price of one unit, for the amount it has in the game. In a town it moves with supply and demand. *Dearest country* is the middle price where the goods cost most, when prices from several countries were found or only one country has prices. An *estimate* is a price worked out from other prices, because no purchase of that object was found. [How the prices were found](index.md#how-the-prices-were-found).
 

@@ -90,6 +90,18 @@ The land also owes noble troops, apart from the levy. They wait at home for free
 - An [estate](estates.md#gold-or-noble-troops) held for noble troops gives more.
 - They come from the noble volunteers of the notables, so they take time to arrive.
 
+## Militia { #militia }
+
+The militia is apart from the levy and the garrison. Without any building, it grows to about this size:
+
+| Prosperity of a town | Militia | | Prosperity of a castle | Militia |
+|---|---|---|---|---|
+| 3,000 | 185 | | 500 | 46 |
+| 5,000 | 220 | | 900 | 65 |
+| | | | 1,400 | 79 |
+
+These figures are for RFL without Ultra Realism.
+
 ## Training { #training }
 
 Men at home train on their own, for free. Each day every man has a small chance to rise one tier:
