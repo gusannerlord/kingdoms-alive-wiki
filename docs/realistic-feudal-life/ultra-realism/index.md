@@ -3,7 +3,7 @@
 RFL Ultra Realism is a separate module for Realistic Feudal Life in which everything costs what it cost in the Middle Ages, in pounds, shillings and pence.
 
 !!! note "Version"
-    These pages describe version **1.9.0**. Ultra Realism has the same version number as Realistic Feudal Life, and both are updated together. Versions before 1.9.0 had numbers of their own, such as 0.1.0.68. The figures may still change.
+    These pages describe version **1.5.0**. Ultra Realism has the same version number as Realistic Feudal Life, and both are updated together. Earlier versions had numbers of their own, such as 0.1.0.68. The figures may still change.
 
 ## How to install
 

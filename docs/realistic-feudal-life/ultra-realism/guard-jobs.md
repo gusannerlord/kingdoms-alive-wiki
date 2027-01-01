@@ -3,7 +3,7 @@
 Two jobs for somebody with no kingdom and little money. They come with RFL Ultra Realism, and Realistic Feudal Life alone does not have them on.
 
 !!! note "Version"
-    These are the rules of RFL Ultra Realism 1.9.0. They may still change. [How to install it](index.md#how-to-install).
+    These are the rules of RFL Ultra Realism 1.5.0. They may still change. [How to install it](index.md#how-to-install).
 
 [How to read the prices](index.md#how-to-read-the-prices). In both you rise by tiers, as in the other [careers](../careers.md). You can hold only one of the two jobs at a time, and neither of them while you serve a kingdom, a lord or a mercenary company.
 

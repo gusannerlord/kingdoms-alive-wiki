@@ -2,14 +2,14 @@
 
 Realistic Feudal Life (RFL) is a separate mod from the author of Kingdoms Alive. It has most of what Kingdoms Alive has, and it ties armies to the land: each town and castle keeps a levy, each lord brings the men his fief owes, and land passes from parent to child by the law of the kingdom.
 
-These pages describe version **1.9.0**.
+These pages describe version **1.5.0**.
 
 !!! warning "Do not use it together with Kingdoms Alive"
     The two mods change the same parts of the game. Turn on one or the other, never both. A Kingdoms Alive save does not work in RFL.
 
 ## How to get it { #how-to-get-it }
 
-- **1.9.0** is on the [Realistic Feudal Life Discord](https://discord.gg/QHscUYM9hv).
+- **1.5.0.8**, the test version of 1.5.0, is on the [Realistic Feudal Life Discord](https://discord.gg/QHscUYM9hv).
 - **1.4.0** is the version on Nexus. [What is new since then](#new-since-nexus) is at the end of this page.
 
 You need Bannerlord **1.5.8**, with or without War Sails (**1.3.8**).
@@ -75,15 +75,15 @@ These hold only in part:
 
 ## New since the Nexus version { #new-since-nexus }
 
-| Version | What it added |
-|---|---|
-| 1.4.1 | Called lords explain why they do not come. Marriages by rank. |
-| 1.4.2 | When voting on a white peace, clans count the places and prisoners given back. |
-| 1.5.0 | A new war score. Veterans in the taverns. Six base game policies fixed: Road Tolls, Cantons, Debasement of the Currency and, with War Sails, Maritime Weal Edict, Auxiliaries to the Fleet and Bolster the Militia. AI lords who flee leave their baggage behind. |
-| 1.6.0 | Clans vote on policies by what they gain or lose, and you can talk them round. Vassals give their ruler advice on peace. Relief armies set out sooner. The King's Writ can be carried out with any troops. |
-| 1.6.1 | Clearer texts. Lord Needs Horses pays market prices. |
-| 1.6.2 | When you answer a call, you can promise all your levy at home. Lord Needs Horses asks for fewer horses. |
-| 1.6.3 | AI armies on their way to a siege buy their food first in towns of their own kingdom. |
-| 1.7.0 | [War aid](war-and-peace.md#war-aid). Two armies of a kingdom can attack together. The levy obligation is 10, 20 or 30%, and a caller can pay for up to 30 points more. A little more [militia](levy.md#militia). |
-| 1.8.0 | [Careers](careers.md): serve as a soldier or a mercenary, and rise by tiers as a squire or a knight. Fourteen [companies for hire](parties-and-wages.md#free-companies). Relief armies take in the lords already riding there. Parties no longer get stuck on some shores. |
-| 1.9.0 | A [war score](war-and-peace.md#war-score) by land taken, and smarter peace. Your lord calls you only when he needs you, your party waits for you, and merit comes from fighting. 8 days to join an army. "Comes in person". Lords left across the sea [sail home](armies.md#voyage-home). [Ultra Realism](ultra-realism/index.md) takes the same version number as RFL. |
+Version 1.5.0 adds all of this to 1.4.0. Test versions on Discord now carry the number of the next Nexus version and a fourth number, such as 1.5.0.8. The ones called 1.5.0 to 1.8.0 on Discord are older than 1.5.0.8.
+
+- Called lords explain why they do not come. Marriages by rank.
+- When voting on a white peace, clans count the places and prisoners given back.
+- A new war score. Veterans in the taverns. Six base game policies fixed: Road Tolls, Cantons, Debasement of the Currency and, with War Sails, Maritime Weal Edict, Auxiliaries to the Fleet and Bolster the Militia. AI lords who flee leave their baggage behind.
+- Clans vote on policies by what they gain or lose, and you can talk them round. Vassals give their ruler advice on peace. Relief armies set out sooner. The King's Writ can be carried out with any troops.
+- Clearer texts. Lord Needs Horses pays market prices.
+- When you answer a call, you can promise all your levy at home. Lord Needs Horses asks for fewer horses.
+- AI armies on their way to a siege buy their food first in towns of their own kingdom.
+- [War aid](war-and-peace.md#war-aid). Two armies of a kingdom can attack together. The levy obligation is 10, 20 or 30%, and a caller can pay for up to 30 points more. A little more [militia](levy.md#militia).
+- [Careers](careers.md): serve as a soldier or a mercenary, and rise by tiers as a squire or a knight. Fourteen [companies for hire](parties-and-wages.md#free-companies). Relief armies take in the lords already riding there. Parties no longer get stuck on some shores.
+- A [war score](war-and-peace.md#war-score) by land taken, and smarter peace. Your lord calls you only when he needs you, your party waits for you, and merit comes from fighting. 8 days to join an army. "Comes in person". Lords left across the sea [sail home](armies.md#voyage-home). [Ultra Realism](ultra-realism/index.md) takes the same version number as RFL.

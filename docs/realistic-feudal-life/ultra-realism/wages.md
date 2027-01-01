@@ -3,7 +3,7 @@
 What soldiers earned in a day between 1277 and 1374, and what troops are paid in the game.
 
 !!! note "Version"
-    These are the figures of RFL Ultra Realism 1.9.0. They may still change. [How to install it](index.md#how-to-install).
+    These are the figures of RFL Ultra Realism 1.5.0. They may still change. [How to install it](index.md#how-to-install).
 
 All pay on this page is for one real day, unless it says otherwise. [How to read the prices](index.md#how-to-read-the-prices).
 

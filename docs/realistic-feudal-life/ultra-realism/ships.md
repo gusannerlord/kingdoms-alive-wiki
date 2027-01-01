@@ -3,7 +3,7 @@
 What ships cost in the 13th century, and the price of every ship in the game.
 
 !!! note "Version"
-    These are the figures of RFL Ultra Realism 1.9.0. They may still change. [How to install it](index.md#how-to-install).
+    These are the figures of RFL Ultra Realism 1.5.0. They may still change. [How to install it](index.md#how-to-install).
 
 Few prices of ships are known. Most ships of the game use the price of the nearest kind. [How the prices were found](index.md#how-the-prices-were-found).
 
