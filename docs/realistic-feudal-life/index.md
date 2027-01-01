@@ -9,8 +9,9 @@ These pages describe version **1.5.0**.
 
 ## How to get it { #how-to-get-it }
 
-- **1.5.0.8**, the test version of 1.5.0, is on the [Realistic Feudal Life Discord](https://discord.gg/QHscUYM9hv).
-- **1.4.0** is the version on Nexus. [What is new since then](#new-since-nexus) is at the end of this page.
+- **1.5.0** is the version on [Nexus](https://www.nexusmods.com/mountandblade2bannerlord/mods/15280), with [Ultra Realism](ultra-realism/index.md) as an optional file. [What is new](#new-since-nexus) is at the end of this page.
+- Test versions are on the [Realistic Feudal Life Discord](https://discord.gg/QHscUYM9hv).
+- Still on Bannerlord 1.5.7? RFL **1.4.0** and its translations are on Nexus too, under Miscellaneous. It gets no more updates.
 
 You need Bannerlord **1.5.8**, with or without War Sails (**1.3.8**).
 
@@ -73,9 +74,9 @@ These hold only in part:
 - **Mercenary clans** ask 3,000 denars for each clan tier to sign with a kingdom, instead of 1,000 in Kingdoms Alive.
 - **Ships** (War Sails). When a lord's party breaks up or loses on land, its ships stay with the clan.
 
-## New since the Nexus version { #new-since-nexus }
+## New in 1.5.0 { #new-since-nexus }
 
-Version 1.5.0 adds all of this to 1.4.0. Test versions on Discord now carry the number of the next Nexus version and a fourth number, such as 1.5.0.8. The ones called 1.5.0 to 1.8.0 on Discord are older than 1.5.0.8.
+Everything that 1.5.0 adds to 1.4.0:
 
 - Called lords explain why they do not come. Marriages by rank.
 - When voting on a white peace, clans count the places and prisoners given back.
